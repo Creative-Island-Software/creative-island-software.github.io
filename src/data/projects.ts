@@ -1,4 +1,4 @@
-import type { AppSlug } from "../i18n"
+import type { AppSlug, Lang } from "../i18n"
 
 export type ProjectStatus = "published" | "development"
 
@@ -13,6 +13,8 @@ export interface Project {
   /** Color de acento de la tarjeta (tomado de la paleta de cada app). */
   accent: string
   icon: string
+  /** Idiomas en los que existe la política de privacidad de esta app (en español siempre hay). */
+  policyLangs: Lang[]
   /** Nombres de archivo de las capturas (en /assets/<slug>/). Están en inglés, salvo Bolsillo Claro. */
   shots: string[]
 }
@@ -28,6 +30,7 @@ export const projects: Project[] = [
     playUrl: "https://play.google.com/store/apps/details?id=com.creativeislandsoftware.kaizen",
     accent: "#e2705a",
     icon: "/assets/kaizen/icon.webp",
+    policyLangs: ["es", "en", "pt", "fr", "de", "it", "ja", "ko"],
     shots: ["hoy", "progreso", "hoy-oscuro"],
   },
   {
@@ -39,6 +42,7 @@ export const projects: Project[] = [
     playUrl: "https://play.google.com/store/apps/details?id=com.creativeislandsoftware.toki",
     accent: "#dc9468",
     icon: "/assets/toki/icon.webp",
+    policyLangs: ["es", "en", "pt", "fr", "de", "it", "ja", "ko"],
     shots: ["pomodoro", "analogico", "estadisticas"],
   },
   {
@@ -50,6 +54,7 @@ export const projects: Project[] = [
     playUrl: "https://play.google.com/store/apps/details?id=com.creativeislandsoftware.danjiki",
     accent: "#2dd9a8",
     icon: "/assets/danjiki/icon.webp",
+    policyLangs: ["es", "en", "pt", "fr", "de", "it", "ja", "ko"],
     shots: ["ayuno", "etapas", "progreso"],
   },
   {
@@ -61,6 +66,7 @@ export const projects: Project[] = [
     playUrl: "https://play.google.com/store/apps/details?id=com.creativeislandsoftware.bolsilloclaro",
     accent: "#22c55e",
     icon: "/assets/bolsillo-claro/icon.webp",
+    policyLangs: ["es"],
     shots: ["tarjetas", "gastos", "oscuro"],
   },
 ]
@@ -72,4 +78,10 @@ export function playUrlFor(url: string, hl: string): string {
   const u = new URL(url)
   u.searchParams.set("hl", hl)
   return u.toString()
+}
+
+/** Política de privacidad propia de la app, en el idioma elegido (o en español si no existe en ese idioma). */
+export function policyHref(slug: AppSlug, lang: Lang, available: Lang[]): string {
+  const l = available.includes(lang) ? lang : "es"
+  return l === "es" ? `/privacy/${slug}.html` : `/privacy/${slug}-${l}.html`
 }

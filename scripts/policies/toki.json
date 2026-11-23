@@ -1,0 +1,1362 @@
+{
+ "es": {
+  "title": "Política de privacidad de Toki",
+  "updated": "Última actualización: 23 de noviembre de 2026",
+  "blocks": [
+   {
+    "t": "p",
+    "x": "Toki (en adelante, \"la app\") es una aplicación de Creative Island Software para concentrarte y estudiar con un temporizador. Esta política explica qué datos usa la app, dónde se guardan y con quién se comparten."
+   },
+   {
+    "t": "h",
+    "x": "1. Responsable"
+   },
+   {
+    "t": "p",
+    "x": "Creative Island Software (Bastian Berrios Arancibia), Santa María, Región de Valparaíso, Chile."
+   },
+   {
+    "t": "p",
+    "x": "Contacto: creativeislandsoftware2@gmail.com"
+   },
+   {
+    "t": "h",
+    "x": "2. Resumen"
+   },
+   {
+    "t": "li",
+    "x": "La app no tiene cuentas de usuario ni pide registro."
+   },
+   {
+    "t": "li",
+    "x": "Los datos que ingresas se guardan solo en tu dispositivo; no se envían a servidores del desarrollador."
+   },
+   {
+    "t": "li",
+    "x": "La app no te pide datos personales como correo, teléfono, ubicación ni datos bancarios."
+   },
+   {
+    "t": "li",
+    "x": "En Android, la app muestra anuncios de Google AdMob, que pueden usar datos de tu dispositivo (ver sección 5)."
+   },
+   {
+    "t": "h",
+    "x": "3. Datos que guarda la app en tu dispositivo"
+   },
+   {
+    "t": "p",
+    "x": "Para funcionar, la app guarda localmente la información que tú mismo ingresas o que se genera al usarla:"
+   },
+   {
+    "t": "li",
+    "x": "Tus ajustes: tipo de temporizador (Pomodoro, temporizador o cronómetro), duraciones, estilo de reloj, tema, color de acento, idioma, sonido y pantalla encendida."
+   },
+   {
+    "t": "li",
+    "x": "Tus estadísticas de estudio: número de sesiones y tiempo de enfoque por día, y tu racha de días."
+   },
+   {
+    "t": "li",
+    "x": "El estado del temporizador en curso, para poder retomarlo si el sistema cierra la app."
+   },
+   {
+    "t": "p",
+    "x": "Estos datos permanecen en el almacenamiento interno de la app. El desarrollador no tiene acceso a ellos."
+   },
+   {
+    "t": "p",
+    "x": "Avisos de fin de fase (Android): la app programa los avisos en tu propio dispositivo, con el sistema de alarmas del teléfono, y te pide permiso para mostrar notificaciones. Los avisos no pasan por ningún servidor ni dependen de una cuenta."
+   },
+   {
+    "t": "p",
+    "x": "Pantalla encendida y sonido: mientras el temporizador corre, la app pide al sistema mantener la pantalla encendida y reproduce un aviso sonoro generado en tu dispositivo. Con ello no se recopila ninguna información."
+   },
+   {
+    "t": "h",
+    "x": "4. Copia de seguridad de Google (Android)"
+   },
+   {
+    "t": "p",
+    "x": "La app no tiene una función para exportar o importar tus datos. En Android, si tienes activada la copia de seguridad de Google en tu teléfono, el sistema puede guardar los datos de la app en tu cuenta de Google y devolverlos cuando instalas la app en un teléfono nuevo. Esa copia la gestiona Google según tu configuración y sus propias condiciones; el desarrollador no tiene acceso a ella. Solo se incluyen tus ajustes, tus estadísticas de estudio y el estado del temporizador; no se incluyen datos de anuncios ni tu consentimiento de anuncios. En Windows no hay copia de seguridad: los datos quedan solo en ese equipo."
+   },
+   {
+    "t": "h",
+    "x": "5. Anuncios (versión para Android)"
+   },
+   {
+    "t": "p",
+    "x": "La versión para Android muestra anuncios mediante Google AdMob (anuncios al abrir la app). Para mostrar y medir anuncios, Google y sus socios pueden recopilar y usar información de tu dispositivo, como el identificador de publicidad, la dirección IP, datos del dispositivo y de la app, e interacciones con los anuncios. La app no controla ni recibe esos datos."
+   },
+   {
+    "t": "p",
+    "x": "Los anuncios nunca se muestran durante una sesión ni durante una pausa."
+   },
+   {
+    "t": "li",
+    "x": "En las regiones donde la ley lo exige, la app solicita tu consentimiento mediante la plataforma de mensajes de usuario (UMP) de Google antes de pedir anuncios."
+   },
+   {
+    "t": "li",
+    "x": "Puedes restablecer o eliminar tu identificador de publicidad y limitar la personalización de anuncios desde los ajustes de Android (Ajustes > Google > Anuncios)."
+   },
+   {
+    "t": "li",
+    "x": "Más información: Cómo usa Google la información de sitios o apps que usan sus servicios (https://policies.google.com/technologies/partner-sites) y la Política de privacidad de Google (https://policies.google.com/privacy)."
+   },
+   {
+    "t": "li",
+    "x": "Si la ley de tu región lo exige, en Ajustes aparece la opción «Opciones de privacidad» para cambiar tu consentimiento."
+   },
+   {
+    "t": "p",
+    "x": "La versión para Windows no muestra anuncios."
+   },
+   {
+    "t": "h",
+    "x": "6. Otros servicios de Google"
+   },
+   {
+    "t": "li",
+    "x": "Reseñas (Android): la app puede invitarte a valorarla mediante la hoja de reseñas de Google Play. Esa hoja la muestra y gestiona Google Play; la app no recibe tu puntuación ni tu comentario, ni sabe si valoraste. Tu reseña queda asociada a tu cuenta de Google según las condiciones de Google."
+   },
+   {
+    "t": "h",
+    "x": "7. Con quién compartimos datos"
+   },
+   {
+    "t": "p",
+    "x": "No vendemos ni compartimos tus datos. Los únicos terceros involucrados son Google y sus servicios: AdMob para los anuncios (sección 5), la hoja de reseñas de Google Play (sección 6) y la copia de seguridad de Android (sección 4), todo ello gestionado por Google."
+   },
+   {
+    "t": "h",
+    "x": "8. Conservación y eliminación"
+   },
+   {
+    "t": "p",
+    "x": "Tus datos se conservan en tu dispositivo mientras uses la app. Puedes borrarlos en cualquier momento limpiando los datos de la app en los ajustes de tu dispositivo o desinstalándola."
+   },
+   {
+    "t": "h",
+    "x": "9. Menores de edad"
+   },
+   {
+    "t": "p",
+    "x": "La app no está dirigida a niños y no recopila intencionalmente información de menores."
+   },
+   {
+    "t": "h",
+    "x": "10. Seguridad"
+   },
+   {
+    "t": "p",
+    "x": "Como los datos se guardan solo en tu dispositivo, su protección depende de la seguridad del mismo. Te recomendamos usar bloqueo de pantalla."
+   },
+   {
+    "t": "h",
+    "x": "11. Cambios en esta política"
+   },
+   {
+    "t": "p",
+    "x": "Si esta política cambia, publicaremos la versión actualizada en esta misma dirección, con su nueva fecha."
+   },
+   {
+    "t": "h",
+    "x": "12. Contacto"
+   },
+   {
+    "t": "p",
+    "x": "Si tienes preguntas sobre esta política, escríbenos a creativeislandsoftware2@gmail.com."
+   }
+  ]
+ },
+ "en": {
+  "title": "Toki Privacy Policy",
+  "updated": "Last updated: November 23, 2026",
+  "blocks": [
+   {
+    "t": "p",
+    "x": "Toki (\"the app\") is an app by Creative Island Software for focusing and studying with a timer. This policy explains what data the app uses, where it is stored and who it is shared with."
+   },
+   {
+    "t": "h",
+    "x": "1. Controller"
+   },
+   {
+    "t": "p",
+    "x": "Creative Island Software (Bastian Berrios Arancibia), Santa María, Valparaíso Region, Chile."
+   },
+   {
+    "t": "p",
+    "x": "Contact: creativeislandsoftware2@gmail.com"
+   },
+   {
+    "t": "h",
+    "x": "2. Summary"
+   },
+   {
+    "t": "li",
+    "x": "The app has no user accounts and does not ask you to sign up."
+   },
+   {
+    "t": "li",
+    "x": "The data you enter is stored only on your device; it is not sent to the developer's servers."
+   },
+   {
+    "t": "li",
+    "x": "The app does not ask for personal data such as email, phone number, location or banking details."
+   },
+   {
+    "t": "li",
+    "x": "On Android, the app shows Google AdMob ads, which may use data from your device (see section 5)."
+   },
+   {
+    "t": "h",
+    "x": "3. Data the app stores on your device"
+   },
+   {
+    "t": "p",
+    "x": "To work, the app stores locally the information you enter yourself or that is generated as you use it:"
+   },
+   {
+    "t": "li",
+    "x": "Your settings: timer type (Pomodoro, countdown or stopwatch), durations, clock style, theme, accent color, language, sound and keep-screen-on."
+   },
+   {
+    "t": "li",
+    "x": "Your study statistics: number of sessions and focus time per day, and your day streak."
+   },
+   {
+    "t": "li",
+    "x": "The state of the running timer, so it can be resumed if the system closes the app."
+   },
+   {
+    "t": "p",
+    "x": "This data stays in the app's internal storage. The developer has no access to it."
+   },
+   {
+    "t": "p",
+    "x": "End-of-phase alerts (Android): the app schedules the alerts on your own device, using the phone's alarm system, and asks for permission to show notifications. The alerts do not go through any server and do not depend on an account."
+   },
+   {
+    "t": "p",
+    "x": "Screen on and sound: while the timer is running, the app asks the system to keep the screen on and plays a sound alert generated on your device. No information is collected through this."
+   },
+   {
+    "t": "h",
+    "x": "4. Google backup (Android)"
+   },
+   {
+    "t": "p",
+    "x": "The app has no feature to export or import your data. On Android, if Google backup is turned on on your phone, the system may save the app's data to your Google account and restore it when you install the app on a new phone. Google manages that backup according to your settings and its own terms; the developer has no access to it. Only your settings, your study statistics and the timer state are included; ad data and your ad consent are not. On Windows there is no backup: the data stays only on that computer."
+   },
+   {
+    "t": "h",
+    "x": "5. Ads (Android version)"
+   },
+   {
+    "t": "p",
+    "x": "The Android version shows ads through Google AdMob (ads when the app opens). To show and measure ads, Google and its partners may collect and use information from your device, such as the advertising ID, IP address, device and app data, and interactions with ads. The app neither controls nor receives that data."
+   },
+   {
+    "t": "p",
+    "x": "Ads are never shown during a session or a break."
+   },
+   {
+    "t": "li",
+    "x": "In regions where the law requires it, the app asks for your consent through Google's User Messaging Platform (UMP) before requesting ads."
+   },
+   {
+    "t": "li",
+    "x": "You can reset or delete your advertising ID and limit ad personalization from Android settings (Settings > Google > Ads)."
+   },
+   {
+    "t": "li",
+    "x": "More information: How Google uses information from sites or apps that use its services (https://policies.google.com/technologies/partner-sites) and Google's Privacy Policy (https://policies.google.com/privacy)."
+   },
+   {
+    "t": "li",
+    "x": "If the law in your region requires it, a “Privacy options” entry appears in Settings so you can change your consent."
+   },
+   {
+    "t": "p",
+    "x": "The Windows version shows no ads."
+   },
+   {
+    "t": "h",
+    "x": "6. Other Google services"
+   },
+   {
+    "t": "li",
+    "x": "Reviews (Android): the app may invite you to rate it using the Google Play review sheet. That sheet is shown and handled by Google Play; the app does not receive your rating or comment, nor does it know whether you rated. Your review is linked to your Google account under Google's terms."
+   },
+   {
+    "t": "h",
+    "x": "7. Who we share data with"
+   },
+   {
+    "t": "p",
+    "x": "We do not sell or share your data. The only third parties involved are Google and its services: AdMob for ads (section 5), the Google Play review sheet (section 6) and Android backup (section 4), all managed by Google."
+   },
+   {
+    "t": "h",
+    "x": "8. Retention and deletion"
+   },
+   {
+    "t": "p",
+    "x": "Your data stays on your device as long as you use the app. You can delete it at any time by clearing the app's data in your device settings, or by uninstalling it."
+   },
+   {
+    "t": "h",
+    "x": "9. Children"
+   },
+   {
+    "t": "p",
+    "x": "The app is not directed at children and does not knowingly collect information from minors."
+   },
+   {
+    "t": "h",
+    "x": "10. Security"
+   },
+   {
+    "t": "p",
+    "x": "Since the data is stored only on your device, its protection depends on your device's security. We recommend using a screen lock."
+   },
+   {
+    "t": "h",
+    "x": "11. Changes to this policy"
+   },
+   {
+    "t": "p",
+    "x": "If this policy changes, we will publish the updated version at this same address, with its new date."
+   },
+   {
+    "t": "h",
+    "x": "12. Contact"
+   },
+   {
+    "t": "p",
+    "x": "If you have questions about this policy, write to us at creativeislandsoftware2@gmail.com."
+   }
+  ]
+ },
+ "pt": {
+  "title": "Política de Privacidade do Toki",
+  "updated": "Última atualização: 23 de novembro de 2026",
+  "blocks": [
+   {
+    "t": "p",
+    "x": "O Toki (\"o app\") é um aplicativo da Creative Island Software para se concentrar e estudar com um temporizador. Esta política explica quais dados o app usa, onde eles são guardados e com quem são compartilhados."
+   },
+   {
+    "t": "h",
+    "x": "1. Responsável"
+   },
+   {
+    "t": "p",
+    "x": "Creative Island Software (Bastian Berrios Arancibia), Santa María, Região de Valparaíso, Chile."
+   },
+   {
+    "t": "p",
+    "x": "Contato: creativeislandsoftware2@gmail.com"
+   },
+   {
+    "t": "h",
+    "x": "2. Resumo"
+   },
+   {
+    "t": "li",
+    "x": "O app não tem contas de usuário nem pede cadastro."
+   },
+   {
+    "t": "li",
+    "x": "Os dados que você insere ficam guardados somente no seu dispositivo; não são enviados a servidores do desenvolvedor."
+   },
+   {
+    "t": "li",
+    "x": "O app não pede dados pessoais como e-mail, telefone, localização ou dados bancários."
+   },
+   {
+    "t": "li",
+    "x": "No Android, o app exibe anúncios do Google AdMob, que podem usar dados do seu dispositivo (veja a seção 5)."
+   },
+   {
+    "t": "h",
+    "x": "3. Dados que o app guarda no seu dispositivo"
+   },
+   {
+    "t": "p",
+    "x": "Para funcionar, o app armazena localmente as informações que você mesmo insere ou que são geradas durante o uso:"
+   },
+   {
+    "t": "li",
+    "x": "Suas configurações: tipo de temporizador (Pomodoro, temporizador ou cronômetro), durações, estilo do relógio, tema, cor de destaque, idioma, som e tela sempre ligada."
+   },
+   {
+    "t": "li",
+    "x": "Suas estatísticas de estudo: número de sessões e tempo de foco por dia, e sua sequência de dias."
+   },
+   {
+    "t": "li",
+    "x": "O estado do temporizador em andamento, para poder retomá-lo se o sistema fechar o app."
+   },
+   {
+    "t": "p",
+    "x": "Esses dados permanecem no armazenamento interno do app. O desenvolvedor não tem acesso a eles."
+   },
+   {
+    "t": "p",
+    "x": "Avisos de fim de fase (Android): o app agenda os avisos no seu próprio dispositivo, com o sistema de alarmes do celular, e pede permissão para mostrar notificações. Os avisos não passam por nenhum servidor nem dependem de uma conta."
+   },
+   {
+    "t": "p",
+    "x": "Tela ligada e som: enquanto o temporizador corre, o app pede ao sistema para manter a tela ligada e toca um aviso sonoro gerado no seu dispositivo. Nenhuma informação é coletada com isso."
+   },
+   {
+    "t": "h",
+    "x": "4. Backup do Google (Android)"
+   },
+   {
+    "t": "p",
+    "x": "O app não tem uma função para exportar ou importar seus dados. No Android, se o backup do Google estiver ativado no seu celular, o sistema pode salvar os dados do app na sua conta Google e restaurá-los quando você instalar o app em um celular novo. Esse backup é gerenciado pelo Google conforme suas configurações e seus próprios termos; o desenvolvedor não tem acesso a ele. Somente suas configurações, suas estatísticas de estudo e o estado do temporizador são incluídos; dados de anúncios e seu consentimento de anúncios não são. No Windows não há backup: os dados ficam apenas naquele computador."
+   },
+   {
+    "t": "h",
+    "x": "5. Anúncios (versão para Android)"
+   },
+   {
+    "t": "p",
+    "x": "A versão para Android exibe anúncios por meio do Google AdMob (anúncios ao abrir o app). Para exibir e medir anúncios, o Google e seus parceiros podem coletar e usar informações do seu dispositivo, como o ID de publicidade, o endereço IP, dados do dispositivo e do app e interações com os anúncios. O app não controla nem recebe esses dados."
+   },
+   {
+    "t": "p",
+    "x": "Os anúncios nunca são exibidos durante uma sessão nem durante uma pausa."
+   },
+   {
+    "t": "li",
+    "x": "Nas regiões em que a lei exige, o app pede seu consentimento por meio da plataforma de mensagens de usuário (UMP) do Google antes de solicitar anúncios."
+   },
+   {
+    "t": "li",
+    "x": "Você pode redefinir ou excluir seu ID de publicidade e limitar a personalização de anúncios nas configurações do Android (Configurações > Google > Anúncios)."
+   },
+   {
+    "t": "li",
+    "x": "Mais informações: Como o Google usa informações de sites ou apps que usam seus serviços (https://policies.google.com/technologies/partner-sites) e a Política de Privacidade do Google (https://policies.google.com/privacy)."
+   },
+   {
+    "t": "li",
+    "x": "Se a lei da sua região exigir, aparece em Configurações a opção “Opções de privacidade” para alterar seu consentimento."
+   },
+   {
+    "t": "p",
+    "x": "A versão para Windows não exibe anúncios."
+   },
+   {
+    "t": "h",
+    "x": "6. Outros serviços do Google"
+   },
+   {
+    "t": "li",
+    "x": "Avaliações (Android): o app pode convidar você a avaliá-lo por meio da folha de avaliações do Google Play. Essa folha é exibida e gerenciada pelo Google Play; o app não recebe sua nota nem seu comentário, nem sabe se você avaliou. Sua avaliação fica associada à sua conta Google conforme os termos do Google."
+   },
+   {
+    "t": "h",
+    "x": "7. Com quem compartilhamos dados"
+   },
+   {
+    "t": "p",
+    "x": "Não vendemos nem compartilhamos seus dados. Os únicos terceiros envolvidos são o Google e seus serviços: AdMob para os anúncios (seção 5), a folha de avaliações do Google Play (seção 6) e o backup do Android (seção 4), tudo gerenciado pelo Google."
+   },
+   {
+    "t": "h",
+    "x": "8. Retenção e exclusão"
+   },
+   {
+    "t": "p",
+    "x": "Seus dados ficam no seu dispositivo enquanto você usar o app. Você pode apagá-los a qualquer momento limpando os dados do app nas configurações do dispositivo ou desinstalando-o."
+   },
+   {
+    "t": "h",
+    "x": "9. Menores de idade"
+   },
+   {
+    "t": "p",
+    "x": "O app não é direcionado a crianças e não coleta intencionalmente informações de menores."
+   },
+   {
+    "t": "h",
+    "x": "10. Segurança"
+   },
+   {
+    "t": "p",
+    "x": "Como os dados ficam guardados somente no seu dispositivo, a proteção deles depende da segurança dele. Recomendamos usar bloqueio de tela."
+   },
+   {
+    "t": "h",
+    "x": "11. Alterações nesta política"
+   },
+   {
+    "t": "p",
+    "x": "Se esta política mudar, publicaremos a versão atualizada neste mesmo endereço, com a nova data."
+   },
+   {
+    "t": "h",
+    "x": "12. Contato"
+   },
+   {
+    "t": "p",
+    "x": "Se tiver dúvidas sobre esta política, escreva para creativeislandsoftware2@gmail.com."
+   }
+  ]
+ },
+ "fr": {
+  "title": "Politique de confidentialité de Toki",
+  "updated": "Dernière mise à jour : 23 novembre 2026",
+  "blocks": [
+   {
+    "t": "p",
+    "x": "Toki (« l'application ») est une application de Creative Island Software pour vous concentrer et étudier avec un minuteur. Cette politique explique quelles données l'application utilise, où elles sont stockées et avec qui elles sont partagées."
+   },
+   {
+    "t": "h",
+    "x": "1. Responsable"
+   },
+   {
+    "t": "p",
+    "x": "Creative Island Software (Bastian Berrios Arancibia), Santa María, région de Valparaíso, Chili."
+   },
+   {
+    "t": "p",
+    "x": "Contact : creativeislandsoftware2@gmail.com"
+   },
+   {
+    "t": "h",
+    "x": "2. Résumé"
+   },
+   {
+    "t": "li",
+    "x": "L'application n'a pas de comptes utilisateur et ne demande pas d'inscription."
+   },
+   {
+    "t": "li",
+    "x": "Les données que vous saisissez sont stockées uniquement sur votre appareil ; elles ne sont pas envoyées aux serveurs du développeur."
+   },
+   {
+    "t": "li",
+    "x": "L'application ne demande pas de données personnelles telles que courriel, téléphone, localisation ou données bancaires."
+   },
+   {
+    "t": "li",
+    "x": "Sur Android, l'application affiche des annonces Google AdMob, qui peuvent utiliser des données de votre appareil (voir section 5)."
+   },
+   {
+    "t": "h",
+    "x": "3. Données que l'application stocke sur votre appareil"
+   },
+   {
+    "t": "p",
+    "x": "Pour fonctionner, l’app enregistre localement les informations que vous saisissez vous-même ou qui sont générées lors de l’utilisation :"
+   },
+   {
+    "t": "li",
+    "x": "Vos réglages : type de minuteur (Pomodoro, minuteur ou chronomètre), durées, style d'horloge, thème, couleur d'accent, langue, son et écran allumé."
+   },
+   {
+    "t": "li",
+    "x": "Vos statistiques d'étude : nombre de sessions et temps de concentration par jour, et votre série de jours."
+   },
+   {
+    "t": "li",
+    "x": "L'état du minuteur en cours, pour pouvoir le reprendre si le système ferme l'application."
+   },
+   {
+    "t": "p",
+    "x": "Ces données restent dans le stockage interne de l'application. Le développeur n'y a pas accès."
+   },
+   {
+    "t": "p",
+    "x": "Alertes de fin de phase (Android) : l'application programme les alertes sur votre propre appareil, avec le système d'alarmes du téléphone, et demande l'autorisation d'afficher des notifications. Les alertes ne passent par aucun serveur et ne dépendent d'aucun compte."
+   },
+   {
+    "t": "p",
+    "x": "Écran allumé et son : pendant que le minuteur tourne, l'application demande au système de garder l'écran allumé et émet un signal sonore généré sur votre appareil. Aucune information n'est collectée par ce biais."
+   },
+   {
+    "t": "h",
+    "x": "4. Sauvegarde Google (Android)"
+   },
+   {
+    "t": "p",
+    "x": "L'application n'a pas de fonction pour exporter ou importer vos données. Sur Android, si la sauvegarde Google est activée sur votre téléphone, le système peut enregistrer les données de l'application dans votre compte Google et les restaurer lorsque vous installez l'application sur un nouveau téléphone. Cette sauvegarde est gérée par Google selon vos paramètres et ses propres conditions ; le développeur n'y a pas accès. Seuls vos réglages, vos statistiques d'étude et l'état du minuteur sont inclus ; les données publicitaires et votre consentement aux annonces ne le sont pas. Sous Windows, il n'y a pas de sauvegarde : les données restent uniquement sur cet ordinateur."
+   },
+   {
+    "t": "h",
+    "x": "5. Annonces (version Android)"
+   },
+   {
+    "t": "p",
+    "x": "La version Android affiche des annonces via Google AdMob (annonces à l'ouverture de l'application). Pour afficher et mesurer les annonces, Google et ses partenaires peuvent collecter et utiliser des informations de votre appareil, comme l'identifiant publicitaire, l'adresse IP, des données sur l'appareil et l'application, et les interactions avec les annonces. L'application ne contrôle ni ne reçoit ces données."
+   },
+   {
+    "t": "p",
+    "x": "Les annonces ne s'affichent jamais pendant une session ni pendant une pause."
+   },
+   {
+    "t": "li",
+    "x": "Dans les régions où la loi l'exige, l'application demande votre consentement via la plateforme de messagerie utilisateur (UMP) de Google avant de demander des annonces."
+   },
+   {
+    "t": "li",
+    "x": "Vous pouvez réinitialiser ou supprimer votre identifiant publicitaire et limiter la personnalisation des annonces dans les paramètres d'Android (Paramètres > Google > Annonces)."
+   },
+   {
+    "t": "li",
+    "x": "Plus d'informations : Comment Google utilise les informations provenant de sites ou d'applications qui utilisent ses services (https://policies.google.com/technologies/partner-sites) et la Politique de confidentialité de Google (https://policies.google.com/privacy)."
+   },
+   {
+    "t": "li",
+    "x": "Si la loi de votre région l'exige, une option « Options de confidentialité » apparaît dans les Réglages pour modifier votre consentement."
+   },
+   {
+    "t": "p",
+    "x": "La version Windows n’affiche aucune annonce."
+   },
+   {
+    "t": "h",
+    "x": "6. Autres services Google"
+   },
+   {
+    "t": "li",
+    "x": "Avis (Android) : l'application peut vous inviter à la noter via la fenêtre d'avis de Google Play. Cette fenêtre est affichée et gérée par Google Play ; l'application ne reçoit ni votre note ni votre commentaire, et ne sait pas si vous avez noté. Votre avis est associé à votre compte Google selon les conditions de Google."
+   },
+   {
+    "t": "h",
+    "x": "7. Avec qui nous partageons les données"
+   },
+   {
+    "t": "p",
+    "x": "Nous ne vendons ni ne partageons vos données. Les seuls tiers concernés sont Google et ses services : AdMob pour les annonces (section 5), t la fenêtre d'avis de Google Play (section 6) et la sauvegarde Android (section 4), le tout géré par Google."
+   },
+   {
+    "t": "h",
+    "x": "8. Conservation et suppression"
+   },
+   {
+    "t": "p",
+    "x": "Vos données sont conservées sur votre appareil tant que vous utilisez l'application. Vous pouvez les supprimer à tout moment en effaçant les données de l'application dans les paramètres de votre appareil ou en la désinstallant."
+   },
+   {
+    "t": "h",
+    "x": "9. Mineurs"
+   },
+   {
+    "t": "p",
+    "x": "L'application ne s'adresse pas aux enfants et ne collecte pas sciemment d'informations de mineurs."
+   },
+   {
+    "t": "h",
+    "x": "10. Sécurité"
+   },
+   {
+    "t": "p",
+    "x": "Les données étant stockées uniquement sur votre appareil, leur protection dépend de la sécurité de celui-ci. Nous vous recommandons d'utiliser un verrouillage d'écran."
+   },
+   {
+    "t": "h",
+    "x": "11. Modifications de cette politique"
+   },
+   {
+    "t": "p",
+    "x": "Si cette politique change, nous publierons la version mise à jour à cette même adresse, avec sa nouvelle date."
+   },
+   {
+    "t": "h",
+    "x": "12. Contact"
+   },
+   {
+    "t": "p",
+    "x": "Pour toute question sur cette politique, écrivez-nous à creativeislandsoftware2@gmail.com."
+   }
+  ]
+ },
+ "de": {
+  "title": "Datenschutzerklärung von Toki",
+  "updated": "Zuletzt aktualisiert: 23. November 2026",
+  "blocks": [
+   {
+    "t": "p",
+    "x": "Toki („die App“) ist eine App von Creative Island Software zum Konzentrieren und Lernen mit einem Timer. Diese Erklärung beschreibt, welche Daten die App verwendet, wo sie gespeichert werden und mit wem sie geteilt werden."
+   },
+   {
+    "t": "h",
+    "x": "1. Verantwortlicher"
+   },
+   {
+    "t": "p",
+    "x": "Creative Island Software (Bastian Berrios Arancibia), Santa María, Region Valparaíso, Chile."
+   },
+   {
+    "t": "p",
+    "x": "Kontakt: creativeislandsoftware2@gmail.com"
+   },
+   {
+    "t": "h",
+    "x": "2. Zusammenfassung"
+   },
+   {
+    "t": "li",
+    "x": "Die App hat keine Benutzerkonten und verlangt keine Registrierung."
+   },
+   {
+    "t": "li",
+    "x": "Die Daten, die du eingibst, werden nur auf deinem Gerät gespeichert; sie werden nicht an Server des Entwicklers gesendet."
+   },
+   {
+    "t": "li",
+    "x": "Die App fragt keine personenbezogenen Daten wie E-Mail, Telefonnummer, Standort oder Bankdaten ab."
+   },
+   {
+    "t": "li",
+    "x": "Unter Android zeigt die App Anzeigen von Google AdMob, die Daten deines Geräts verwenden können (siehe Abschnitt 5)."
+   },
+   {
+    "t": "h",
+    "x": "3. Daten, die die App auf deinem Gerät speichert"
+   },
+   {
+    "t": "p",
+    "x": "Damit sie funktioniert, speichert die App lokal die Informationen, die du selbst eingibst oder die bei der Nutzung entstehen:"
+   },
+   {
+    "t": "li",
+    "x": "Deine Einstellungen: Timer-Art (Pomodoro, Countdown oder Stoppuhr), Dauern, Uhrstil, Design, Akzentfarbe, Sprache, Ton und Bildschirm eingeschaltet lassen."
+   },
+   {
+    "t": "li",
+    "x": "Deine Lernstatistiken: Anzahl der Sitzungen und Fokuszeit pro Tag sowie deine Tagesserie."
+   },
+   {
+    "t": "li",
+    "x": "Der Status des laufenden Timers, damit er fortgesetzt werden kann, wenn das System die App beendet."
+   },
+   {
+    "t": "p",
+    "x": "Diese Daten bleiben im internen Speicher der App. Der Entwickler hat keinen Zugriff darauf."
+   },
+   {
+    "t": "p",
+    "x": "Hinweise zum Phasenende (Android): Die App plant die Hinweise auf deinem eigenen Gerät mit dem Alarmsystem des Telefons und bittet um Erlaubnis, Benachrichtigungen anzuzeigen. Die Hinweise laufen über keinen Server und hängen nicht von einem Konto ab."
+   },
+   {
+    "t": "p",
+    "x": "Bildschirm an und Ton: Solange der Timer läuft, bittet die App das System, den Bildschirm eingeschaltet zu lassen, und spielt einen auf deinem Gerät erzeugten Signalton ab. Dabei werden keine Informationen erhoben."
+   },
+   {
+    "t": "h",
+    "x": "4. Google-Backup (Android)"
+   },
+   {
+    "t": "p",
+    "x": "Die App hat keine Funktion zum Exportieren oder Importieren deiner Daten. Wenn auf deinem Android-Telefon das Google-Backup aktiviert ist, kann das System die Daten der App in deinem Google-Konto sichern und wiederherstellen, wenn du die App auf einem neuen Telefon installierst. Dieses Backup wird von Google gemäß deinen Einstellungen und seinen eigenen Bedingungen verwaltet; der Entwickler hat keinen Zugriff darauf. Enthalten sind nur deine Einstellungen, deine Lernstatistiken und der Timer-Status; Werbedaten und deine Einwilligung zu Werbung sind nicht enthalten. Unter Windows gibt es kein Backup: Die Daten bleiben nur auf diesem Computer."
+   },
+   {
+    "t": "h",
+    "x": "5. Werbung (Android-Version)"
+   },
+   {
+    "t": "p",
+    "x": "Die Android-Version zeigt Werbung über Google AdMob (Anzeigen beim Öffnen der App). Um Anzeigen auszuspielen und zu messen, können Google und seine Partner Informationen von deinem Gerät erfassen und verwenden, etwa die Werbe-ID, die IP-Adresse, Geräte- und App-Daten sowie Interaktionen mit Anzeigen. Die App kontrolliert diese Daten nicht und erhält sie nicht."
+   },
+   {
+    "t": "p",
+    "x": "Werbung wird nie während einer Sitzung oder einer Pause angezeigt."
+   },
+   {
+    "t": "li",
+    "x": "In Regionen, in denen das Gesetz es verlangt, holt die App deine Einwilligung über Googles User Messaging Platform (UMP) ein, bevor Anzeigen angefordert werden."
+   },
+   {
+    "t": "li",
+    "x": "Du kannst deine Werbe-ID zurücksetzen oder löschen und die Personalisierung von Anzeigen in den Android-Einstellungen einschränken (Einstellungen > Google > Werbung)."
+   },
+   {
+    "t": "li",
+    "x": "Weitere Informationen: Wie Google Informationen von Websites oder Apps verwendet, die seine Dienste nutzen (https://policies.google.com/technologies/partner-sites) und die Datenschutzerklärung von Google (https://policies.google.com/privacy)."
+   },
+   {
+    "t": "li",
+    "x": "Wenn das Recht deiner Region es verlangt, erscheint in den Einstellungen die Option „Datenschutzoptionen“, mit der du deine Einwilligung ändern kannst."
+   },
+   {
+    "t": "p",
+    "x": "Die Windows-Version zeigt keine Werbung."
+   },
+   {
+    "t": "h",
+    "x": "6. Weitere Google-Dienste"
+   },
+   {
+    "t": "li",
+    "x": "Bewertungen (Android): Die App kann dich einladen, sie über das Bewertungsfenster von Google Play zu bewerten. Dieses Fenster wird von Google Play angezeigt und verwaltet; die App erhält weder deine Bewertung noch deinen Kommentar und weiß nicht, ob du bewertet hast. Deine Bewertung wird nach den Bedingungen von Google mit deinem Google-Konto verknüpft."
+   },
+   {
+    "t": "h",
+    "x": "7. Mit wem wir Daten teilen"
+   },
+   {
+    "t": "p",
+    "x": "Wir verkaufen oder teilen deine Daten nicht. Die einzigen beteiligten Dritten sind Google und seine Dienste: AdMob für Werbung (Abschnitt 5), das Bewertungsfenster von Google Play (Abschnitt 6) sowie das Android-Backup (Abschnitt 4), alles von Google verwaltet."
+   },
+   {
+    "t": "h",
+    "x": "8. Speicherdauer und Löschung"
+   },
+   {
+    "t": "p",
+    "x": "Deine Daten bleiben auf deinem Gerät, solange du die App nutzt. Du kannst sie jederzeit löschen, indem du die App-Daten in den Geräteeinstellungen löschst oder die App deinstallierst."
+   },
+   {
+    "t": "h",
+    "x": "9. Minderjährige"
+   },
+   {
+    "t": "p",
+    "x": "Die App richtet sich nicht an Kinder und erhebt nicht wissentlich Informationen von Minderjährigen."
+   },
+   {
+    "t": "h",
+    "x": "10. Sicherheit"
+   },
+   {
+    "t": "p",
+    "x": "Da die Daten nur auf deinem Gerät gespeichert werden, hängt ihr Schutz von der Sicherheit deines Geräts ab. Wir empfehlen, eine Bildschirmsperre zu verwenden."
+   },
+   {
+    "t": "h",
+    "x": "11. Änderungen dieser Erklärung"
+   },
+   {
+    "t": "p",
+    "x": "Wenn sich diese Erklärung ändert, veröffentlichen wir die aktualisierte Version unter derselben Adresse mit dem neuen Datum."
+   },
+   {
+    "t": "h",
+    "x": "12. Kontakt"
+   },
+   {
+    "t": "p",
+    "x": "Bei Fragen zu dieser Erklärung schreibe uns an creativeislandsoftware2@gmail.com."
+   }
+  ]
+ },
+ "it": {
+  "title": "Informativa sulla privacy di Toki",
+  "updated": "Ultimo aggiornamento: 23 novembre 2026",
+  "blocks": [
+   {
+    "t": "p",
+    "x": "Toki («l'app») è un'applicazione di Creative Island Software per concentrarti e studiare con un timer. Questa informativa spiega quali dati usa l'app, dove vengono conservati e con chi vengono condivisi."
+   },
+   {
+    "t": "h",
+    "x": "1. Titolare"
+   },
+   {
+    "t": "p",
+    "x": "Creative Island Software (Bastian Berrios Arancibia), Santa María, Regione di Valparaíso, Cile."
+   },
+   {
+    "t": "p",
+    "x": "Contatto: creativeislandsoftware2@gmail.com"
+   },
+   {
+    "t": "h",
+    "x": "2. Riepilogo"
+   },
+   {
+    "t": "li",
+    "x": "L'app non ha account utente e non richiede la registrazione."
+   },
+   {
+    "t": "li",
+    "x": "I dati che inserisci sono conservati solo sul tuo dispositivo; non vengono inviati ai server dello sviluppatore."
+   },
+   {
+    "t": "li",
+    "x": "L'app non richiede dati personali come e-mail, telefono, posizione o dati bancari."
+   },
+   {
+    "t": "li",
+    "x": "Su Android l'app mostra annunci di Google AdMob, che possono usare dati del tuo dispositivo (vedi sezione 5)."
+   },
+   {
+    "t": "h",
+    "x": "3. Dati che l'app conserva sul tuo dispositivo"
+   },
+   {
+    "t": "p",
+    "x": "Per funzionare, l’app conserva localmente le informazioni che inserisci tu stesso o che vengono generate durante l’uso:"
+   },
+   {
+    "t": "li",
+    "x": "Le tue impostazioni: tipo di timer (Pomodoro, conto alla rovescia o cronometro), durate, stile dell'orologio, tema, colore di accento, lingua, suono e schermo sempre acceso."
+   },
+   {
+    "t": "li",
+    "x": "Le tue statistiche di studio: numero di sessioni e tempo di focus al giorno, e la tua serie di giorni."
+   },
+   {
+    "t": "li",
+    "x": "Lo stato del timer in corso, per poterlo riprendere se il sistema chiude l'app."
+   },
+   {
+    "t": "p",
+    "x": "Questi dati restano nella memoria interna dell'app. Lo sviluppatore non vi ha accesso."
+   },
+   {
+    "t": "p",
+    "x": "Avvisi di fine fase (Android): l'app programma gli avvisi sul tuo dispositivo, con il sistema di sveglie del telefono, e chiede il permesso di mostrare notifiche. Gli avvisi non passano da alcun server e non dipendono da un account."
+   },
+   {
+    "t": "p",
+    "x": "Schermo acceso e suono: mentre il timer è in funzione, l'app chiede al sistema di mantenere lo schermo acceso e riproduce un avviso sonoro generato sul tuo dispositivo. Con questo non viene raccolta alcuna informazione."
+   },
+   {
+    "t": "h",
+    "x": "4. Backup di Google (Android)"
+   },
+   {
+    "t": "p",
+    "x": "L'app non ha una funzione per esportare o importare i tuoi dati. Su Android, se sul telefono è attivo il backup di Google, il sistema può salvare i dati dell'app nel tuo account Google e ripristinarli quando installi l'app su un nuovo telefono. Questo backup è gestito da Google in base alle tue impostazioni e alle sue condizioni; lo sviluppatore non vi ha accesso. Sono inclusi solo le tue impostazioni, le tue statistiche di studio e lo stato del timer; non sono inclusi i dati pubblicitari né il tuo consenso agli annunci. Su Windows non c'è backup: i dati restano solo su quel computer."
+   },
+   {
+    "t": "h",
+    "x": "5. Annunci (versione per Android)"
+   },
+   {
+    "t": "p",
+    "x": "La versione per Android mostra annunci tramite Google AdMob (annunci all'apertura dell'app). Per mostrare e misurare gli annunci, Google e i suoi partner possono raccogliere e usare informazioni dal tuo dispositivo, come l'ID pubblicitario, l'indirizzo IP, dati del dispositivo e dell'app e interazioni con gli annunci. L'app non controlla né riceve questi dati."
+   },
+   {
+    "t": "p",
+    "x": "Gli annunci non vengono mai mostrati durante una sessione né durante una pausa."
+   },
+   {
+    "t": "li",
+    "x": "Nelle regioni in cui la legge lo richiede, l'app chiede il tuo consenso tramite la User Messaging Platform (UMP) di Google prima di richiedere annunci."
+   },
+   {
+    "t": "li",
+    "x": "Puoi reimpostare o eliminare il tuo ID pubblicitario e limitare la personalizzazione degli annunci dalle impostazioni di Android (Impostazioni > Google > Annunci)."
+   },
+   {
+    "t": "li",
+    "x": "Maggiori informazioni: Come Google usa le informazioni di siti o app che utilizzano i suoi servizi (https://policies.google.com/technologies/partner-sites) e l'Informativa sulla privacy di Google (https://policies.google.com/privacy)."
+   },
+   {
+    "t": "li",
+    "x": "Se la legge della tua regione lo richiede, nelle Impostazioni compare l'opzione «Opzioni sulla privacy» per modificare il tuo consenso."
+   },
+   {
+    "t": "p",
+    "x": "La versione per Windows non mostra annunci."
+   },
+   {
+    "t": "h",
+    "x": "6. Altri servizi di Google"
+   },
+   {
+    "t": "li",
+    "x": "Recensioni (Android): l'app può invitarti a valutarla tramite la schermata di recensione di Google Play. Questa schermata è mostrata e gestita da Google Play; l'app non riceve il tuo voto né il tuo commento e non sa se hai lasciato una recensione. La tua recensione è associata al tuo account Google secondo le condizioni di Google."
+   },
+   {
+    "t": "h",
+    "x": "7. Con chi condividiamo i dati"
+   },
+   {
+    "t": "p",
+    "x": "Non vendiamo né condividiamo i tuoi dati. Gli unici terzi coinvolti sono Google e i suoi servizi: AdMob per gli annunci (sezione 5), la schermata di recensione di Google Play (sezione 6) e il backup di Android (sezione 4), tutto gestito da Google."
+   },
+   {
+    "t": "h",
+    "x": "8. Conservazione ed eliminazione"
+   },
+   {
+    "t": "p",
+    "x": "I tuoi dati restano sul tuo dispositivo finché usi l'app. Puoi cancellarli in qualsiasi momento cancellando i dati dell'app dalle impostazioni del dispositivo o disinstallandola."
+   },
+   {
+    "t": "h",
+    "x": "9. Minori"
+   },
+   {
+    "t": "p",
+    "x": "L'app non è rivolta ai bambini e non raccoglie intenzionalmente informazioni di minori."
+   },
+   {
+    "t": "h",
+    "x": "10. Sicurezza"
+   },
+   {
+    "t": "p",
+    "x": "Poiché i dati sono conservati solo sul tuo dispositivo, la loro protezione dipende dalla sicurezza del dispositivo stesso. Ti consigliamo di usare il blocco schermo."
+   },
+   {
+    "t": "h",
+    "x": "11. Modifiche a questa informativa"
+   },
+   {
+    "t": "p",
+    "x": "Se questa informativa cambia, pubblicheremo la versione aggiornata a questo stesso indirizzo, con la nuova data."
+   },
+   {
+    "t": "h",
+    "x": "12. Contatto"
+   },
+   {
+    "t": "p",
+    "x": "Per domande su questa informativa, scrivici a creativeislandsoftware2@gmail.com."
+   }
+  ]
+ },
+ "ja": {
+  "title": "Toki プライバシーポリシー",
+  "updated": "最終更新日：2026年11月23日",
+  "blocks": [
+   {
+    "t": "p",
+    "x": "Toki（以下「本アプリ」）は、Creative Island Software が提供する集中と勉強のためのタイマーアプリです。本ポリシーでは、本アプリが使用するデータ、その保存場所、共有先について説明します。"
+   },
+   {
+    "t": "h",
+    "x": "1. 運営者"
+   },
+   {
+    "t": "p",
+    "x": "Creative Island Software（Bastian Berrios Arancibia）、チリ、バルパライソ州、サンタ・マリア。"
+   },
+   {
+    "t": "p",
+    "x": "連絡先：creativeislandsoftware2@gmail.com"
+   },
+   {
+    "t": "h",
+    "x": "2. 概要"
+   },
+   {
+    "t": "li",
+    "x": "本アプリにはユーザーアカウントがなく、登録も不要です。"
+   },
+   {
+    "t": "li",
+    "x": "入力したデータはお使いの端末にのみ保存され、開発者のサーバーには送信されません。"
+   },
+   {
+    "t": "li",
+    "x": "本アプリは、メールアドレス、電話番号、位置情報、銀行情報などの個人情報を求めません。"
+   },
+   {
+    "t": "li",
+    "x": "Android では、本アプリは Google AdMob の広告を表示し、AdMob は端末のデータを使用することがあります（第5項参照）。"
+   },
+   {
+    "t": "h",
+    "x": "3. 本アプリが端末に保存するデータ"
+   },
+   {
+    "t": "p",
+    "x": "動作のために、本アプリは、ユーザーが入力した情報や、利用に伴って生成される情報を端末内に保存します。"
+   },
+   {
+    "t": "li",
+    "x": "設定：タイマーの種類（ポモドーロ、カウントダウン、ストップウォッチ）、時間、時計のスタイル、テーマ、アクセントカラー、言語、サウンド、画面の常時点灯。"
+   },
+   {
+    "t": "li",
+    "x": "学習の統計：1日ごとのセッション数と集中時間、連続日数。"
+   },
+   {
+    "t": "li",
+    "x": "実行中のタイマーの状態（システムがアプリを終了した場合に再開できるようにするため）。"
+   },
+   {
+    "t": "p",
+    "x": "これらのデータは本アプリの内部ストレージに保存されます。開発者はこれらにアクセスできません。"
+   },
+   {
+    "t": "p",
+    "x": "フェーズ終了の通知（Android）：本アプリはお使いの端末上で、スマートフォンのアラーム機能を使って通知を予約し、通知の表示許可を求めます。通知はサーバーを経由せず、アカウントにも依存しません。"
+   },
+   {
+    "t": "p",
+    "x": "画面の常時点灯とサウンド：タイマーの動作中、本アプリはシステムに画面を点灯したままにするよう要求し、端末上で生成した通知音を再生します。これによって情報が収集されることはありません。"
+   },
+   {
+    "t": "h",
+    "x": "4. Google バックアップ（Android）"
+   },
+   {
+    "t": "p",
+    "x": "本アプリにはデータのエクスポートやインポートの機能はありません。Android でスマートフォンの Google バックアップが有効な場合、システムが本アプリのデータを Google アカウントに保存し、新しいスマートフォンにアプリをインストールしたときに復元することがあります。このバックアップは、お客様の設定と Google の規約に従って Google が管理し、開発者はアクセスできません。対象になるのは、設定、学習の統計、タイマーの状態のみで、広告のデータや広告への同意は含まれません。Windows にはバックアップがなく、データはそのパソコンにのみ保存されます。"
+   },
+   {
+    "t": "h",
+    "x": "5. 広告（Android 版）"
+   },
+   {
+    "t": "p",
+    "x": "Android 版は Google AdMob を通じて広告（アプリ起動時の広告）を表示します。広告の表示と効果測定のために、Google とそのパートナーは、広告ID、IPアドレス、端末やアプリのデータ、広告への操作など、端末の情報を収集・利用することがあります。本アプリはこれらのデータを管理せず、受け取ることもありません。"
+   },
+   {
+    "t": "p",
+    "x": "広告は、セッション中や休憩中には表示されません。"
+   },
+   {
+    "t": "li",
+    "x": "法律で求められている地域では、広告をリクエストする前に、Google のユーザー メッセージング プラットフォーム（UMP）で同意を求めます。"
+   },
+   {
+    "t": "li",
+    "x": "広告IDのリセットや削除、広告のパーソナライズの制限は、Android の設定（設定 > Google > 広告）から行えます。"
+   },
+   {
+    "t": "li",
+    "x": "詳細：Google のサービスを使用するサイトやアプリからの情報を Google がどのように使用するか（https://policies.google.com/technologies/partner-sites）、および Google プライバシー ポリシー（https://policies.google.com/privacy）。"
+   },
+   {
+    "t": "li",
+    "x": "お住まいの地域の法律で求められる場合、設定に「プライバシーオプション」が表示され、同意内容を変更できます。"
+   },
+   {
+    "t": "p",
+    "x": "Windows 版では広告は表示されません。"
+   },
+   {
+    "t": "h",
+    "x": "6. その他の Google サービス"
+   },
+   {
+    "t": "li",
+    "x": "レビュー（Android）：本アプリは、Google Play のレビュー画面で評価をお願いすることがあります。この画面は Google Play が表示・管理するもので、本アプリは評価やコメントを受け取らず、評価したかどうかも把握しません。レビューは Google の規約に従い、Google アカウントに紐づきます。"
+   },
+   {
+    "t": "h",
+    "x": "7. データの共有先"
+   },
+   {
+    "t": "p",
+    "x": "お客様のデータを販売したり共有したりすることはありません。関与する第三者は Google とそのサービスのみです。広告の AdMob（第5項）、Google Play のレビュー画面（第6項）、Android のバックアップ（第4項）で、いずれも Google が管理します。"
+   },
+   {
+    "t": "h",
+    "x": "8. 保管と削除"
+   },
+   {
+    "t": "p",
+    "x": "データは、本アプリを使用している間、お使いの端末に保管されます。端末の設定でアプリのデータを消去する、またはアプリをアンインストールすることで、いつでも削除できます。"
+   },
+   {
+    "t": "h",
+    "x": "9. 未成年者"
+   },
+   {
+    "t": "p",
+    "x": "本アプリは子どもを対象としておらず、未成年者の情報を意図的に収集することはありません。"
+   },
+   {
+    "t": "h",
+    "x": "10. セキュリティ"
+   },
+   {
+    "t": "p",
+    "x": "データはお使いの端末にのみ保存されるため、その保護は端末のセキュリティに依存します。画面ロックの使用をおすすめします。"
+   },
+   {
+    "t": "h",
+    "x": "11. 本ポリシーの変更"
+   },
+   {
+    "t": "p",
+    "x": "本ポリシーを変更した場合は、同じアドレスに新しい日付付きで更新版を公開します。"
+   },
+   {
+    "t": "h",
+    "x": "12. お問い合わせ"
+   },
+   {
+    "t": "p",
+    "x": "本ポリシーについてのご質問は、creativeislandsoftware2@gmail.com までご連絡ください。"
+   }
+  ]
+ },
+ "ko": {
+  "title": "Toki 개인정보 처리방침",
+  "updated": "최종 업데이트: 2026년 11월 23일",
+  "blocks": [
+   {
+    "t": "p",
+    "x": "Toki(이하 \"앱\")은 Creative Island Software가 만든 집중과 공부를 위한 타이머 앱입니다. 이 방침은 앱이 어떤 데이터를 사용하는지, 어디에 저장되는지, 누구와 공유되는지 설명합니다."
+   },
+   {
+    "t": "h",
+    "x": "1. 운영자"
+   },
+   {
+    "t": "p",
+    "x": "Creative Island Software(Bastian Berrios Arancibia), 칠레 발파라이소주 산타 마리아."
+   },
+   {
+    "t": "p",
+    "x": "연락처: creativeislandsoftware2@gmail.com"
+   },
+   {
+    "t": "h",
+    "x": "2. 요약"
+   },
+   {
+    "t": "li",
+    "x": "앱에는 사용자 계정이 없으며 가입을 요구하지 않습니다."
+   },
+   {
+    "t": "li",
+    "x": "입력한 데이터는 사용자의 기기에만 저장되며 개발자의 서버로 전송되지 않습니다."
+   },
+   {
+    "t": "li",
+    "x": "앱은 이메일, 전화번호, 위치, 금융 정보 같은 개인 정보를 요구하지 않습니다."
+   },
+   {
+    "t": "li",
+    "x": "Android에서는 앱이 Google AdMob 광고를 표시하며, AdMob은 기기의 데이터를 사용할 수 있습니다(5항 참조)."
+   },
+   {
+    "t": "h",
+    "x": "3. 앱이 기기에 저장하는 데이터"
+   },
+   {
+    "t": "p",
+    "x": "앱이 작동하려면 직접 입력했거나 사용하면서 생성된 정보를 기기에 저장합니다."
+   },
+   {
+    "t": "li",
+    "x": "설정: 타이머 종류(뽀모도로, 카운트다운, 스톱워치), 시간, 시계 스타일, 테마, 강조 색상, 언어, 소리, 화면 켜짐 유지."
+   },
+   {
+    "t": "li",
+    "x": "학습 통계: 하루별 세션 수와 집중 시간, 연속 일수."
+   },
+   {
+    "t": "li",
+    "x": "진행 중인 타이머의 상태(시스템이 앱을 종료해도 이어서 사용할 수 있도록)."
+   },
+   {
+    "t": "p",
+    "x": "이 데이터는 앱의 내부 저장소에 보관됩니다. 개발자는 이 데이터에 접근할 수 없습니다."
+   },
+   {
+    "t": "p",
+    "x": "단계 종료 알림(Android): 앱이 사용자의 기기에서 휴대전화의 알람 기능으로 알림을 예약하고 알림 표시 권한을 요청합니다. 알림은 어떤 서버도 거치지 않으며 계정에 의존하지 않습니다."
+   },
+   {
+    "t": "p",
+    "x": "화면 켜짐 유지와 소리: 타이머가 작동하는 동안 앱은 시스템에 화면을 켜 두도록 요청하고, 기기에서 생성한 알림음을 재생합니다. 이로 인해 수집되는 정보는 없습니다."
+   },
+   {
+    "t": "h",
+    "x": "4. Google 백업(Android)"
+   },
+   {
+    "t": "p",
+    "x": "앱에는 데이터를 내보내거나 가져오는 기능이 없습니다. Android에서 휴대전화의 Google 백업이 켜져 있으면, 시스템이 앱 데이터를 Google 계정에 저장했다가 새 휴대전화에 앱을 설치할 때 복원할 수 있습니다. 이 백업은 사용자의 설정과 Google의 약관에 따라 Google이 관리하며, 개발자는 접근할 수 없습니다. 설정, 학습 통계, 타이머 상태만 포함되며 광고 데이터와 광고 동의 정보는 포함되지 않습니다. Windows에는 백업이 없으며 데이터는 해당 컴퓨터에만 저장됩니다."
+   },
+   {
+    "t": "h",
+    "x": "5. 광고(Android 버전)"
+   },
+   {
+    "t": "p",
+    "x": "Android 버전은 Google AdMob을 통해 광고(앱을 열 때 나오는 광고)를 표시합니다. 광고를 표시하고 측정하기 위해 Google과 파트너는 광고 ID, IP 주소, 기기 및 앱 데이터, 광고 상호작용 등 기기의 정보를 수집하고 사용할 수 있습니다. 앱은 이 데이터를 관리하거나 수신하지 않습니다."
+   },
+   {
+    "t": "p",
+    "x": "광고는 세션 중이나 휴식 중에는 표시되지 않습니다."
+   },
+   {
+    "t": "li",
+    "x": "법에서 요구하는 지역에서는 광고를 요청하기 전에 Google의 사용자 메시지 플랫폼(UMP)을 통해 동의를 요청합니다."
+   },
+   {
+    "t": "li",
+    "x": "Android 설정(설정 > Google > 광고)에서 광고 ID를 재설정하거나 삭제하고 맞춤 광고를 제한할 수 있습니다."
+   },
+   {
+    "t": "li",
+    "x": "자세한 정보: Google 서비스를 사용하는 사이트 또는 앱의 정보를 Google이 사용하는 방법(https://policies.google.com/technologies/partner-sites) 및 Google 개인정보처리방침(https://policies.google.com/privacy)."
+   },
+   {
+    "t": "li",
+    "x": "지역 법률에서 요구하는 경우 설정에 '개인정보 옵션'이 표시되어 동의 내용을 변경할 수 있습니다."
+   },
+   {
+    "t": "p",
+    "x": "Windows 버전에는 광고가 표시되지 않습니다."
+   },
+   {
+    "t": "h",
+    "x": "6. 기타 Google 서비스"
+   },
+   {
+    "t": "li",
+    "x": "리뷰(Android): 앱이 Google Play 리뷰 화면으로 평가를 요청할 수 있습니다. 이 화면은 Google Play가 표시하고 관리하며, 앱은 평점이나 댓글을 받지 않고 평가했는지도 알지 못합니다. 리뷰는 Google의 약관에 따라 Google 계정과 연결됩니다."
+   },
+   {
+    "t": "h",
+    "x": "7. 데이터 공유 대상"
+   },
+   {
+    "t": "p",
+    "x": "사용자의 데이터를 판매하거나 공유하지 않습니다. 관련된 제3자는 Google과 그 서비스뿐입니다. 광고를 위한 AdMob(5항), Google Play 리뷰 화면(6항), Android 백업(4항)이며, 모두 Google이 관리합니다."
+   },
+   {
+    "t": "h",
+    "x": "8. 보관 및 삭제"
+   },
+   {
+    "t": "p",
+    "x": "데이터는 앱을 사용하는 동안 기기에 보관됩니다. 기기 설정에서 앱 데이터를 지우거나, 앱을 삭제하면 언제든지 데이터를 지울 수 있습니다."
+   },
+   {
+    "t": "h",
+    "x": "9. 아동"
+   },
+   {
+    "t": "p",
+    "x": "앱은 아동을 대상으로 하지 않으며 미성년자의 정보를 의도적으로 수집하지 않습니다."
+   },
+   {
+    "t": "h",
+    "x": "10. 보안"
+   },
+   {
+    "t": "p",
+    "x": "데이터가 기기에만 저장되므로 보호 수준은 기기의 보안에 달려 있습니다. 화면 잠금을 사용하시기 바랍니다."
+   },
+   {
+    "t": "h",
+    "x": "11. 방침 변경"
+   },
+   {
+    "t": "p",
+    "x": "이 방침이 변경되면 같은 주소에 새 날짜와 함께 업데이트된 버전을 게시합니다."
+   },
+   {
+    "t": "h",
+    "x": "12. 문의"
+   },
+   {
+    "t": "p",
+    "x": "이 방침에 대한 문의는 creativeislandsoftware2@gmail.com으로 보내 주세요."
+   }
+  ]
+ }
+}

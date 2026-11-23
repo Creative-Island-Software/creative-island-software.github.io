@@ -1,0 +1,188 @@
+{
+ "es": {
+  "title": "Política de privacidad de Bolsillo Claro",
+  "updated": "Última actualización: 15 de noviembre de 2026",
+  "blocks": [
+   {
+    "t": "p",
+    "x": "Bolsillo Claro (en adelante, \"la app\") es una aplicación de Creative Island Software para controlar gastos hormiga y el cupo de tus tarjetas de crédito. Esta política explica qué datos usa la app, dónde se guardan y con quién se comparten."
+   },
+   {
+    "t": "h",
+    "x": "1. Responsable"
+   },
+   {
+    "t": "p",
+    "x": "Creative Island Software (Bastian Berrios Arancibia), Santa María, Región de Valparaíso, Chile."
+   },
+   {
+    "t": "p",
+    "x": "Contacto: creativeislandsoftware2@gmail.com"
+   },
+   {
+    "t": "h",
+    "x": "2. Resumen"
+   },
+   {
+    "t": "li",
+    "x": "La app no tiene cuentas de usuario ni pide registro."
+   },
+   {
+    "t": "li",
+    "x": "Los datos que ingresas se guardan solo en tu dispositivo; no se envían a servidores del desarrollador."
+   },
+   {
+    "t": "li",
+    "x": "La app no te pide números de tarjeta, claves ni datos bancarios."
+   },
+   {
+    "t": "li",
+    "x": "La app no incluye herramientas de analítica ni de informes de fallos de terceros."
+   },
+   {
+    "t": "li",
+    "x": "En Android, la app muestra un anuncio de Google AdMob y puede mostrar la ventana de valoración de Google Play (ver secciones 4 y 5)."
+   },
+   {
+    "t": "h",
+    "x": "3. Datos que guarda la app en tu dispositivo"
+   },
+   {
+    "t": "p",
+    "x": "Para funcionar, la app guarda localmente la información que tú mismo escribes o eliges:"
+   },
+   {
+    "t": "li",
+    "x": "Tus tarjetas: nombre, cupo total, monto utilizado y, si los indicas, los días de cierre y de pago."
+   },
+   {
+    "t": "li",
+    "x": "El historial de pagos y gastos de cada tarjeta."
+   },
+   {
+    "t": "li",
+    "x": "Tus gastos: descripción, monto, fecha, categoría, la tarjeta asociada si eliges una y el número de cuotas, si corresponde."
+   },
+   {
+    "t": "li",
+    "x": "Tus gastos recurrentes y tu meta mensual de gastos, si las configuras."
+   },
+   {
+    "t": "li",
+    "x": "Tus preferencias: moneda y tema (claro u oscuro)."
+   },
+   {
+    "t": "li",
+    "x": "En Android, unos contadores internos que sirven solo para decidir cuándo sugerirte valorar la app: la fecha del primer uso, la cantidad de gastos que has agregado y la fecha y número de veces que se te sugirió. No contienen el contenido de tus gastos y no se envían a ningún lugar."
+   },
+   {
+    "t": "p",
+    "x": "Estos datos permanecen en el almacenamiento interno de la app. El desarrollador no tiene acceso a ellos."
+   },
+   {
+    "t": "p",
+    "x": "Según la configuración de tu dispositivo, el sistema operativo (por ejemplo, la copia de seguridad automática de Android) puede incluir los datos de la app en las copias de seguridad de tu cuenta."
+   },
+   {
+    "t": "p",
+    "x": "Copia de seguridad manual: la opción \"Copia de seguridad\" de Ajustes genera un texto con tus datos que tú copias y guardas donde quieras. La app no lo envía a ningún lugar. Si lo pegas o lo guardas en otro servicio (por ejemplo, una nota o un correo), ese servicio lo trata según sus propias condiciones."
+   },
+   {
+    "t": "h",
+    "x": "4. Anuncios (versión para Android)"
+   },
+   {
+    "t": "p",
+    "x": "La versión para Android muestra un anuncio de apertura a pantalla completa mediante Google AdMob. Para mostrar y medir anuncios, Google y sus socios pueden recopilar y usar información de tu dispositivo, como el identificador de publicidad, la dirección IP, datos del dispositivo y de la app, e interacciones con los anuncios. La app no controla ni recibe esos datos."
+   },
+   {
+    "t": "li",
+    "x": "En las regiones donde la ley lo exige, la app solicita tu consentimiento mediante la plataforma de mensajes de usuario (UMP) de Google antes de pedir anuncios."
+   },
+   {
+    "t": "li",
+    "x": "Puedes restablecer o eliminar tu identificador de publicidad y limitar la personalización de anuncios desde los ajustes de Android (Ajustes > Google > Anuncios)."
+   },
+   {
+    "t": "li",
+    "x": "Más información:"
+   },
+   {
+    "t": "p",
+    "x": "Cómo usa Google la información de sitios o apps que usan sus servicios: https://policies.google.com/technologies/partner-sites"
+   },
+   {
+    "t": "p",
+    "x": "Política de privacidad de Google: https://policies.google.com/privacy"
+   },
+   {
+    "t": "p",
+    "x": "La versión para Windows no muestra anuncios ni recopila datos."
+   },
+   {
+    "t": "h",
+    "x": "5. Valoración de la app (versión para Android)"
+   },
+   {
+    "t": "p",
+    "x": "Con el tiempo, la app puede mostrarte la ventana de valoración de Google Play, y en Ajustes hay un botón para abrir la ficha de la app en Google Play. Esa ventana la muestra y la gestiona Google Play: la app no recibe ni guarda tu puntuación ni tu comentario, y tampoco sabe si valoraste o no. Google trata esa información según su política de privacidad: https://policies.google.com/privacy"
+   },
+   {
+    "t": "p",
+    "x": "La versión para Windows no incluye esta función."
+   },
+   {
+    "t": "h",
+    "x": "6. Con quién compartimos datos"
+   },
+   {
+    "t": "p",
+    "x": "No vendemos ni compartimos tus datos. El único tercero involucrado es Google, en el marco del anuncio de AdMob descrito en la sección 4 y de la ventana de valoración de Google Play descrita en la sección 5."
+   },
+   {
+    "t": "p",
+    "x": "La app incluye, al pie del menú, un enlace al perfil del autor en GitHub. Solo se abre en tu navegador si tú lo tocas, y desde ese momento rige la política de GitHub."
+   },
+   {
+    "t": "h",
+    "x": "7. Conservación y eliminación"
+   },
+   {
+    "t": "p",
+    "x": "Tus datos se conservan en tu dispositivo mientras uses la app. Puedes borrarlos en cualquier momento eliminando tarjetas y gastos desde la app, borrando los datos de la app en los ajustes de tu dispositivo o desinstalándola."
+   },
+   {
+    "t": "h",
+    "x": "8. Menores de edad"
+   },
+   {
+    "t": "p",
+    "x": "La app no está dirigida a niños y no recopila intencionalmente información de menores."
+   },
+   {
+    "t": "h",
+    "x": "9. Seguridad"
+   },
+   {
+    "t": "p",
+    "x": "Como los datos se guardan solo en tu dispositivo, su protección depende de la seguridad del mismo. Te recomendamos usar bloqueo de pantalla. Si guardas una copia de seguridad manual, protégela como cualquier otro dato financiero personal."
+   },
+   {
+    "t": "h",
+    "x": "10. Cambios en esta política"
+   },
+   {
+    "t": "p",
+    "x": "Si esta política cambia, publicaremos la versión actualizada en esta misma dirección, con su nueva fecha."
+   },
+   {
+    "t": "h",
+    "x": "11. Contacto"
+   },
+   {
+    "t": "p",
+    "x": "Si tienes preguntas sobre esta política, escríbenos a creativeislandsoftware2@gmail.com."
+   }
+  ]
+ }
+}

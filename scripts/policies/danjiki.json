@@ -1,0 +1,1618 @@
+{
+ "en": {
+  "title": "Danjiki Privacy Policy",
+  "updated": "Last updated: November 23, 2026",
+  "blocks": [
+   {
+    "t": "p",
+    "x": "Danjiki (hereinafter, \"the app\") is an app by Creative Island Software for tracking your intermittent fasting. This policy explains what data the app uses, where it is stored and who it is shared with."
+   },
+   {
+    "t": "h",
+    "x": "1. Controller"
+   },
+   {
+    "t": "p",
+    "x": "Creative Island Software (Bastian Berrios Arancibia), Santa María, Valparaíso Region, Chile."
+   },
+   {
+    "t": "p",
+    "x": "Contact: creativeislandsoftware2@gmail.com"
+   },
+   {
+    "t": "h",
+    "x": "2. Summary"
+   },
+   {
+    "t": "li",
+    "x": "The app has no user accounts and does not ask you to register."
+   },
+   {
+    "t": "li",
+    "x": "The data you enter is stored only on your device; it is not sent to the developer's servers (the developer has none)."
+   },
+   {
+    "t": "li",
+    "x": "The app does not ask for personal data such as email, phone number, location or banking details."
+   },
+   {
+    "t": "li",
+    "x": "The app loads its fonts from Google Fonts (see section 7)."
+   },
+   {
+    "t": "li",
+    "x": "On Android, the app shows an ad from Google AdMob when it opens, which may use data from your device (see section 6)."
+   },
+   {
+    "t": "h",
+    "x": "3. Data the app stores on your device"
+   },
+   {
+    "t": "p",
+    "x": "To work, the app stores locally the information you enter yourself or that is generated as you use it:"
+   },
+   {
+    "t": "li",
+    "x": "Your fasts: start and end time, chosen plan (for example 16-8), history, and the optional note you can write about how you felt."
+   },
+   {
+    "t": "li",
+    "x": "Your optional personal data: weight entries (in kg or lb), height, age, target weight, and the values calculated from them (BMI, streaks, statistics)."
+   },
+   {
+    "t": "li",
+    "x": "Your preferences: language, theme (light or dark), weight unit, notifications and reminders."
+   },
+   {
+    "t": "li",
+    "x": "An internal counter used only to decide when the app may offer you to rate it (see section 7)."
+   },
+   {
+    "t": "p",
+    "x": "This data stays in the app's internal storage. The developer has no access to it."
+   },
+   {
+    "t": "h",
+    "x": "4. Google backup (Android)"
+   },
+   {
+    "t": "p",
+    "x": "The Android version allows Android's automatic backup. If you have Google backup turned on in your phone, the app's stored data (fasts, weight entries, profile, preferences and the state shown by the widget) may be included in the backup of your Google account and restored on a new phone. That backup belongs to your Google account and is handled by Google under its own terms; the developer has no access to it. It does not include the ad or consent preferences of the device. You can turn the backup off or delete it from your phone's and Google account's settings."
+   },
+   {
+    "t": "h",
+    "x": "5. Notifications, widget and Android permissions"
+   },
+   {
+    "t": "p",
+    "x": "The app can show fasting stage alerts, a goal-reached alert, optional reminders (to start fasting or to weigh in), a notification with the timer and a home screen widget. All of this is generated inside your device, without sending information to any server. To do so, the app uses these permissions:"
+   },
+   {
+    "t": "li",
+    "x": "Notifications: to show alerts, reminders and the timer."
+   },
+   {
+    "t": "li",
+    "x": "Run at startup: to restore the fasting notification and widget after a reboot."
+   },
+   {
+    "t": "li",
+    "x": "Internet and network state, and advertising ID: for ads and fonts (see sections 6 and 7)."
+   },
+   {
+    "t": "p",
+    "x": "The ad components also include technical permissions (for example, to run tasks in the background) that serve only that purpose."
+   },
+   {
+    "t": "p",
+    "x": "The app does not request access to your location, contacts, camera, microphone or files."
+   },
+   {
+    "t": "h",
+    "x": "6. Ads (Android version)"
+   },
+   {
+    "t": "p",
+    "x": "The Android version shows an ad when the app opens, through Google AdMob. To show and measure ads, Google and its partners may collect and use information from your device, such as the advertising ID, IP address, device and app data, and ad interactions. The app does not control or receive that data, and it does not send your fasting, weight or profile data to AdMob."
+   },
+   {
+    "t": "li",
+    "x": "In regions where the law requires it, the app asks for your consent through Google's User Messaging Platform (UMP) before requesting ads."
+   },
+   {
+    "t": "li",
+    "x": "You can reset or delete your advertising ID and limit ad personalization from Android settings (Settings > Google > Ads)."
+   },
+   {
+    "t": "li",
+    "x": "More information: How Google uses information from sites or apps that use its services (https://policies.google.com/technologies/partner-sites) and Google's Privacy Policy (https://policies.google.com/privacy)."
+   },
+   {
+    "t": "p",
+    "x": "The Windows version shows no ads."
+   },
+   {
+    "t": "h",
+    "x": "7. Other Google services: fonts and app rating"
+   },
+   {
+    "t": "li",
+    "x": "Fonts: to display text, the app downloads the Quicksand and Nunito fonts from Google Fonts servers (fonts.googleapis.com and fonts.gstatic.com). When doing so, Google receives your IP address and technical data of your device, as described in https://developers.google.com/fonts/faq/privacy. No fasting, weight or profile data is sent. This also happens in the Windows version."
+   },
+   {
+    "t": "li",
+    "x": "App rating (Android): after you complete several fasts, the app may show you Google Play's rating window, a few times at most and never when the app opens. That window is run by Google Play under its own policies: the app does not receive your rating or comment. The \"Rate Danjiki\" button in Settings opens the app's page in Google Play."
+   },
+   {
+    "t": "h",
+    "x": "8. Who we share data with"
+   },
+   {
+    "t": "p",
+    "x": "We do not sell or share your data. The third party involved is Google, within the scope of the ads, fonts, rating window and backup described above."
+   },
+   {
+    "t": "h",
+    "x": "9. Retention and deletion"
+   },
+   {
+    "t": "p",
+    "x": "Your data is kept on your device for as long as you use the app. You can delete it at any time by removing fasts and weight entries from the app, clearing the app's data in your device settings, or uninstalling it. If you use Google backup, you can also delete that backup from your Google account."
+   },
+   {
+    "t": "h",
+    "x": "10. Children"
+   },
+   {
+    "t": "p",
+    "x": "The app is not directed at children and does not knowingly collect information from minors."
+   },
+   {
+    "t": "h",
+    "x": "11. Security"
+   },
+   {
+    "t": "p",
+    "x": "Because the data is stored on your device, its protection depends on your device's security. We recommend using a screen lock."
+   },
+   {
+    "t": "h",
+    "x": "12. Health notice"
+   },
+   {
+    "t": "p",
+    "x": "Danjiki does not provide medical advice and does not replace consulting a professional. Talk to your doctor before you start fasting, especially if you are pregnant, have a health condition or take medication."
+   },
+   {
+    "t": "h",
+    "x": "13. Changes to this policy"
+   },
+   {
+    "t": "p",
+    "x": "If this policy changes, we will publish the updated version at this same address, with its new date."
+   },
+   {
+    "t": "h",
+    "x": "14. Contact"
+   },
+   {
+    "t": "p",
+    "x": "If you have questions about this policy, write to us at creativeislandsoftware2@gmail.com."
+   }
+  ]
+ },
+ "es": {
+  "title": "Política de privacidad de Danjiki",
+  "updated": "Última actualización: 23 de noviembre de 2026",
+  "blocks": [
+   {
+    "t": "p",
+    "x": "Danjiki (en adelante, \"la app\") es una aplicación de Creative Island Software para registrar tu ayuno intermitente. Esta política explica qué datos usa la app, dónde se guardan y con quién se comparten."
+   },
+   {
+    "t": "h",
+    "x": "1. Responsable"
+   },
+   {
+    "t": "p",
+    "x": "Creative Island Software (Bastian Berrios Arancibia), Santa María, Región de Valparaíso, Chile."
+   },
+   {
+    "t": "p",
+    "x": "Contacto: creativeislandsoftware2@gmail.com"
+   },
+   {
+    "t": "h",
+    "x": "2. Resumen"
+   },
+   {
+    "t": "li",
+    "x": "La app no tiene cuentas de usuario ni pide registro."
+   },
+   {
+    "t": "li",
+    "x": "Los datos que ingresas se guardan solo en tu dispositivo; no se envían a servidores del desarrollador (no tiene)."
+   },
+   {
+    "t": "li",
+    "x": "La app no te pide datos personales como correo, teléfono, ubicación ni datos bancarios."
+   },
+   {
+    "t": "li",
+    "x": "La app carga sus fuentes de texto desde Google Fonts (ver sección 7)."
+   },
+   {
+    "t": "li",
+    "x": "En Android, la app muestra un anuncio de Google AdMob al abrirse, que puede usar datos de tu dispositivo (ver sección 6)."
+   },
+   {
+    "t": "h",
+    "x": "3. Datos que guarda la app en tu dispositivo"
+   },
+   {
+    "t": "p",
+    "x": "Para funcionar, la app guarda localmente la información que tú mismo ingresas o que se genera al usarla:"
+   },
+   {
+    "t": "li",
+    "x": "Tus ayunos: hora de inicio y de fin, plan elegido (por ejemplo 16-8), historial y la nota opcional que puedes escribir sobre cómo te sentiste."
+   },
+   {
+    "t": "li",
+    "x": "Tus datos personales opcionales: registros de peso (en kg o lb), estatura, edad, peso objetivo y los valores que se calculan con ellos (IMC, rachas y estadísticas)."
+   },
+   {
+    "t": "li",
+    "x": "Tus preferencias: idioma, tema (claro u oscuro), unidad de peso, notificaciones y recordatorios."
+   },
+   {
+    "t": "li",
+    "x": "Un contador interno que solo sirve para decidir cuándo la app puede ofrecerte valorarla (ver sección 7)."
+   },
+   {
+    "t": "p",
+    "x": "Estos datos permanecen en el almacenamiento interno de la app. El desarrollador no tiene acceso a ellos."
+   },
+   {
+    "t": "h",
+    "x": "4. Copia de seguridad de Google (Android)"
+   },
+   {
+    "t": "p",
+    "x": "La versión para Android permite la copia de seguridad automática de Android. Si tienes activada la copia de seguridad de Google en tu teléfono, los datos que guarda la app (ayunos, registros de peso, perfil, preferencias y el estado que muestra el widget) pueden incluirse en la copia de tu cuenta de Google y restaurarse en un teléfono nuevo. Esa copia pertenece a tu cuenta de Google y la gestiona Google bajo sus propias condiciones; el desarrollador no tiene acceso a ella. No incluye las preferencias de anuncios ni de consentimiento del dispositivo. Puedes desactivar la copia o borrarla desde los ajustes de tu teléfono y de tu cuenta de Google."
+   },
+   {
+    "t": "h",
+    "x": "5. Notificaciones, widget y permisos de Android"
+   },
+   {
+    "t": "p",
+    "x": "La app puede mostrar avisos de etapa del ayuno, aviso de meta cumplida, recordatorios opcionales (para empezar a ayunar o para pesarte), una notificación con el cronómetro y un widget en la pantalla de inicio. Todo se genera dentro de tu dispositivo, sin enviar información a ningún servidor. Para ello, la app usa estos permisos:"
+   },
+   {
+    "t": "li",
+    "x": "Notificaciones: para mostrar los avisos, los recordatorios y el cronómetro."
+   },
+   {
+    "t": "li",
+    "x": "Inicio al encender el teléfono: para restaurar la notificación y el widget del ayuno tras reiniciar."
+   },
+   {
+    "t": "li",
+    "x": "Internet y estado de la red, e identificador de publicidad: para los anuncios y las fuentes (ver secciones 6 y 7)."
+   },
+   {
+    "t": "p",
+    "x": "Los componentes de anuncios incluyen además permisos técnicos (por ejemplo, para ejecutar tareas en segundo plano) que sirven solo a ese fin."
+   },
+   {
+    "t": "p",
+    "x": "La app no solicita acceso a tu ubicación, contactos, cámara, micrófono ni archivos."
+   },
+   {
+    "t": "h",
+    "x": "6. Anuncios (versión para Android)"
+   },
+   {
+    "t": "p",
+    "x": "La versión para Android muestra un anuncio al abrir la app, mediante Google AdMob. Para mostrar y medir anuncios, Google y sus socios pueden recopilar y usar información de tu dispositivo, como el identificador de publicidad, la dirección IP, datos del dispositivo y de la app, e interacciones con los anuncios. La app no controla ni recibe esos datos, y no envía a AdMob tus datos de ayuno, peso ni perfil."
+   },
+   {
+    "t": "li",
+    "x": "En las regiones donde la ley lo exige, la app solicita tu consentimiento mediante la plataforma de mensajes de usuario (UMP) de Google antes de pedir anuncios."
+   },
+   {
+    "t": "li",
+    "x": "Puedes restablecer o eliminar tu identificador de publicidad y limitar la personalización de anuncios desde los ajustes de Android (Ajustes > Google > Anuncios)."
+   },
+   {
+    "t": "li",
+    "x": "Más información: Cómo usa Google la información de sitios o apps que usan sus servicios (https://policies.google.com/technologies/partner-sites) y la Política de privacidad de Google (https://policies.google.com/privacy)."
+   },
+   {
+    "t": "p",
+    "x": "La versión para Windows no muestra anuncios."
+   },
+   {
+    "t": "h",
+    "x": "7. Otros servicios de Google: fuentes y valoración de la app"
+   },
+   {
+    "t": "li",
+    "x": "Fuentes: para mostrar el texto, la app descarga las fuentes Quicksand y Nunito desde los servidores de Google Fonts (fonts.googleapis.com y fonts.gstatic.com). Al hacerlo, Google recibe tu dirección IP y datos técnicos de tu dispositivo, según se describe en https://developers.google.com/fonts/faq/privacy. No se envían datos de ayuno, peso ni perfil. Esto ocurre también en la versión para Windows."
+   },
+   {
+    "t": "li",
+    "x": "Valoración de la app (Android): cuando ya has completado varios ayunos, la app puede mostrarte la ventana de valoración de Google Play, unas pocas veces como máximo y nunca al abrir la app. Esa ventana la gestiona Google Play bajo sus propias políticas: la app no recibe tu valoración ni tu comentario. El botón \"Valorar Danjiki\" de Ajustes abre la página de la app en Google Play."
+   },
+   {
+    "t": "h",
+    "x": "8. Con quién compartimos datos"
+   },
+   {
+    "t": "p",
+    "x": "No vendemos ni compartimos tus datos. El tercero involucrado es Google, en el marco de los anuncios, las fuentes, la ventana de valoración y la copia de seguridad descritos arriba."
+   },
+   {
+    "t": "h",
+    "x": "9. Conservación y eliminación"
+   },
+   {
+    "t": "p",
+    "x": "Tus datos se conservan en tu dispositivo mientras uses la app. Puedes borrarlos en cualquier momento eliminando ayunos y registros de peso desde la app, borrando los datos de la app en los ajustes de tu dispositivo o desinstalándola. Si usas la copia de seguridad de Google, también puedes borrar esa copia desde tu cuenta de Google."
+   },
+   {
+    "t": "h",
+    "x": "10. Menores de edad"
+   },
+   {
+    "t": "p",
+    "x": "La app no está dirigida a niños y no recopila intencionalmente información de menores."
+   },
+   {
+    "t": "h",
+    "x": "11. Seguridad"
+   },
+   {
+    "t": "p",
+    "x": "Como los datos se guardan en tu dispositivo, su protección depende de la seguridad del mismo. Te recomendamos usar bloqueo de pantalla."
+   },
+   {
+    "t": "h",
+    "x": "12. Aviso de salud"
+   },
+   {
+    "t": "p",
+    "x": "Danjiki no ofrece asesoramiento médico y no sustituye la consulta con un profesional. Consulta a tu médico antes de empezar a ayunar, sobre todo si estás embarazada, tienes alguna condición de salud o tomas medicamentos."
+   },
+   {
+    "t": "h",
+    "x": "13. Cambios en esta política"
+   },
+   {
+    "t": "p",
+    "x": "Si esta política cambia, publicaremos la versión actualizada en esta misma dirección, con su nueva fecha."
+   },
+   {
+    "t": "h",
+    "x": "14. Contacto"
+   },
+   {
+    "t": "p",
+    "x": "Si tienes preguntas sobre esta política, escríbenos a creativeislandsoftware2@gmail.com."
+   }
+  ]
+ },
+ "pt": {
+  "title": "Política de Privacidade do Danjiki",
+  "updated": "Última atualização: 23 de novembro de 2026",
+  "blocks": [
+   {
+    "t": "p",
+    "x": "O Danjiki (doravante, \"o app\") é um aplicativo da Creative Island Software para registrar o seu jejum intermitente. Esta política explica quais dados o app usa, onde são armazenados e com quem são compartilhados."
+   },
+   {
+    "t": "h",
+    "x": "1. Responsável"
+   },
+   {
+    "t": "p",
+    "x": "Creative Island Software (Bastian Berrios Arancibia), Santa María, Região de Valparaíso, Chile."
+   },
+   {
+    "t": "p",
+    "x": "Contato: creativeislandsoftware2@gmail.com"
+   },
+   {
+    "t": "h",
+    "x": "2. Resumo"
+   },
+   {
+    "t": "li",
+    "x": "O app não tem contas de usuário nem pede cadastro."
+   },
+   {
+    "t": "li",
+    "x": "Os dados que você informa ficam armazenados somente no seu dispositivo; não são enviados a servidores do desenvolvedor (que não possui)."
+   },
+   {
+    "t": "li",
+    "x": "O app não pede dados pessoais como e-mail, telefone, localização ou dados bancários."
+   },
+   {
+    "t": "li",
+    "x": "O app carrega suas fontes de texto do Google Fonts (veja a seção 7)."
+   },
+   {
+    "t": "li",
+    "x": "No Android, o app exibe um anúncio do Google AdMob ao ser aberto, que pode usar dados do seu dispositivo (veja a seção 6)."
+   },
+   {
+    "t": "h",
+    "x": "3. Dados que o app armazena no seu dispositivo"
+   },
+   {
+    "t": "p",
+    "x": "Para funcionar, o app armazena localmente as informações que você mesmo insere ou que são geradas durante o uso:"
+   },
+   {
+    "t": "li",
+    "x": "Seus jejuns: horário de início e de término, plano escolhido (por exemplo, 16-8), histórico e a anotação opcional que você pode escrever sobre como se sentiu."
+   },
+   {
+    "t": "li",
+    "x": "Seus dados pessoais opcionais: registros de peso (em kg ou lb), altura, idade, peso-alvo e os valores calculados com eles (IMC, sequências e estatísticas)."
+   },
+   {
+    "t": "li",
+    "x": "Suas preferências: idioma, tema (claro ou escuro), unidade de peso, notificações e lembretes."
+   },
+   {
+    "t": "li",
+    "x": "Um contador interno usado apenas para decidir quando o app pode lhe oferecer a avaliação (veja a seção 7)."
+   },
+   {
+    "t": "p",
+    "x": "Esses dados permanecem no armazenamento interno do app. O desenvolvedor não tem acesso a eles."
+   },
+   {
+    "t": "h",
+    "x": "4. Backup do Google (Android)"
+   },
+   {
+    "t": "p",
+    "x": "A versão para Android permite o backup automático do Android. Se o backup do Google estiver ativado no seu telefone, os dados armazenados pelo app (jejuns, registros de peso, perfil, preferências e o estado exibido pelo widget) podem ser incluídos no backup da sua conta Google e restaurados em um telefone novo. Esse backup pertence à sua conta Google e é gerenciado pelo Google conforme seus próprios termos; o desenvolvedor não tem acesso a ele. Ele não inclui as preferências de anúncios nem de consentimento do dispositivo. Você pode desativar o backup ou excluí-lo nas configurações do telefone e da sua conta Google."
+   },
+   {
+    "t": "h",
+    "x": "5. Notificações, widget e permissões do Android"
+   },
+   {
+    "t": "p",
+    "x": "O app pode exibir avisos de etapa do jejum, aviso de meta atingida, lembretes opcionais (para começar a jejuar ou se pesar), uma notificação com o cronômetro e um widget na tela inicial. Tudo é gerado dentro do seu dispositivo, sem enviar informações a nenhum servidor. Para isso, o app usa estas permissões:"
+   },
+   {
+    "t": "li",
+    "x": "Notificações: para exibir os avisos, os lembretes e o cronômetro."
+   },
+   {
+    "t": "li",
+    "x": "Iniciar ao ligar o telefone: para restaurar a notificação e o widget do jejum após reiniciar."
+   },
+   {
+    "t": "li",
+    "x": "Internet e estado da rede, e identificador de publicidade: para os anúncios e as fontes (veja as seções 6 e 7)."
+   },
+   {
+    "t": "p",
+    "x": "Os componentes de anúncios também incluem permissões técnicas (por exemplo, para executar tarefas em segundo plano) que servem apenas a essa finalidade."
+   },
+   {
+    "t": "p",
+    "x": "O app não solicita acesso à sua localização, contatos, câmera, microfone nem arquivos."
+   },
+   {
+    "t": "h",
+    "x": "6. Anúncios (versão para Android)"
+   },
+   {
+    "t": "p",
+    "x": "A versão para Android exibe um anúncio ao abrir o app, por meio do Google AdMob. Para exibir e medir anúncios, o Google e seus parceiros podem coletar e usar informações do seu dispositivo, como o identificador de publicidade, o endereço IP, dados do dispositivo e do app e interações com os anúncios. O app não controla nem recebe esses dados e não envia ao AdMob seus dados de jejum, peso ou perfil."
+   },
+   {
+    "t": "li",
+    "x": "Nas regiões em que a lei exige, o app solicita o seu consentimento por meio da plataforma de mensagens do usuário (UMP) do Google antes de solicitar anúncios."
+   },
+   {
+    "t": "li",
+    "x": "Você pode redefinir ou excluir o seu identificador de publicidade e limitar a personalização de anúncios nas configurações do Android (Configurações > Google > Anúncios)."
+   },
+   {
+    "t": "li",
+    "x": "Mais informações: Como o Google usa informações de sites ou apps que usam seus serviços (https://policies.google.com/technologies/partner-sites) e a Política de Privacidade do Google (https://policies.google.com/privacy)."
+   },
+   {
+    "t": "p",
+    "x": "A versão para Windows não exibe anúncios."
+   },
+   {
+    "t": "h",
+    "x": "7. Outros serviços do Google: fontes e avaliação do app"
+   },
+   {
+    "t": "li",
+    "x": "Fontes: para exibir o texto, o app baixa as fontes Quicksand e Nunito dos servidores do Google Fonts (fonts.googleapis.com e fonts.gstatic.com). Ao fazer isso, o Google recebe o seu endereço IP e dados técnicos do seu dispositivo, conforme descrito em https://developers.google.com/fonts/faq/privacy. Nenhum dado de jejum, peso ou perfil é enviado. Isso também ocorre na versão para Windows."
+   },
+   {
+    "t": "li",
+    "x": "Avaliação do app (Android): depois de você concluir vários jejuns, o app pode exibir a janela de avaliação do Google Play, no máximo algumas vezes e nunca ao abrir o app. Essa janela é gerenciada pelo Google Play conforme suas próprias políticas: o app não recebe a sua avaliação nem o seu comentário. O botão \"Avaliar o Danjiki\", em Ajustes, abre a página do app no Google Play."
+   },
+   {
+    "t": "h",
+    "x": "8. Com quem compartilhamos dados"
+   },
+   {
+    "t": "p",
+    "x": "Não vendemos nem compartilhamos seus dados. O terceiro envolvido é o Google, no âmbito dos anúncios, das fontes, da janela de avaliação e do backup descritos acima."
+   },
+   {
+    "t": "h",
+    "x": "9. Retenção e exclusão"
+   },
+   {
+    "t": "p",
+    "x": "Seus dados ficam no seu dispositivo enquanto você usar o app. Você pode apagá-los a qualquer momento excluindo jejuns e registros de peso no app, limpando os dados do app nas configurações do dispositivo ou desinstalando-o. Se você usa o backup do Google, também pode excluir esse backup na sua conta Google."
+   },
+   {
+    "t": "h",
+    "x": "10. Menores de idade"
+   },
+   {
+    "t": "p",
+    "x": "O app não é direcionado a crianças e não coleta intencionalmente informações de menores."
+   },
+   {
+    "t": "h",
+    "x": "11. Segurança"
+   },
+   {
+    "t": "p",
+    "x": "Como os dados ficam armazenados no seu dispositivo, a proteção deles depende da segurança do próprio aparelho. Recomendamos usar bloqueio de tela."
+   },
+   {
+    "t": "h",
+    "x": "12. Aviso de saúde"
+   },
+   {
+    "t": "p",
+    "x": "O Danjiki não oferece aconselhamento médico e não substitui a consulta com um profissional. Converse com seu médico antes de começar a jejuar, principalmente se estiver grávida, tiver alguma condição de saúde ou tomar medicamentos."
+   },
+   {
+    "t": "h",
+    "x": "13. Alterações nesta política"
+   },
+   {
+    "t": "p",
+    "x": "Se esta política mudar, publicaremos a versão atualizada neste mesmo endereço, com a nova data."
+   },
+   {
+    "t": "h",
+    "x": "14. Contato"
+   },
+   {
+    "t": "p",
+    "x": "Se tiver dúvidas sobre esta política, escreva para creativeislandsoftware2@gmail.com."
+   }
+  ]
+ },
+ "fr": {
+  "title": "Politique de confidentialité de Danjiki",
+  "updated": "Dernière mise à jour : 23 novembre 2026",
+  "blocks": [
+   {
+    "t": "p",
+    "x": "Danjiki (ci-après, « l’app ») est une application de Creative Island Software pour suivre votre jeûne intermittent. Cette politique explique quelles données l’app utilise, où elles sont stockées et avec qui elles sont partagées."
+   },
+   {
+    "t": "h",
+    "x": "1. Responsable"
+   },
+   {
+    "t": "p",
+    "x": "Creative Island Software (Bastian Berrios Arancibia), Santa María, région de Valparaíso, Chili."
+   },
+   {
+    "t": "p",
+    "x": "Contact : creativeislandsoftware2@gmail.com"
+   },
+   {
+    "t": "h",
+    "x": "2. Résumé"
+   },
+   {
+    "t": "li",
+    "x": "L’app n’a pas de comptes utilisateur et ne demande aucune inscription."
+   },
+   {
+    "t": "li",
+    "x": "Les données que vous saisissez sont stockées uniquement sur votre appareil ; elles ne sont pas envoyées à des serveurs du développeur (qui n’en possède pas)."
+   },
+   {
+    "t": "li",
+    "x": "L’app ne vous demande pas de données personnelles telles que e-mail, téléphone, localisation ou coordonnées bancaires."
+   },
+   {
+    "t": "li",
+    "x": "L’app charge ses polices de caractères depuis Google Fonts (voir section 7)."
+   },
+   {
+    "t": "li",
+    "x": "Sur Android, l’app affiche une annonce Google AdMob à l’ouverture, qui peut utiliser des données de votre appareil (voir section 6)."
+   },
+   {
+    "t": "h",
+    "x": "3. Données que l’app enregistre sur votre appareil"
+   },
+   {
+    "t": "p",
+    "x": "Pour fonctionner, l’app enregistre localement les informations que vous saisissez vous-même ou qui sont générées lors de l’utilisation :"
+   },
+   {
+    "t": "li",
+    "x": "Vos jeûnes : heure de début et de fin, plan choisi (par exemple 16-8), historique et la note facultative que vous pouvez écrire sur votre ressenti."
+   },
+   {
+    "t": "li",
+    "x": "Vos données personnelles facultatives : pesées (en kg ou en lb), taille, âge, poids cible et les valeurs calculées à partir de ces données (IMC, séries et statistiques)."
+   },
+   {
+    "t": "li",
+    "x": "Vos préférences : langue, thème (clair ou sombre), unité de poids, notifications et rappels."
+   },
+   {
+    "t": "li",
+    "x": "Un compteur interne servant uniquement à décider quand l’app peut vous proposer de l’évaluer (voir section 7)."
+   },
+   {
+    "t": "p",
+    "x": "Ces données restent dans le stockage interne de l’app. Le développeur n’y a pas accès."
+   },
+   {
+    "t": "h",
+    "x": "4. Sauvegarde Google (Android)"
+   },
+   {
+    "t": "p",
+    "x": "La version Android autorise la sauvegarde automatique d’Android. Si la sauvegarde Google est activée sur votre téléphone, les données enregistrées par l’app (jeûnes, pesées, profil, préférences et état affiché par le widget) peuvent être incluses dans la sauvegarde de votre compte Google et restaurées sur un nouveau téléphone. Cette sauvegarde appartient à votre compte Google et est gérée par Google selon ses propres conditions ; le développeur n’y a pas accès. Elle n’inclut pas les préférences publicitaires ni de consentement de l’appareil. Vous pouvez désactiver la sauvegarde ou la supprimer depuis les réglages de votre téléphone et de votre compte Google."
+   },
+   {
+    "t": "h",
+    "x": "5. Notifications, widget et autorisations Android"
+   },
+   {
+    "t": "p",
+    "x": "L’app peut afficher des alertes d’étape du jeûne, une alerte d’objectif atteint, des rappels facultatifs (pour commencer à jeûner ou vous peser), une notification avec le chronomètre et un widget sur l’écran d’accueil. Tout est généré à l’intérieur de votre appareil, sans envoyer d’informations à un serveur. Pour cela, l’app utilise ces autorisations :"
+   },
+   {
+    "t": "li",
+    "x": "Notifications : pour afficher les alertes, les rappels et le chronomètre."
+   },
+   {
+    "t": "li",
+    "x": "Lancement au démarrage : pour restaurer la notification et le widget du jeûne après un redémarrage."
+   },
+   {
+    "t": "li",
+    "x": "Internet et état du réseau, et identifiant publicitaire : pour les annonces et les polices (voir sections 6 et 7)."
+   },
+   {
+    "t": "p",
+    "x": "Les composants publicitaires incluent également des autorisations techniques (par exemple, pour exécuter des tâches en arrière-plan) qui ne servent qu’à cet usage."
+   },
+   {
+    "t": "p",
+    "x": "L’app ne demande pas l’accès à votre localisation, vos contacts, votre appareil photo, votre micro ni vos fichiers."
+   },
+   {
+    "t": "h",
+    "x": "6. Annonces (version Android)"
+   },
+   {
+    "t": "p",
+    "x": "La version Android affiche une annonce à l’ouverture de l’app, via Google AdMob. Pour afficher et mesurer les annonces, Google et ses partenaires peuvent collecter et utiliser des informations de votre appareil, comme l’identifiant publicitaire, l’adresse IP, des données sur l’appareil et l’app, et les interactions avec les annonces. L’app ne contrôle pas ces données et ne les reçoit pas, et elle n’envoie à AdMob ni vos données de jeûne, ni de poids, ni de profil."
+   },
+   {
+    "t": "li",
+    "x": "Dans les régions où la loi l’exige, l’app demande votre consentement via la plateforme de messages aux utilisateurs (UMP) de Google avant de demander des annonces."
+   },
+   {
+    "t": "li",
+    "x": "Vous pouvez réinitialiser ou supprimer votre identifiant publicitaire et limiter la personnalisation des annonces depuis les réglages d’Android (Paramètres > Google > Annonces)."
+   },
+   {
+    "t": "li",
+    "x": "Plus d’informations : Comment Google utilise les informations provenant de sites ou d’applications qui utilisent ses services (https://policies.google.com/technologies/partner-sites) et la Politique de confidentialité de Google (https://policies.google.com/privacy)."
+   },
+   {
+    "t": "p",
+    "x": "La version Windows n’affiche aucune annonce."
+   },
+   {
+    "t": "h",
+    "x": "7. Autres services Google : polices et évaluation de l’app"
+   },
+   {
+    "t": "li",
+    "x": "Polices : pour afficher le texte, l’app télécharge les polices Quicksand et Nunito depuis les serveurs de Google Fonts (fonts.googleapis.com et fonts.gstatic.com). Ce faisant, Google reçoit votre adresse IP et des données techniques de votre appareil, comme décrit sur https://developers.google.com/fonts/faq/privacy. Aucune donnée de jeûne, de poids ou de profil n’est envoyée. Cela se produit aussi dans la version Windows."
+   },
+   {
+    "t": "li",
+    "x": "Évaluation de l’app (Android) : après plusieurs jeûnes terminés, l’app peut vous afficher la fenêtre d’évaluation de Google Play, quelques fois au maximum et jamais à l’ouverture de l’app. Cette fenêtre est gérée par Google Play selon ses propres règles : l’app ne reçoit ni votre note ni votre commentaire. Le bouton « Noter Danjiki » des Réglages ouvre la page de l’app sur Google Play."
+   },
+   {
+    "t": "h",
+    "x": "8. Avec qui nous partageons des données"
+   },
+   {
+    "t": "p",
+    "x": "Nous ne vendons ni ne partageons vos données. Le tiers concerné est Google, dans le cadre des annonces, des polices, de la fenêtre d’évaluation et de la sauvegarde décrits ci-dessus."
+   },
+   {
+    "t": "h",
+    "x": "9. Conservation et suppression"
+   },
+   {
+    "t": "p",
+    "x": "Vos données sont conservées sur votre appareil tant que vous utilisez l’app. Vous pouvez les supprimer à tout moment en effaçant des jeûnes et des pesées dans l’app, en effaçant les données de l’app dans les réglages de votre appareil ou en la désinstallant. Si vous utilisez la sauvegarde Google, vous pouvez aussi supprimer cette sauvegarde depuis votre compte Google."
+   },
+   {
+    "t": "h",
+    "x": "10. Mineurs"
+   },
+   {
+    "t": "p",
+    "x": "L’app ne s’adresse pas aux enfants et ne collecte pas sciemment d’informations sur des mineurs."
+   },
+   {
+    "t": "h",
+    "x": "11. Sécurité"
+   },
+   {
+    "t": "p",
+    "x": "Comme les données sont stockées sur votre appareil, leur protection dépend de la sécurité de celui-ci. Nous vous recommandons d’utiliser un verrouillage d’écran."
+   },
+   {
+    "t": "h",
+    "x": "12. Avertissement santé"
+   },
+   {
+    "t": "p",
+    "x": "Danjiki ne fournit pas de conseils médicaux et ne remplace pas la consultation d’un professionnel. Parlez-en à votre médecin avant de commencer à jeûner, surtout si vous êtes enceinte, avez un problème de santé ou prenez des médicaments."
+   },
+   {
+    "t": "h",
+    "x": "13. Modifications de cette politique"
+   },
+   {
+    "t": "p",
+    "x": "Si cette politique change, nous publierons la version mise à jour à cette même adresse, avec sa nouvelle date."
+   },
+   {
+    "t": "h",
+    "x": "14. Contact"
+   },
+   {
+    "t": "p",
+    "x": "Pour toute question sur cette politique, écrivez-nous à creativeislandsoftware2@gmail.com."
+   }
+  ]
+ },
+ "de": {
+  "title": "Datenschutzerklärung von Danjiki",
+  "updated": "Zuletzt aktualisiert: 23. November 2026",
+  "blocks": [
+   {
+    "t": "p",
+    "x": "Danjiki (nachfolgend „die App“) ist eine App von Creative Island Software zur Aufzeichnung deines Intervallfastens. Diese Erklärung beschreibt, welche Daten die App verwendet, wo sie gespeichert werden und an wen sie weitergegeben werden."
+   },
+   {
+    "t": "h",
+    "x": "1. Verantwortlicher"
+   },
+   {
+    "t": "p",
+    "x": "Creative Island Software (Bastian Berrios Arancibia), Santa María, Region Valparaíso, Chile."
+   },
+   {
+    "t": "p",
+    "x": "Kontakt: creativeislandsoftware2@gmail.com"
+   },
+   {
+    "t": "h",
+    "x": "2. Zusammenfassung"
+   },
+   {
+    "t": "li",
+    "x": "Die App hat keine Benutzerkonten und verlangt keine Registrierung."
+   },
+   {
+    "t": "li",
+    "x": "Die Daten, die du eingibst, werden nur auf deinem Gerät gespeichert; sie werden nicht an Server des Entwicklers gesendet (er betreibt keine)."
+   },
+   {
+    "t": "li",
+    "x": "Die App verlangt keine personenbezogenen Daten wie E-Mail, Telefonnummer, Standort oder Bankdaten."
+   },
+   {
+    "t": "li",
+    "x": "Die App lädt ihre Schriftarten von Google Fonts (siehe Abschnitt 7)."
+   },
+   {
+    "t": "li",
+    "x": "Unter Android zeigt die App beim Öffnen eine Anzeige von Google AdMob, die Daten deines Geräts verwenden kann (siehe Abschnitt 6)."
+   },
+   {
+    "t": "h",
+    "x": "3. Daten, die die App auf deinem Gerät speichert"
+   },
+   {
+    "t": "p",
+    "x": "Damit sie funktioniert, speichert die App lokal die Informationen, die du selbst eingibst oder die bei der Nutzung entstehen:"
+   },
+   {
+    "t": "li",
+    "x": "Deine Fastenzeiten: Start- und Endzeit, gewählter Plan (zum Beispiel 16-8), Verlauf und die optionale Notiz, in der du festhalten kannst, wie du dich gefühlt hast."
+   },
+   {
+    "t": "li",
+    "x": "Deine optionalen persönlichen Daten: Gewichtseinträge (in kg oder lb), Größe, Alter, Zielgewicht sowie die daraus berechneten Werte (BMI, Serien und Statistiken)."
+   },
+   {
+    "t": "li",
+    "x": "Deine Einstellungen: Sprache, Design (hell oder dunkel), Gewichtseinheit, Benachrichtigungen und Erinnerungen."
+   },
+   {
+    "t": "li",
+    "x": "Einen internen Zähler, der nur dazu dient zu entscheiden, wann die App dir anbieten darf, sie zu bewerten (siehe Abschnitt 7)."
+   },
+   {
+    "t": "p",
+    "x": "Diese Daten bleiben im internen Speicher der App. Der Entwickler hat keinen Zugriff darauf."
+   },
+   {
+    "t": "h",
+    "x": "4. Google-Backup (Android)"
+   },
+   {
+    "t": "p",
+    "x": "Die Android-Version erlaubt die automatische Datensicherung von Android. Wenn auf deinem Telefon das Google-Backup aktiviert ist, können die von der App gespeicherten Daten (Fastenzeiten, Gewichtseinträge, Profil, Einstellungen und der vom Widget angezeigte Zustand) in die Sicherung deines Google-Kontos aufgenommen und auf einem neuen Telefon wiederhergestellt werden. Diese Sicherung gehört zu deinem Google-Konto und wird von Google nach dessen eigenen Bedingungen verwaltet; der Entwickler hat keinen Zugriff darauf. Sie enthält nicht die Werbe- und Einwilligungseinstellungen des Geräts. Du kannst das Backup in den Einstellungen deines Telefons und deines Google-Kontos deaktivieren oder löschen."
+   },
+   {
+    "t": "h",
+    "x": "5. Benachrichtigungen, Widget und Android-Berechtigungen"
+   },
+   {
+    "t": "p",
+    "x": "Die App kann Hinweise zu den Fastenphasen, einen Hinweis bei erreichtem Ziel, optionale Erinnerungen (zum Starten des Fastens oder zum Wiegen), eine Benachrichtigung mit dem Timer und ein Widget auf dem Startbildschirm anzeigen. All das wird innerhalb deines Geräts erzeugt, ohne Informationen an einen Server zu senden. Dafür verwendet die App diese Berechtigungen:"
+   },
+   {
+    "t": "li",
+    "x": "Benachrichtigungen: um Hinweise, Erinnerungen und den Timer anzuzeigen."
+   },
+   {
+    "t": "li",
+    "x": "Start beim Einschalten des Telefons: um die Fasten-Benachrichtigung und das Widget nach einem Neustart wiederherzustellen."
+   },
+   {
+    "t": "li",
+    "x": "Internet und Netzwerkstatus sowie Werbe-ID: für Anzeigen und Schriftarten (siehe Abschnitte 6 und 7)."
+   },
+   {
+    "t": "p",
+    "x": "Die Werbekomponenten enthalten außerdem technische Berechtigungen (zum Beispiel zum Ausführen von Aufgaben im Hintergrund), die nur diesem Zweck dienen."
+   },
+   {
+    "t": "p",
+    "x": "Die App fordert keinen Zugriff auf deinen Standort, deine Kontakte, die Kamera, das Mikrofon oder Dateien an."
+   },
+   {
+    "t": "h",
+    "x": "6. Werbung (Android-Version)"
+   },
+   {
+    "t": "p",
+    "x": "Die Android-Version zeigt beim Öffnen der App eine Anzeige über Google AdMob. Um Anzeigen darzustellen und zu messen, können Google und seine Partner Informationen von deinem Gerät erheben und verwenden, etwa die Werbe-ID, die IP-Adresse, Geräte- und App-Daten sowie Interaktionen mit Anzeigen. Die App kontrolliert diese Daten nicht und erhält sie nicht; sie sendet deine Fasten-, Gewichts- oder Profildaten nicht an AdMob."
+   },
+   {
+    "t": "li",
+    "x": "In Regionen, in denen das Gesetz es verlangt, holt die App vor dem Anfordern von Anzeigen deine Einwilligung über die User Messaging Platform (UMP) von Google ein."
+   },
+   {
+    "t": "li",
+    "x": "Du kannst deine Werbe-ID zurücksetzen oder löschen und die Personalisierung von Anzeigen in den Android-Einstellungen einschränken (Einstellungen > Google > Anzeigen)."
+   },
+   {
+    "t": "li",
+    "x": "Weitere Informationen: Wie Google Informationen von Websites oder Apps verwendet, die seine Dienste nutzen (https://policies.google.com/technologies/partner-sites), und die Datenschutzerklärung von Google (https://policies.google.com/privacy)."
+   },
+   {
+    "t": "p",
+    "x": "Die Windows-Version zeigt keine Werbung."
+   },
+   {
+    "t": "h",
+    "x": "7. Weitere Google-Dienste: Schriftarten und App-Bewertung"
+   },
+   {
+    "t": "li",
+    "x": "Schriftarten: Um Text darzustellen, lädt die App die Schriftarten Quicksand und Nunito von den Servern von Google Fonts (fonts.googleapis.com und fonts.gstatic.com). Dabei erhält Google deine IP-Adresse und technische Daten deines Geräts, wie unter https://developers.google.com/fonts/faq/privacy beschrieben. Es werden keine Fasten-, Gewichts- oder Profildaten gesendet. Das geschieht auch in der Windows-Version."
+   },
+   {
+    "t": "li",
+    "x": "App-Bewertung (Android): Nachdem du mehrere Fastenzeiten abgeschlossen hast, kann die App dir das Bewertungsfenster von Google Play anzeigen, höchstens einige Male und nie beim Öffnen der App. Dieses Fenster wird von Google Play nach dessen eigenen Richtlinien betrieben: Die App erhält weder deine Bewertung noch deinen Kommentar. Die Schaltfläche „Danjiki bewerten“ in den Einstellungen öffnet die Seite der App in Google Play."
+   },
+   {
+    "t": "h",
+    "x": "8. An wen wir Daten weitergeben"
+   },
+   {
+    "t": "p",
+    "x": "Wir verkaufen oder teilen deine Daten nicht. Der beteiligte Dritte ist Google, im Rahmen der oben beschriebenen Anzeigen, Schriftarten, des Bewertungsfensters und des Backups."
+   },
+   {
+    "t": "h",
+    "x": "9. Speicherdauer und Löschung"
+   },
+   {
+    "t": "p",
+    "x": "Deine Daten bleiben auf deinem Gerät gespeichert, solange du die App nutzt. Du kannst sie jederzeit löschen, indem du Fastenzeiten und Gewichtseinträge in der App entfernst, die Daten der App in den Geräteeinstellungen löschst oder sie deinstallierst. Wenn du das Google-Backup nutzt, kannst du auch dieses Backup in deinem Google-Konto löschen."
+   },
+   {
+    "t": "h",
+    "x": "10. Kinder"
+   },
+   {
+    "t": "p",
+    "x": "Die App richtet sich nicht an Kinder und erhebt wissentlich keine Daten von Minderjährigen."
+   },
+   {
+    "t": "h",
+    "x": "11. Sicherheit"
+   },
+   {
+    "t": "p",
+    "x": "Da die Daten auf deinem Gerät gespeichert werden, hängt ihr Schutz von der Sicherheit des Geräts ab. Wir empfehlen, eine Bildschirmsperre zu verwenden."
+   },
+   {
+    "t": "h",
+    "x": "12. Gesundheitshinweis"
+   },
+   {
+    "t": "p",
+    "x": "Danjiki bietet keine medizinische Beratung und ersetzt nicht die Konsultation einer Fachperson. Sprich vor dem Fasten mit deiner Ärztin oder deinem Arzt, besonders wenn du schwanger bist, gesundheitliche Beschwerden hast oder Medikamente nimmst."
+   },
+   {
+    "t": "h",
+    "x": "13. Änderungen dieser Erklärung"
+   },
+   {
+    "t": "p",
+    "x": "Wenn sich diese Erklärung ändert, veröffentlichen wir die aktualisierte Fassung unter derselben Adresse mit neuem Datum."
+   },
+   {
+    "t": "h",
+    "x": "14. Kontakt"
+   },
+   {
+    "t": "p",
+    "x": "Bei Fragen zu dieser Erklärung schreibe uns an creativeislandsoftware2@gmail.com."
+   }
+  ]
+ },
+ "it": {
+  "title": "Informativa sulla privacy di Danjiki",
+  "updated": "Ultimo aggiornamento: 23 novembre 2026",
+  "blocks": [
+   {
+    "t": "p",
+    "x": "Danjiki (di seguito, \"l’app\") è un’applicazione di Creative Island Software per registrare il tuo digiuno intermittente. Questa informativa spiega quali dati usa l’app, dove vengono conservati e con chi vengono condivisi."
+   },
+   {
+    "t": "h",
+    "x": "1. Titolare del trattamento"
+   },
+   {
+    "t": "p",
+    "x": "Creative Island Software (Bastian Berrios Arancibia), Santa María, regione di Valparaíso, Cile."
+   },
+   {
+    "t": "p",
+    "x": "Contatto: creativeislandsoftware2@gmail.com"
+   },
+   {
+    "t": "h",
+    "x": "2. Riepilogo"
+   },
+   {
+    "t": "li",
+    "x": "L’app non ha account utente e non richiede la registrazione."
+   },
+   {
+    "t": "li",
+    "x": "I dati che inserisci sono conservati solo sul tuo dispositivo; non vengono inviati a server dello sviluppatore (che non ne ha)."
+   },
+   {
+    "t": "li",
+    "x": "L’app non ti chiede dati personali come e-mail, telefono, posizione o dati bancari."
+   },
+   {
+    "t": "li",
+    "x": "L’app carica i suoi caratteri da Google Fonts (vedi sezione 7)."
+   },
+   {
+    "t": "li",
+    "x": "Su Android, l’app mostra all’apertura un annuncio di Google AdMob, che può usare dati del tuo dispositivo (vedi sezione 6)."
+   },
+   {
+    "t": "h",
+    "x": "3. Dati che l’app conserva sul tuo dispositivo"
+   },
+   {
+    "t": "p",
+    "x": "Per funzionare, l’app conserva localmente le informazioni che inserisci tu stesso o che vengono generate durante l’uso:"
+   },
+   {
+    "t": "li",
+    "x": "I tuoi digiuni: ora di inizio e di fine, piano scelto (ad esempio 16-8), cronologia e la nota facoltativa che puoi scrivere su come ti sei sentito."
+   },
+   {
+    "t": "li",
+    "x": "I tuoi dati personali facoltativi: registrazioni del peso (in kg o lb), altezza, età, peso obiettivo e i valori calcolati con essi (IMC, serie e statistiche)."
+   },
+   {
+    "t": "li",
+    "x": "Le tue preferenze: lingua, tema (chiaro o scuro), unità di peso, notifiche e promemoria."
+   },
+   {
+    "t": "li",
+    "x": "Un contatore interno usato solo per decidere quando l’app può proporti di valutarla (vedi sezione 7)."
+   },
+   {
+    "t": "p",
+    "x": "Questi dati restano nella memoria interna dell’app. Lo sviluppatore non vi ha accesso."
+   },
+   {
+    "t": "h",
+    "x": "4. Backup di Google (Android)"
+   },
+   {
+    "t": "p",
+    "x": "La versione per Android consente il backup automatico di Android. Se sul tuo telefono è attivo il backup di Google, i dati conservati dall’app (digiuni, registrazioni del peso, profilo, preferenze e lo stato mostrato dal widget) possono essere inclusi nel backup del tuo account Google e ripristinati su un nuovo telefono. Quel backup appartiene al tuo account Google ed è gestito da Google secondo le proprie condizioni; lo sviluppatore non vi ha accesso. Non include le preferenze sugli annunci né sul consenso del dispositivo. Puoi disattivare il backup o eliminarlo dalle impostazioni del telefono e del tuo account Google."
+   },
+   {
+    "t": "h",
+    "x": "5. Notifiche, widget e autorizzazioni di Android"
+   },
+   {
+    "t": "p",
+    "x": "L’app può mostrare avvisi sulle fasi del digiuno, un avviso di obiettivo raggiunto, promemoria facoltativi (per iniziare a digiunare o per pesarti), una notifica con il cronometro e un widget nella schermata iniziale. Tutto viene generato all’interno del tuo dispositivo, senza inviare informazioni a nessun server. Per farlo, l’app usa queste autorizzazioni:"
+   },
+   {
+    "t": "li",
+    "x": "Notifiche: per mostrare gli avvisi, i promemoria e il cronometro."
+   },
+   {
+    "t": "li",
+    "x": "Avvio all’accensione del telefono: per ripristinare la notifica e il widget del digiuno dopo un riavvio."
+   },
+   {
+    "t": "li",
+    "x": "Internet e stato della rete, e ID pubblicitario: per gli annunci e i caratteri (vedi sezioni 6 e 7)."
+   },
+   {
+    "t": "p",
+    "x": "I componenti pubblicitari includono anche autorizzazioni tecniche (ad esempio, per eseguire attività in background) che servono solo a quello scopo."
+   },
+   {
+    "t": "p",
+    "x": "L’app non richiede l’accesso alla tua posizione, ai contatti, alla fotocamera, al microfono né ai file."
+   },
+   {
+    "t": "h",
+    "x": "6. Annunci (versione per Android)"
+   },
+   {
+    "t": "p",
+    "x": "La versione per Android mostra un annuncio all’apertura dell’app, tramite Google AdMob. Per mostrare e misurare gli annunci, Google e i suoi partner possono raccogliere e usare informazioni del tuo dispositivo, come l’ID pubblicitario, l’indirizzo IP, dati del dispositivo e dell’app e le interazioni con gli annunci. L’app non controlla né riceve questi dati e non invia ad AdMob i tuoi dati di digiuno, peso o profilo."
+   },
+   {
+    "t": "li",
+    "x": "Nelle regioni in cui la legge lo richiede, l’app chiede il tuo consenso tramite la piattaforma di messaggistica per gli utenti (UMP) di Google prima di richiedere annunci."
+   },
+   {
+    "t": "li",
+    "x": "Puoi reimpostare o eliminare il tuo ID pubblicitario e limitare la personalizzazione degli annunci dalle impostazioni di Android (Impostazioni > Google > Annunci)."
+   },
+   {
+    "t": "li",
+    "x": "Maggiori informazioni: Come Google usa le informazioni di siti o app che usano i suoi servizi (https://policies.google.com/technologies/partner-sites) e l’Informativa sulla privacy di Google (https://policies.google.com/privacy)."
+   },
+   {
+    "t": "p",
+    "x": "La versione per Windows non mostra annunci."
+   },
+   {
+    "t": "h",
+    "x": "7. Altri servizi di Google: caratteri e valutazione dell’app"
+   },
+   {
+    "t": "li",
+    "x": "Caratteri: per mostrare il testo, l’app scarica i caratteri Quicksand e Nunito dai server di Google Fonts (fonts.googleapis.com e fonts.gstatic.com). In questo modo Google riceve il tuo indirizzo IP e dati tecnici del tuo dispositivo, come descritto su https://developers.google.com/fonts/faq/privacy. Non vengono inviati dati di digiuno, peso o profilo. Ciò avviene anche nella versione per Windows."
+   },
+   {
+    "t": "li",
+    "x": "Valutazione dell’app (Android): dopo che hai completato diversi digiuni, l’app può mostrarti la finestra di valutazione di Google Play, al massimo poche volte e mai all’apertura dell’app. Quella finestra è gestita da Google Play secondo le sue politiche: l’app non riceve la tua valutazione né il tuo commento. Il pulsante \"Valuta Danjiki\" nelle Impostazioni apre la pagina dell’app su Google Play."
+   },
+   {
+    "t": "h",
+    "x": "8. Con chi condividiamo i dati"
+   },
+   {
+    "t": "p",
+    "x": "Non vendiamo né condividiamo i tuoi dati. Il terzo coinvolto è Google, nell’ambito degli annunci, dei caratteri, della finestra di valutazione e del backup descritti sopra."
+   },
+   {
+    "t": "h",
+    "x": "9. Conservazione ed eliminazione"
+   },
+   {
+    "t": "p",
+    "x": "I tuoi dati restano sul tuo dispositivo finché usi l’app. Puoi eliminarli in qualsiasi momento cancellando digiuni e registrazioni del peso dall’app, cancellando i dati dell’app nelle impostazioni del dispositivo o disinstallandola. Se usi il backup di Google, puoi eliminare anche quel backup dal tuo account Google."
+   },
+   {
+    "t": "h",
+    "x": "10. Minori"
+   },
+   {
+    "t": "p",
+    "x": "L’app non è rivolta ai bambini e non raccoglie consapevolmente informazioni sui minori."
+   },
+   {
+    "t": "h",
+    "x": "11. Sicurezza"
+   },
+   {
+    "t": "p",
+    "x": "Poiché i dati sono conservati sul tuo dispositivo, la loro protezione dipende dalla sicurezza del dispositivo stesso. Ti consigliamo di usare il blocco schermo."
+   },
+   {
+    "t": "h",
+    "x": "12. Avvertenza sulla salute"
+   },
+   {
+    "t": "p",
+    "x": "Danjiki non offre consulenza medica e non sostituisce il parere di un professionista. Parla con il tuo medico prima di iniziare a digiunare, soprattutto se sei in gravidanza, hai una condizione di salute o assumi farmaci."
+   },
+   {
+    "t": "h",
+    "x": "13. Modifiche a questa informativa"
+   },
+   {
+    "t": "p",
+    "x": "Se questa informativa cambia, pubblicheremo la versione aggiornata a questo stesso indirizzo, con la nuova data."
+   },
+   {
+    "t": "h",
+    "x": "14. Contatti"
+   },
+   {
+    "t": "p",
+    "x": "Per domande su questa informativa, scrivici a creativeislandsoftware2@gmail.com."
+   }
+  ]
+ },
+ "ja": {
+  "title": "Danjiki プライバシーポリシー",
+  "updated": "最終更新日：2026年11月23日",
+  "blocks": [
+   {
+    "t": "p",
+    "x": "Danjiki（以下「本アプリ」）は、Creative Island Software が提供する、間欠的断食を記録するためのアプリです。本ポリシーでは、本アプリが利用するデータ、その保存場所、および共有先について説明します。"
+   },
+   {
+    "t": "h",
+    "x": "1. 管理者"
+   },
+   {
+    "t": "p",
+    "x": "Creative Island Software（Bastian Berrios Arancibia）、チリ共和国バルパライソ州サンタ・マリア。"
+   },
+   {
+    "t": "p",
+    "x": "連絡先：creativeislandsoftware2@gmail.com"
+   },
+   {
+    "t": "h",
+    "x": "2. 概要"
+   },
+   {
+    "t": "li",
+    "x": "本アプリにはユーザーアカウントがなく、登録も求めません。"
+   },
+   {
+    "t": "li",
+    "x": "入力されたデータはお使いの端末内にのみ保存され、開発者のサーバー（開発者は保有していません）には送信されません。"
+   },
+   {
+    "t": "li",
+    "x": "本アプリは、メールアドレス、電話番号、位置情報、銀行情報などの個人情報を求めません。"
+   },
+   {
+    "t": "li",
+    "x": "本アプリは、文字のフォントを Google Fonts から読み込みます（第7項参照）。"
+   },
+   {
+    "t": "li",
+    "x": "Android 版では、アプリを開いたときに Google AdMob の広告が表示され、端末のデータが利用される場合があります（第6項参照）。"
+   },
+   {
+    "t": "h",
+    "x": "3. 本アプリが端末に保存するデータ"
+   },
+   {
+    "t": "p",
+    "x": "動作のために、本アプリは、ユーザーが入力した情報や、利用に伴って生成される情報を端末内に保存します。"
+   },
+   {
+    "t": "li",
+    "x": "断食の記録：開始・終了時刻、選択したプラン（例：16-8）、履歴、および気分を書き留められる任意のメモ。"
+   },
+   {
+    "t": "li",
+    "x": "任意の個人データ：体重の記録（kg または lb）、身長、年齢、目標体重、およびそれらから計算される値（BMI、連続記録、統計）。"
+   },
+   {
+    "t": "li",
+    "x": "設定：言語、テーマ（ライト／ダーク）、体重の単位、通知、リマインダー。"
+   },
+   {
+    "t": "li",
+    "x": "本アプリの評価をお願いするタイミングを判断するためだけに使う内部カウンター（第7項参照）。"
+   },
+   {
+    "t": "p",
+    "x": "これらのデータは本アプリの内部ストレージに保存されます。開発者はこれらにアクセスできません。"
+   },
+   {
+    "t": "h",
+    "x": "4. Google のバックアップ（Android）"
+   },
+   {
+    "t": "p",
+    "x": "Android 版では、Android の自動バックアップを許可しています。お使いのスマートフォンで Google のバックアップが有効な場合、本アプリが保存しているデータ（断食の記録、体重の記録、プロフィール、設定、およびウィジェットに表示される状態）が Google アカウントのバックアップに含まれ、新しいスマートフォンで復元されることがあります。このバックアップは Google アカウントに属し、Google が自社の規約に基づいて管理します。開発者はこれにアクセスできません。端末の広告設定および同意設定は含まれません。バックアップは、スマートフォンおよび Google アカウントの設定から無効にしたり削除したりできます。"
+   },
+   {
+    "t": "h",
+    "x": "5. 通知、ウィジェット、Android の権限"
+   },
+   {
+    "t": "p",
+    "x": "本アプリは、断食のステージ通知、目標達成の通知、任意のリマインダー（断食の開始や体重測定のため）、タイマー付きの通知、およびホーム画面のウィジェットを表示できます。これらはすべて端末内で生成され、サーバーには情報を送信しません。そのため、本アプリは次の権限を使用します。"
+   },
+   {
+    "t": "li",
+    "x": "通知：通知、リマインダー、タイマーを表示するため。"
+   },
+   {
+    "t": "li",
+    "x": "端末起動時の実行：再起動後に断食の通知とウィジェットを復元するため。"
+   },
+   {
+    "t": "li",
+    "x": "インターネットとネットワーク状態、広告 ID：広告とフォントのため（第6項・第7項参照）。"
+   },
+   {
+    "t": "p",
+    "x": "広告関連のコンポーネントには、その目的にのみ使用される技術的な権限（例：バックグラウンドでの処理の実行）も含まれます。"
+   },
+   {
+    "t": "p",
+    "x": "本アプリは、位置情報、連絡先、カメラ、マイク、ファイルへのアクセスを要求しません。"
+   },
+   {
+    "t": "h",
+    "x": "6. 広告（Android 版）"
+   },
+   {
+    "t": "p",
+    "x": "Android 版では、アプリを開いたときに Google AdMob を通じて広告が表示されます。広告の表示と効果測定のために、Google とそのパートナーは、広告 ID、IP アドレス、端末およびアプリのデータ、広告とのやり取りなど、端末の情報を収集・利用する場合があります。本アプリはこれらのデータを管理せず、受け取ることもありません。また、断食、体重、プロフィールのデータを AdMob に送信することもありません。"
+   },
+   {
+    "t": "li",
+    "x": "法律で義務付けられている地域では、広告をリクエストする前に、Google のユーザーメッセージングプラットフォーム（UMP）を通じて同意をお願いします。"
+   },
+   {
+    "t": "li",
+    "x": "広告 ID のリセットや削除、広告のカスタマイズの制限は、Android の設定（設定 > Google > 広告）から行えます。"
+   },
+   {
+    "t": "li",
+    "x": "詳細：Google のサービスを使用するサイトやアプリからの情報を Google がどのように使用するか（https://policies.google.com/technologies/partner-sites）、および Google プライバシーポリシー（https://policies.google.com/privacy）。"
+   },
+   {
+    "t": "p",
+    "x": "Windows 版では広告は表示されません。"
+   },
+   {
+    "t": "h",
+    "x": "7. その他の Google サービス：フォントとアプリの評価"
+   },
+   {
+    "t": "li",
+    "x": "フォント：文字を表示するために、本アプリは Quicksand と Nunito のフォントを Google Fonts のサーバー（fonts.googleapis.com および fonts.gstatic.com）からダウンロードします。その際、Google は https://developers.google.com/fonts/faq/privacy に記載のとおり、お使いの IP アドレスと端末の技術的なデータを受け取ります。断食、体重、プロフィールのデータは送信されません。これは Windows 版でも同様です。"
+   },
+   {
+    "t": "li",
+    "x": "アプリの評価（Android）：断食を複数回完了すると、本アプリは Google Play の評価ウィンドウを表示することがあります。表示は多くても数回で、アプリを開いた直後には表示されません。このウィンドウは Google Play が自社のポリシーに基づいて運営しており、本アプリはあなたの評価やコメントを受け取りません。設定の「Danjikiを評価する」ボタンは、Google Play のアプリのページを開きます。"
+   },
+   {
+    "t": "h",
+    "x": "8. データの共有先"
+   },
+   {
+    "t": "p",
+    "x": "お客様のデータを販売または共有することはありません。関与する第三者は Google であり、上記の広告、フォント、評価ウィンドウ、バックアップの範囲に限られます。"
+   },
+   {
+    "t": "h",
+    "x": "9. 保存期間と削除"
+   },
+   {
+    "t": "p",
+    "x": "データは、本アプリを使用している間、お使いの端末に保存されます。アプリ内で断食と体重の記録を削除する、端末の設定でアプリのデータを消去する、またはアプリをアンインストールすることで、いつでも削除できます。Google のバックアップを使用している場合は、Google アカウントからそのバックアップも削除できます。"
+   },
+   {
+    "t": "h",
+    "x": "10. 未成年者"
+   },
+   {
+    "t": "p",
+    "x": "本アプリは子どもを対象としておらず、未成年者の情報を意図的に収集することはありません。"
+   },
+   {
+    "t": "h",
+    "x": "11. セキュリティ"
+   },
+   {
+    "t": "p",
+    "x": "データはお使いの端末に保存されるため、その保護は端末自体のセキュリティに依存します。画面ロックの使用をおすすめします。"
+   },
+   {
+    "t": "h",
+    "x": "12. 健康に関する注意"
+   },
+   {
+    "t": "p",
+    "x": "Danjiki は医療上のアドバイスを提供するものではなく、専門家への相談の代わりにはなりません。断食を始める前に医師にご相談ください。特に妊娠中の方、持病のある方、服薬中の方はご注意ください。"
+   },
+   {
+    "t": "h",
+    "x": "13. 本ポリシーの変更"
+   },
+   {
+    "t": "p",
+    "x": "本ポリシーを変更する場合は、更新版を同じアドレスで新しい日付とともに公開します。"
+   },
+   {
+    "t": "h",
+    "x": "14. お問い合わせ"
+   },
+   {
+    "t": "p",
+    "x": "本ポリシーについてご質問がある場合は、creativeislandsoftware2@gmail.com までご連絡ください。"
+   }
+  ]
+ },
+ "ko": {
+  "title": "Danjiki 개인정보 처리방침",
+  "updated": "최종 업데이트: 2026년 11월 23일",
+  "blocks": [
+   {
+    "t": "p",
+    "x": "Danjiki(이하 \"앱\")는 간헐적 단식을 기록하기 위한 Creative Island Software의 앱입니다. 이 방침은 앱이 어떤 데이터를 사용하는지, 어디에 저장되는지, 누구와 공유되는지를 설명합니다."
+   },
+   {
+    "t": "h",
+    "x": "1. 책임자"
+   },
+   {
+    "t": "p",
+    "x": "Creative Island Software(Bastian Berrios Arancibia), 칠레 발파라이소 주 산타 마리아."
+   },
+   {
+    "t": "p",
+    "x": "연락처: creativeislandsoftware2@gmail.com"
+   },
+   {
+    "t": "h",
+    "x": "2. 요약"
+   },
+   {
+    "t": "li",
+    "x": "앱에는 사용자 계정이 없으며 가입을 요구하지 않습니다."
+   },
+   {
+    "t": "li",
+    "x": "입력한 데이터는 기기에만 저장되며, 개발자의 서버(개발자는 서버를 운영하지 않습니다)로 전송되지 않습니다."
+   },
+   {
+    "t": "li",
+    "x": "앱은 이메일, 전화번호, 위치, 금융 정보 같은 개인정보를 요구하지 않습니다."
+   },
+   {
+    "t": "li",
+    "x": "앱은 글꼴을 Google Fonts에서 불러옵니다(7항 참조)."
+   },
+   {
+    "t": "li",
+    "x": "Android에서는 앱을 열 때 Google AdMob 광고가 표시되며, 기기의 데이터가 사용될 수 있습니다(6항 참조)."
+   },
+   {
+    "t": "h",
+    "x": "3. 앱이 기기에 저장하는 데이터"
+   },
+   {
+    "t": "p",
+    "x": "앱이 작동하려면 직접 입력했거나 사용하면서 생성된 정보를 기기에 저장합니다."
+   },
+   {
+    "t": "li",
+    "x": "단식 기록: 시작 및 종료 시간, 선택한 플랜(예: 16-8), 기록, 그리고 그날의 기분을 적을 수 있는 선택 메모."
+   },
+   {
+    "t": "li",
+    "x": "선택적인 개인 데이터: 체중 기록(kg 또는 lb), 키, 나이, 목표 체중, 그리고 이를 바탕으로 계산된 값(BMI, 연속 기록, 통계)."
+   },
+   {
+    "t": "li",
+    "x": "설정: 언어, 테마(라이트 또는 다크), 체중 단위, 알림, 리마인더."
+   },
+   {
+    "t": "li",
+    "x": "앱 평가를 요청할 시점을 판단하는 데만 쓰이는 내부 카운터(7항 참조)."
+   },
+   {
+    "t": "p",
+    "x": "이 데이터는 앱의 내부 저장소에 보관됩니다. 개발자는 이 데이터에 접근할 수 없습니다."
+   },
+   {
+    "t": "h",
+    "x": "4. Google 백업(Android)"
+   },
+   {
+    "t": "p",
+    "x": "Android 버전은 Android의 자동 백업을 허용합니다. 휴대전화에서 Google 백업을 켜 두었다면, 앱이 저장한 데이터(단식 기록, 체중 기록, 프로필, 설정, 위젯에 표시되는 상태)가 Google 계정의 백업에 포함되어 새 휴대전화에서 복원될 수 있습니다. 이 백업은 사용자의 Google 계정에 속하며 Google이 자체 약관에 따라 관리합니다. 개발자는 이에 접근할 수 없습니다. 기기의 광고 및 동의 설정은 포함되지 않습니다. 백업은 휴대전화와 Google 계정의 설정에서 끄거나 삭제할 수 있습니다."
+   },
+   {
+    "t": "h",
+    "x": "5. 알림, 위젯 및 Android 권한"
+   },
+   {
+    "t": "p",
+    "x": "앱은 단식 단계 알림, 목표 달성 알림, 선택형 리마인더(단식 시작 또는 체중 측정), 타이머가 있는 알림, 홈 화면 위젯을 표시할 수 있습니다. 모두 기기 안에서 생성되며 어떤 서버로도 정보를 보내지 않습니다. 이를 위해 앱은 다음 권한을 사용합니다."
+   },
+   {
+    "t": "li",
+    "x": "알림: 알림, 리마인더, 타이머를 표시하기 위해."
+   },
+   {
+    "t": "li",
+    "x": "부팅 시 실행: 재부팅 후 단식 알림과 위젯을 복원하기 위해."
+   },
+   {
+    "t": "li",
+    "x": "인터넷 및 네트워크 상태, 광고 ID: 광고와 글꼴을 위해(6항 및 7항 참조)."
+   },
+   {
+    "t": "p",
+    "x": "광고 구성 요소에는 그 목적으로만 쓰이는 기술적 권한(예: 백그라운드 작업 실행)도 포함되어 있습니다."
+   },
+   {
+    "t": "p",
+    "x": "앱은 위치, 연락처, 카메라, 마이크, 파일에 대한 접근을 요청하지 않습니다."
+   },
+   {
+    "t": "h",
+    "x": "6. 광고(Android 버전)"
+   },
+   {
+    "t": "p",
+    "x": "Android 버전은 앱을 열 때 Google AdMob을 통해 광고를 표시합니다. 광고를 표시하고 측정하기 위해 Google과 그 파트너는 광고 ID, IP 주소, 기기 및 앱 데이터, 광고와의 상호작용 등 기기의 정보를 수집하고 사용할 수 있습니다. 앱은 이 데이터를 통제하거나 전달받지 않으며, 단식, 체중, 프로필 데이터를 AdMob에 보내지 않습니다."
+   },
+   {
+    "t": "li",
+    "x": "법률이 요구하는 지역에서는 광고를 요청하기 전에 Google의 사용자 메시지 플랫폼(UMP)을 통해 동의를 요청합니다."
+   },
+   {
+    "t": "li",
+    "x": "광고 ID를 재설정하거나 삭제하고 광고 맞춤 설정을 제한하려면 Android 설정(설정 > Google > 광고)을 이용하세요."
+   },
+   {
+    "t": "li",
+    "x": "자세한 정보: Google 서비스를 사용하는 사이트 또는 앱의 정보를 Google이 사용하는 방식(https://policies.google.com/technologies/partner-sites) 및 Google 개인정보처리방침(https://policies.google.com/privacy)."
+   },
+   {
+    "t": "p",
+    "x": "Windows 버전에는 광고가 표시되지 않습니다."
+   },
+   {
+    "t": "h",
+    "x": "7. 기타 Google 서비스: 글꼴 및 앱 평가"
+   },
+   {
+    "t": "li",
+    "x": "글꼴: 텍스트를 표시하기 위해 앱은 Quicksand와 Nunito 글꼴을 Google Fonts 서버(fonts.googleapis.com 및 fonts.gstatic.com)에서 내려받습니다. 이때 Google은 https://developers.google.com/fonts/faq/privacy 에 설명된 대로 IP 주소와 기기의 기술 데이터를 받습니다. 단식, 체중, 프로필 데이터는 전송되지 않습니다. 이는 Windows 버전에서도 동일합니다."
+   },
+   {
+    "t": "li",
+    "x": "앱 평가(Android): 단식을 여러 번 완료하면 앱이 Google Play 평가 창을 보여줄 수 있습니다. 많아야 몇 번이며 앱을 열 때는 절대 표시되지 않습니다. 이 창은 Google Play가 자체 정책에 따라 운영하며, 앱은 평점이나 댓글을 전달받지 않습니다. 설정의 \"Danjiki 평가하기\" 버튼은 Google Play의 앱 페이지를 엽니다."
+   },
+   {
+    "t": "h",
+    "x": "8. 데이터 공유 대상"
+   },
+   {
+    "t": "p",
+    "x": "사용자의 데이터를 판매하거나 공유하지 않습니다. 관련된 제3자는 Google이며, 위에서 설명한 광고, 글꼴, 평가 창, 백업의 범위에 한합니다."
+   },
+   {
+    "t": "h",
+    "x": "9. 보관 및 삭제"
+   },
+   {
+    "t": "p",
+    "x": "데이터는 앱을 사용하는 동안 기기에 보관됩니다. 앱에서 단식 기록과 체중 기록을 삭제하거나, 기기 설정에서 앱 데이터를 지우거나, 앱을 삭제하면 언제든지 데이터를 지울 수 있습니다. Google 백업을 사용하는 경우 Google 계정에서 해당 백업도 삭제할 수 있습니다."
+   },
+   {
+    "t": "h",
+    "x": "10. 미성년자"
+   },
+   {
+    "t": "p",
+    "x": "앱은 어린이를 대상으로 하지 않으며 미성년자의 정보를 고의로 수집하지 않습니다."
+   },
+   {
+    "t": "h",
+    "x": "11. 보안"
+   },
+   {
+    "t": "p",
+    "x": "데이터는 기기에 저장되므로 보호 수준은 기기 자체의 보안에 달려 있습니다. 화면 잠금을 사용하시길 권장합니다."
+   },
+   {
+    "t": "h",
+    "x": "12. 건강 관련 안내"
+   },
+   {
+    "t": "p",
+    "x": "Danjiki는 의학적 조언을 제공하지 않으며 전문가 상담을 대체하지 않습니다. 단식을 시작하기 전에 의사와 상담하세요. 특히 임신 중이거나 건강 상태에 문제가 있거나 약을 복용 중이라면 꼭 상담하세요."
+   },
+   {
+    "t": "h",
+    "x": "13. 방침의 변경"
+   },
+   {
+    "t": "p",
+    "x": "이 방침이 변경되면 같은 주소에 새 날짜와 함께 업데이트된 버전을 게시합니다."
+   },
+   {
+    "t": "h",
+    "x": "14. 문의"
+   },
+   {
+    "t": "p",
+    "x": "이 방침에 대해 궁금한 점이 있으면 creativeislandsoftware2@gmail.com 으로 문의해 주세요."
+   }
+  ]
+ }
+}

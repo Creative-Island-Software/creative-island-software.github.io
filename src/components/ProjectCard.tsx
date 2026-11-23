@@ -1,5 +1,5 @@
 import type { CSSProperties } from "react"
-import { playUrlFor, shotSrc } from "../data/projects"
+import { playUrlFor, policyHref, shotSrc } from "../data/projects"
 import type { Project } from "../data/projects"
 import { fill } from "../i18n"
 import { useLanguage } from "../i18n/LanguageContext"
@@ -11,8 +11,8 @@ interface Props {
 }
 
 export function ProjectCard({ project, onZoom }: Props) {
-  const { slug, name, tech, platforms, status, playUrl, accent, icon, shots } = project
-  const { t, info } = useLanguage()
+  const { slug, name, tech, platforms, status, playUrl, accent, icon, shots, policyLangs } = project
+  const { t, info, lang } = useLanguage()
   const text = t.apps[slug]
   const published = status === "published"
 
@@ -46,11 +46,16 @@ export function ProjectCard({ project, onZoom }: Props) {
           ))}
         </div>
 
-        {published && playUrl && (
-          <a className="btn btn--play" href={playUrlFor(playUrl, info.hl)} target="_blank" rel="noopener noreferrer">
-            {t.projects.play}
+        <div className="card__actions">
+          {published && playUrl && (
+            <a className="btn btn--play" href={playUrlFor(playUrl, info.hl)} target="_blank" rel="noopener noreferrer">
+              {t.projects.play}
+            </a>
+          )}
+          <a className="btn btn--small" href={policyHref(slug, lang, policyLangs)}>
+            {t.footer.privacy}
           </a>
-        )}
+        </div>
       </div>
 
       <ul className="shots">
