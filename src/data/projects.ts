@@ -8,7 +8,7 @@ export interface Project {
   tech: string[]
   platforms: string[]
   status: ProjectStatus
-  /** Enlace a Google Play. Mientras esté vacío no se muestra el botón. */
+  /** Enlace a Google Play. Si está vacío no se muestra el botón. */
   playUrl: string
   /** Color de acento de la tarjeta (tomado de la paleta de cada app). */
   accent: string
@@ -75,7 +75,8 @@ export const projects: Project[] = [
     tech: ["React", "TypeScript", "Tauri", "Kotlin"],
     platforms: ["Android"],
     status: "development",
-    playUrl: "",
+    // Enlace futuro: da 404 hasta que la app se publique (decisión: mostrar el botón desde ya).
+    playUrl: "https://play.google.com/store/apps/details?id=com.creativeislandsoftware.aguita",
     accent: "#4aa8de",
     icon: "/assets/aguita/icon.webp",
     policyLangs: ["es", "en", "pt", "fr", "de", "it", "ja", "ko"],

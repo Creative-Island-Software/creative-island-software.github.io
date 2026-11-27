@@ -47,7 +47,7 @@ export function ProjectCard({ project, onZoom }: Props) {
         </div>
 
         <div className="card__actions">
-          {published && playUrl && (
+          {playUrl && (
             <a className="btn btn--play" href={playUrlFor(playUrl, info.hl)} target="_blank" rel="noopener noreferrer">
               {t.projects.play}
             </a>
