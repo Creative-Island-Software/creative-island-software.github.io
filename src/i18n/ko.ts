@@ -30,7 +30,7 @@ export const ko: Dictionary = {
   },
   projects: {
     title: "프로젝트",
-    intro: "React, TypeScript, Tauri로 만든 앱 네 개. Android에서는 네이티브 계층도 사용합니다.",
+    intro: "React, TypeScript, Tauri로 만든 앱입니다. Android에서는 네이티브 계층도 사용합니다.",
     published: "출시됨",
     development: "개발 중",
     play: "Google Play에서 보기",
@@ -47,6 +47,11 @@ export const ko: Dictionary = {
   },
   footer: { country: "칠레", privacy: "개인정보 처리방침" },
   apps: {
+    aguita: {
+      tagline: "물 마시기를 잊지 않게 해주는 알리미",
+      description:
+        "한 번의 탭으로 물 한 잔을 기록하고 하루 목표까지의 진행 상황을 확인하세요. 기록, 연속 달성, 매일 하나의 수분 섭취 상식을 제공합니다. 알림과 위젯은 마무리 중입니다.",
+    },
     kaizen: {
       tagline: "매일 조금씩 나아지세요",
       description:

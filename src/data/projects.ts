@@ -69,6 +69,18 @@ export const projects: Project[] = [
     policyLangs: ["es"],
     shots: ["tarjetas", "gastos", "oscuro"],
   },
+  {
+    slug: "aguita",
+    name: "Aguita",
+    tech: ["React", "TypeScript", "Tauri", "Kotlin"],
+    platforms: ["Android"],
+    status: "development",
+    playUrl: "",
+    accent: "#4aa8de",
+    icon: "/assets/aguita/icon.webp",
+    policyLangs: ["es", "en", "pt", "fr", "de", "it", "ja", "ko"],
+    shots: ["hoy", "historial", "hoy-oscuro"],
+  },
 ]
 
 export const shotSrc = (slug: AppSlug, file: string) => `/assets/${slug}/${file}.webp`

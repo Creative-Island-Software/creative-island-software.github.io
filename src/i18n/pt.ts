@@ -30,7 +30,7 @@ export const pt: Dictionary = {
   },
   projects: {
     title: "Projetos",
-    intro: "Quatro apps feitos com React, TypeScript e Tauri, com camada nativa no Android.",
+    intro: "Apps feitos com React, TypeScript e Tauri, com camada nativa no Android.",
     published: "Publicado",
     development: "Em desenvolvimento",
     play: "Ver no Google Play",
@@ -47,6 +47,11 @@ export const pt: Dictionary = {
   },
   footer: { country: "Chile", privacy: "Política de privacidade" },
   apps: {
+    aguita: {
+      tagline: "Seu lembrete para beber água",
+      description:
+        "Registre cada copo com um toque e veja seu progresso rumo à meta do dia, com histórico, sequências e uma curiosidade sobre hidratação a cada dia. Estamos finalizando os lembretes e o widget.",
+    },
     kaizen: {
       tagline: "Melhore um pouco a cada dia",
       description:

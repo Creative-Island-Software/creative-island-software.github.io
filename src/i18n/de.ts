@@ -30,7 +30,7 @@ export const de: Dictionary = {
   },
   projects: {
     title: "Projekte",
-    intro: "Vier Apps mit React, TypeScript und Tauri, mit nativer Schicht auf Android.",
+    intro: "Apps mit React, TypeScript und Tauri, mit nativer Schicht auf Android.",
     published: "Veröffentlicht",
     development: "In Entwicklung",
     play: "Bei Google Play ansehen",
@@ -47,6 +47,11 @@ export const de: Dictionary = {
   },
   footer: { country: "Chile", privacy: "Datenschutzerklärung" },
   apps: {
+    aguita: {
+      tagline: "Deine Erinnerung ans Wassertrinken",
+      description:
+        "Erfasse jedes Glas mit einem Tipp und sieh deinen Fortschritt zum Tagesziel, mit Verlauf, Serien und täglich einem Fakt zum Trinken. Erinnerungen und Widget stellen wir gerade fertig.",
+    },
     kaizen: {
       tagline: "Werde jeden Tag ein bisschen besser",
       description:

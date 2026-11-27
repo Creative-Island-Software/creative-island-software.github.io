@@ -30,7 +30,7 @@ export const it: Dictionary = {
   },
   projects: {
     title: "Progetti",
-    intro: "Quattro app create con React, TypeScript e Tauri, con livello nativo su Android.",
+    intro: "App create con React, TypeScript e Tauri, con livello nativo su Android.",
     published: "Pubblicata",
     development: "In sviluppo",
     play: "Scarica da Google Play",
@@ -47,6 +47,11 @@ export const it: Dictionary = {
   },
   footer: { country: "Cile", privacy: "Informativa sulla privacy" },
   apps: {
+    aguita: {
+      tagline: "Il tuo promemoria per bere acqua",
+      description:
+        "Registra ogni bicchiere con un tocco e segui i progressi verso l'obiettivo del giorno, con cronologia, serie e una curiosità sull'idratazione ogni giorno. Stiamo completando i promemoria e il widget.",
+    },
     kaizen: {
       tagline: "Migliora un po' ogni giorno",
       description:

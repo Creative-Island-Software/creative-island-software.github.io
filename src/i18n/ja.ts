@@ -30,7 +30,7 @@ export const ja: Dictionary = {
   },
   projects: {
     title: "プロジェクト",
-    intro: "React、TypeScript、Tauri で作った4つのアプリ。Android ではネイティブ層も使っています。",
+    intro: "React、TypeScript、Tauri で作ったアプリ。Android ではネイティブ層も使っています。",
     published: "公開中",
     development: "開発中",
     play: "Google Play で見る",
@@ -47,6 +47,11 @@ export const ja: Dictionary = {
   },
   footer: { country: "チリ", privacy: "プライバシーポリシー" },
   apps: {
+    aguita: {
+      tagline: "水分補給を忘れないためのアプリ",
+      description:
+        "コップ1杯をワンタップで記録し、1日の目標までの進み具合を確認できます。履歴、連続記録、毎日の水分補給の豆知識つき。リマインダーとウィジェットは仕上げ中です。",
+    },
     kaizen: {
       tagline: "毎日、少しずつ良くなる",
       description:

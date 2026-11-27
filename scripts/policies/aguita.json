@@ -1,0 +1,1458 @@
+{
+ "en": {
+  "title": "Aguita Privacy Policy",
+  "updated": "Last updated: November 26, 2026",
+  "blocks": [
+   {
+    "t": "h",
+    "x": "1. Who we are"
+   },
+   {
+    "t": "p",
+    "x": "Aguita (the \"app\") is developed by Creative Island Software, which is responsible for the processing of information described in this policy."
+   },
+   {
+    "t": "h",
+    "x": "2. Summary"
+   },
+   {
+    "t": "p",
+    "x": "Aguita works on your phone, with no accounts and no servers of our own. What you log stays on your device. Third parties are involved in only three ways: ads in the app (Google AdMob), the typefaces the app downloads from Google Fonts, and Google's backup if you have it turned on."
+   },
+   {
+    "t": "h",
+    "x": "3. Information stored on your device"
+   },
+   {
+    "t": "li",
+    "x": "The drinks you log: amount, type of drink, and date and time."
+   },
+   {
+    "t": "li",
+    "x": "Your daily goal and its changes."
+   },
+   {
+    "t": "li",
+    "x": "Your preferences: unit (ml or oz), theme and language."
+   },
+   {
+    "t": "li",
+    "x": "Your reminder settings: on or off, interval, active hours, days and pause when the goal is reached."
+   },
+   {
+    "t": "li",
+    "x": "The information the widget and notifications need (today's total, your goal, and drinks added from the widget or a notification that are waiting to be synced) and the time the last app-opening ad was shown."
+   },
+   {
+    "t": "p",
+    "x": "This information stays in the app's storage on your device. We do not receive it, see it or keep it on any server."
+   },
+   {
+    "t": "h",
+    "x": "4. Information we do not collect"
+   },
+   {
+    "t": "li",
+    "x": "No accounts, and no name, email address or phone number."
+   },
+   {
+    "t": "li",
+    "x": "No location, contacts, photos, camera or microphone."
+   },
+   {
+    "t": "li",
+    "x": "No analytics or crash-reporting tools."
+   },
+   {
+    "t": "li",
+    "x": "We do not sell your information, and we never send what you log to advertisers."
+   },
+   {
+    "t": "h",
+    "x": "5. Ads (Google AdMob)"
+   },
+   {
+    "t": "p",
+    "x": "Aguita shows two kinds of ads: a banner at the top of the screen while you use the app, and an ad when you open it, at most once every four hours. Ads are served by Google AdMob. To show and measure ads and to prevent fraud, Google may collect and use data such as your device's advertising ID, IP address, device and app information (model, system and app version), interactions with ads and diagnostic data."
+   },
+   {
+    "t": "p",
+    "x": "Where the law requires it (for example in the European Economic Area and the United Kingdom), the app shows a Google consent message before requesting ads and follows the choice you make. If that applies to you, you can change your choice at any time in Settings > Ad privacy."
+   },
+   {
+    "t": "p",
+    "x": "More information: https://policies.google.com/technologies/ads and https://policies.google.com/privacy"
+   },
+   {
+    "t": "p",
+    "x": "You can also reset your advertising ID or opt out of ad personalization in your Android settings."
+   },
+   {
+    "t": "h",
+    "x": "6. Other Google services"
+   },
+   {
+    "t": "li",
+    "x": "Google Fonts: to display its typefaces (Quicksand and Nunito), the app downloads them from fonts.googleapis.com and fonts.gstatic.com. As in any internet request, Google receives your IP address and technical information about your device. No drink or goal data is sent."
+   },
+   {
+    "t": "li",
+    "x": "Google backup: if Google backup is turned on for your phone, Android may copy the app's data (your log, goal and settings) to your Google account so you can restore it on a new phone. That copy is managed by Google and by your Android and Google account settings, not by us."
+   },
+   {
+    "t": "h",
+    "x": "7. Android permissions"
+   },
+   {
+    "t": "li",
+    "x": "Internet: to load ads and typefaces."
+   },
+   {
+    "t": "li",
+    "x": "Notifications: to send your reminders. On Android 13 or later the app asks for permission when you turn reminders on."
+   },
+   {
+    "t": "li",
+    "x": "Run at startup: to restore your reminders and refresh the widget after you restart your phone."
+   },
+   {
+    "t": "li",
+    "x": "Advertising ID: used only for the ads described in section 5."
+   },
+   {
+    "t": "p",
+    "x": "Reminders, notifications and the widget work on your device and do not send your information anywhere."
+   },
+   {
+    "t": "h",
+    "x": "8. Your choices and rights"
+   },
+   {
+    "t": "li",
+    "x": "You can delete the drinks you logged from the day detail screen in the app. Clearing the app's storage or uninstalling the app deletes the data on your device."
+   },
+   {
+    "t": "li",
+    "x": "To remove the backup copy, use your Google account and Android backup settings."
+   },
+   {
+    "t": "li",
+    "x": "You can manage ads as described in section 5."
+   },
+   {
+    "t": "p",
+    "x": "Because we do not keep your information on our servers, we cannot access or delete it for you. Depending on where you live, you may have rights over the data Google processes for ads and fonts (access, deletion, objection, among others); you can exercise them with Google. If you have any questions, contact us."
+   },
+   {
+    "t": "h",
+    "x": "9. Children"
+   },
+   {
+    "t": "p",
+    "x": "Aguita is not directed to children under 13 (or the higher minimum age set by the law where you live), and we do not knowingly collect personal information from them."
+   },
+   {
+    "t": "h",
+    "x": "10. Health notice"
+   },
+   {
+    "t": "p",
+    "x": "Aguita offers general information and reminders; it is not medical advice. If you have a heart or kidney condition, or your doctor has asked you to limit fluids, follow their guidance."
+   },
+   {
+    "t": "h",
+    "x": "11. Changes to this policy"
+   },
+   {
+    "t": "p",
+    "x": "We may update this policy when the app changes. When we do, we will change the date at the top. We recommend reviewing it from time to time."
+   },
+   {
+    "t": "h",
+    "x": "12. Contact"
+   },
+   {
+    "t": "p",
+    "x": "Creative Island Software"
+   },
+   {
+    "t": "p",
+    "x": "creativeislandsoftware2@gmail.com"
+   }
+  ]
+ },
+ "es": {
+  "title": "Política de privacidad de Aguita",
+  "updated": "Última actualización: 26 de noviembre de 2026",
+  "blocks": [
+   {
+    "t": "h",
+    "x": "1. Quiénes somos"
+   },
+   {
+    "t": "p",
+    "x": "Aguita (la \"app\") es desarrollada por Creative Island Software, responsable del tratamiento de la información descrita en esta política."
+   },
+   {
+    "t": "h",
+    "x": "2. Resumen"
+   },
+   {
+    "t": "p",
+    "x": "Aguita funciona en tu teléfono, sin cuentas y sin servidores propios. Lo que anotas se queda en tu dispositivo. Los terceros intervienen solo de tres maneras: los anuncios de la app (Google AdMob), las tipografías que la app descarga desde Google Fonts y la copia de seguridad de Google, si la tienes activada."
+   },
+   {
+    "t": "h",
+    "x": "3. Información que se guarda en tu dispositivo"
+   },
+   {
+    "t": "li",
+    "x": "Las bebidas que registras: cantidad, tipo de bebida, fecha y hora."
+   },
+   {
+    "t": "li",
+    "x": "Tu meta diaria y sus cambios."
+   },
+   {
+    "t": "li",
+    "x": "Tus preferencias: unidad (ml u oz), tema e idioma."
+   },
+   {
+    "t": "li",
+    "x": "La configuración de tus recordatorios: activados o no, intervalo, horario activo, días y pausa al cumplir la meta."
+   },
+   {
+    "t": "li",
+    "x": "La información que necesitan el widget y las notificaciones (el total de hoy, tu meta y las bebidas agregadas desde el widget o una notificación que esperan sincronizarse) y la hora en que se mostró el último anuncio de inicio."
+   },
+   {
+    "t": "p",
+    "x": "Esta información permanece en el almacenamiento de la app en tu dispositivo. No la recibimos, no la vemos ni la guardamos en ningún servidor."
+   },
+   {
+    "t": "h",
+    "x": "4. Información que no recopilamos"
+   },
+   {
+    "t": "li",
+    "x": "Cuentas, nombre, correo electrónico o número de teléfono."
+   },
+   {
+    "t": "li",
+    "x": "Ubicación, contactos, fotos, cámara o micrófono."
+   },
+   {
+    "t": "li",
+    "x": "Herramientas de analítica o de informes de fallos."
+   },
+   {
+    "t": "li",
+    "x": "No vendemos tu información, y lo que anotas nunca se envía a anunciantes."
+   },
+   {
+    "t": "h",
+    "x": "5. Anuncios (Google AdMob)"
+   },
+   {
+    "t": "p",
+    "x": "Aguita muestra dos tipos de anuncios: un banner en la parte superior de la pantalla mientras usas la app y un anuncio al abrirla, como máximo una vez cada cuatro horas. Los anuncios los entrega Google AdMob. Para mostrarlos, medirlos y prevenir fraudes, Google puede recopilar y usar datos como el ID de publicidad de tu dispositivo, la dirección IP, información del dispositivo y de la app (modelo, versión del sistema y de la app), las interacciones con los anuncios y datos de diagnóstico."
+   },
+   {
+    "t": "p",
+    "x": "Donde la ley lo exige (por ejemplo, en el Espacio Económico Europeo y el Reino Unido), la app muestra un mensaje de consentimiento de Google antes de pedir anuncios y respeta la elección que hagas. Si eso aplica en tu caso, puedes cambiar tu elección en cualquier momento en Ajustes > Privacidad de anuncios."
+   },
+   {
+    "t": "p",
+    "x": "Más información: https://policies.google.com/technologies/ads y https://policies.google.com/privacy"
+   },
+   {
+    "t": "p",
+    "x": "También puedes restablecer tu ID de publicidad o desactivar la personalización de anuncios en los ajustes de Android."
+   },
+   {
+    "t": "h",
+    "x": "6. Otros servicios de Google"
+   },
+   {
+    "t": "li",
+    "x": "Google Fonts: para mostrar sus tipografías (Quicksand y Nunito), la app las descarga desde fonts.googleapis.com y fonts.gstatic.com. Como en cualquier conexión a internet, Google recibe tu dirección IP e información técnica de tu dispositivo. No se envía ningún dato de bebidas ni de tu meta."
+   },
+   {
+    "t": "li",
+    "x": "Copia de seguridad de Google: si tienes activada la copia de seguridad de Google en tu teléfono, Android puede copiar los datos de la app (tu registro, tu meta y tus ajustes) en tu cuenta de Google para que puedas restaurarlos en un teléfono nuevo. Esa copia la administra Google y los ajustes de Android y de tu cuenta de Google, no nosotros."
+   },
+   {
+    "t": "h",
+    "x": "7. Permisos de Android"
+   },
+   {
+    "t": "li",
+    "x": "Internet: para cargar los anuncios y las tipografías."
+   },
+   {
+    "t": "li",
+    "x": "Notificaciones: para enviarte los recordatorios. En Android 13 o superior, la app pide el permiso cuando activas los recordatorios."
+   },
+   {
+    "t": "li",
+    "x": "Ejecutarse al iniciar el teléfono: para restaurar tus recordatorios y actualizar el widget después de reiniciar."
+   },
+   {
+    "t": "li",
+    "x": "ID de publicidad: se usa solo para los anuncios descritos en la sección 5."
+   },
+   {
+    "t": "p",
+    "x": "Los recordatorios, las notificaciones y el widget funcionan en tu dispositivo y no envían tu información a ningún lugar."
+   },
+   {
+    "t": "h",
+    "x": "8. Tus opciones y derechos"
+   },
+   {
+    "t": "li",
+    "x": "Puedes borrar las bebidas que registraste desde el detalle de cada día en la app. Borrar el almacenamiento de la app o desinstalarla elimina los datos de tu dispositivo."
+   },
+   {
+    "t": "li",
+    "x": "Para eliminar la copia de seguridad, usa tu cuenta de Google y los ajustes de copia de seguridad de Android."
+   },
+   {
+    "t": "li",
+    "x": "Puedes gestionar los anuncios como se explica en la sección 5."
+   },
+   {
+    "t": "p",
+    "x": "Como no guardamos tu información en nuestros servidores, no podemos acceder a ella ni borrarla por ti. Según el lugar donde vivas, puedes tener derechos sobre los datos que Google trata para los anuncios y las tipografías (acceso, eliminación y oposición, entre otros); puedes ejercerlos ante Google. Si tienes dudas, escríbenos."
+   },
+   {
+    "t": "h",
+    "x": "9. Menores de edad"
+   },
+   {
+    "t": "p",
+    "x": "Aguita no está dirigida a menores de 13 años (ni a la edad mínima superior que fije la ley de tu país) y no recopilamos a sabiendas información personal de ellos."
+   },
+   {
+    "t": "h",
+    "x": "10. Aviso de salud"
+   },
+   {
+    "t": "p",
+    "x": "Aguita ofrece información general y recordatorios; no es consejo médico. Si tienes una enfermedad del corazón o de los riñones, o tu médico te pidió limitar los líquidos, sigue sus indicaciones."
+   },
+   {
+    "t": "h",
+    "x": "11. Cambios en esta política"
+   },
+   {
+    "t": "p",
+    "x": "Podemos actualizar esta política cuando la app cambie. Si lo hacemos, modificaremos la fecha que aparece al inicio. Te recomendamos revisarla de vez en cuando."
+   },
+   {
+    "t": "h",
+    "x": "12. Contacto"
+   },
+   {
+    "t": "p",
+    "x": "Creative Island Software"
+   },
+   {
+    "t": "p",
+    "x": "creativeislandsoftware2@gmail.com"
+   }
+  ]
+ },
+ "pt": {
+  "title": "Política de Privacidade do Aguita",
+  "updated": "Última atualização: 26 de novembro de 2026",
+  "blocks": [
+   {
+    "t": "h",
+    "x": "1. Quem somos"
+   },
+   {
+    "t": "p",
+    "x": "O Aguita (o \"app\") é desenvolvido pela Creative Island Software, responsável pelo tratamento das informações descritas nesta política."
+   },
+   {
+    "t": "h",
+    "x": "2. Resumo"
+   },
+   {
+    "t": "p",
+    "x": "O Aguita funciona no seu celular, sem contas e sem servidores próprios. O que você registra fica no seu dispositivo. Terceiros participam de apenas três formas: os anúncios do app (Google AdMob), as fontes que o app baixa do Google Fonts e o backup do Google, se você o tiver ativado."
+   },
+   {
+    "t": "h",
+    "x": "3. Informações armazenadas no seu dispositivo"
+   },
+   {
+    "t": "li",
+    "x": "As bebidas que você registra: quantidade, tipo de bebida, data e hora."
+   },
+   {
+    "t": "li",
+    "x": "Sua meta diária e as alterações dela."
+   },
+   {
+    "t": "li",
+    "x": "Suas preferências: unidade (ml ou oz), tema e idioma."
+   },
+   {
+    "t": "li",
+    "x": "As configurações dos seus lembretes: ativados ou não, intervalo, horário ativo, dias e pausa ao atingir a meta."
+   },
+   {
+    "t": "li",
+    "x": "As informações de que o widget e as notificações precisam (o total de hoje, sua meta e as bebidas adicionadas pelo widget ou por uma notificação que aguardam sincronização) e o horário em que o último anúncio de abertura foi exibido."
+   },
+   {
+    "t": "p",
+    "x": "Essas informações permanecem no armazenamento do app no seu dispositivo. Nós não as recebemos, não as vemos nem as guardamos em nenhum servidor."
+   },
+   {
+    "t": "h",
+    "x": "4. Informações que não coletamos"
+   },
+   {
+    "t": "li",
+    "x": "Contas, nome, e-mail ou número de telefone."
+   },
+   {
+    "t": "li",
+    "x": "Localização, contatos, fotos, câmera ou microfone."
+   },
+   {
+    "t": "li",
+    "x": "Ferramentas de análise ou de relatório de falhas."
+   },
+   {
+    "t": "li",
+    "x": "Não vendemos suas informações, e o que você registra nunca é enviado a anunciantes."
+   },
+   {
+    "t": "h",
+    "x": "5. Anúncios (Google AdMob)"
+   },
+   {
+    "t": "p",
+    "x": "O Aguita exibe dois tipos de anúncios: um banner no topo da tela enquanto você usa o app e um anúncio ao abri-lo, no máximo uma vez a cada quatro horas. Os anúncios são fornecidos pelo Google AdMob. Para exibi-los, medi-los e prevenir fraudes, o Google pode coletar e usar dados como o ID de publicidade do seu dispositivo, o endereço IP, informações do dispositivo e do app (modelo, versão do sistema e do app), interações com os anúncios e dados de diagnóstico."
+   },
+   {
+    "t": "p",
+    "x": "Onde a lei exigir (por exemplo, no Espaço Econômico Europeu e no Reino Unido), o app exibe uma mensagem de consentimento do Google antes de solicitar anúncios e respeita a escolha que você fizer. Se isso se aplicar a você, é possível alterar sua escolha a qualquer momento em Ajustes > Privacidade de anúncios."
+   },
+   {
+    "t": "p",
+    "x": "Mais informações: https://policies.google.com/technologies/ads e https://policies.google.com/privacy"
+   },
+   {
+    "t": "p",
+    "x": "Você também pode redefinir seu ID de publicidade ou desativar a personalização de anúncios nas configurações do Android."
+   },
+   {
+    "t": "h",
+    "x": "6. Outros serviços do Google"
+   },
+   {
+    "t": "li",
+    "x": "Google Fonts: para exibir suas fontes (Quicksand e Nunito), o app as baixa de fonts.googleapis.com e fonts.gstatic.com. Como em qualquer conexão com a internet, o Google recebe seu endereço IP e informações técnicas do seu dispositivo. Nenhum dado de bebidas ou da sua meta é enviado."
+   },
+   {
+    "t": "li",
+    "x": "Backup do Google: se o backup do Google estiver ativado no seu celular, o Android pode copiar os dados do app (seu registro, sua meta e suas configurações) para a sua conta do Google, para que você possa restaurá-los em um aparelho novo. Essa cópia é gerenciada pelo Google e pelas configurações do Android e da sua conta do Google, não por nós."
+   },
+   {
+    "t": "h",
+    "x": "7. Permissões do Android"
+   },
+   {
+    "t": "li",
+    "x": "Internet: para carregar os anúncios e as fontes."
+   },
+   {
+    "t": "li",
+    "x": "Notificações: para enviar seus lembretes. No Android 13 ou superior, o app pede a permissão quando você ativa os lembretes."
+   },
+   {
+    "t": "li",
+    "x": "Executar ao iniciar o celular: para restaurar seus lembretes e atualizar o widget depois de reiniciar."
+   },
+   {
+    "t": "li",
+    "x": "ID de publicidade: usado apenas para os anúncios descritos na seção 5."
+   },
+   {
+    "t": "p",
+    "x": "Os lembretes, as notificações e o widget funcionam no seu dispositivo e não enviam suas informações a lugar nenhum."
+   },
+   {
+    "t": "h",
+    "x": "8. Suas escolhas e direitos"
+   },
+   {
+    "t": "li",
+    "x": "Você pode excluir as bebidas registradas no detalhe de cada dia no app. Limpar o armazenamento do app ou desinstalá-lo apaga os dados do seu dispositivo."
+   },
+   {
+    "t": "li",
+    "x": "Para remover a cópia de backup, use sua conta do Google e as configurações de backup do Android."
+   },
+   {
+    "t": "li",
+    "x": "Você pode gerenciar os anúncios conforme explicado na seção 5."
+   },
+   {
+    "t": "p",
+    "x": "Como não guardamos suas informações em nossos servidores, não podemos acessá-las nem excluí-las por você. Dependendo de onde você mora, você pode ter direitos sobre os dados que o Google trata para os anúncios e as fontes (acesso, exclusão e oposição, entre outros); você pode exercê-los junto ao Google. Em caso de dúvidas, entre em contato conosco."
+   },
+   {
+    "t": "h",
+    "x": "9. Crianças e adolescentes"
+   },
+   {
+    "t": "p",
+    "x": "O Aguita não é direcionado a menores de 13 anos (nem à idade mínima superior definida pela lei do seu país) e não coletamos conscientemente informações pessoais deles."
+   },
+   {
+    "t": "h",
+    "x": "10. Aviso de saúde"
+   },
+   {
+    "t": "p",
+    "x": "O Aguita oferece informações gerais e lembretes; não é aconselhamento médico. Se você tem uma condição cardíaca ou renal, ou se seu médico pediu para limitar líquidos, siga as orientações dele."
+   },
+   {
+    "t": "h",
+    "x": "11. Alterações desta política"
+   },
+   {
+    "t": "p",
+    "x": "Podemos atualizar esta política quando o app mudar. Se isso acontecer, alteraremos a data que aparece no início. Recomendamos revisá-la de vez em quando."
+   },
+   {
+    "t": "h",
+    "x": "12. Contato"
+   },
+   {
+    "t": "p",
+    "x": "Creative Island Software"
+   },
+   {
+    "t": "p",
+    "x": "creativeislandsoftware2@gmail.com"
+   }
+  ]
+ },
+ "fr": {
+  "title": "Politique de confidentialité de Aguita",
+  "updated": "Dernière mise à jour : 26 novembre 2026",
+  "blocks": [
+   {
+    "t": "h",
+    "x": "1. Qui sommes-nous"
+   },
+   {
+    "t": "p",
+    "x": "Aguita (l’« application ») est développée par Creative Island Software, responsable du traitement des informations décrites dans cette politique."
+   },
+   {
+    "t": "h",
+    "x": "2. Résumé"
+   },
+   {
+    "t": "p",
+    "x": "Aguita fonctionne sur votre téléphone, sans compte et sans serveur propre. Ce que vous notez reste sur votre appareil. Des tiers n’interviennent que de trois façons : les annonces de l’application (Google AdMob), les polices que l’application télécharge depuis Google Fonts et la sauvegarde Google, si vous l’avez activée."
+   },
+   {
+    "t": "h",
+    "x": "3. Informations enregistrées sur votre appareil"
+   },
+   {
+    "t": "li",
+    "x": "Les boissons que vous notez : quantité, type de boisson, date et heure."
+   },
+   {
+    "t": "li",
+    "x": "Votre objectif quotidien et ses modifications."
+   },
+   {
+    "t": "li",
+    "x": "Vos préférences : unité (ml ou oz), thème et langue."
+   },
+   {
+    "t": "li",
+    "x": "Les réglages de vos rappels : activés ou non, intervalle, plage horaire active, jours et pause lorsque l’objectif est atteint."
+   },
+   {
+    "t": "li",
+    "x": "Les informations dont le widget et les notifications ont besoin (le total du jour, votre objectif et les boissons ajoutées depuis le widget ou une notification en attente de synchronisation) ainsi que l’heure du dernier affichage de l’annonce d’ouverture."
+   },
+   {
+    "t": "p",
+    "x": "Ces informations restent dans l’espace de stockage de l’application sur votre appareil. Nous ne les recevons pas, ne les consultons pas et ne les conservons sur aucun serveur."
+   },
+   {
+    "t": "h",
+    "x": "4. Informations que nous ne collectons pas"
+   },
+   {
+    "t": "li",
+    "x": "Aucun compte, ni nom, adresse e-mail ou numéro de téléphone."
+   },
+   {
+    "t": "li",
+    "x": "Aucune localisation, aucun contact, aucune photo, ni caméra ni microphone."
+   },
+   {
+    "t": "li",
+    "x": "Aucun outil d’analyse ni de rapport de plantage."
+   },
+   {
+    "t": "li",
+    "x": "Nous ne vendons pas vos informations, et ce que vous notez n’est jamais transmis aux annonceurs."
+   },
+   {
+    "t": "h",
+    "x": "5. Annonces (Google AdMob)"
+   },
+   {
+    "t": "p",
+    "x": "Aguita affiche deux types d’annonces : une bannière en haut de l’écran pendant que vous utilisez l’application, et une annonce à son ouverture, au maximum une fois toutes les quatre heures. Les annonces sont diffusées par Google AdMob. Pour les afficher, en mesurer les résultats et prévenir la fraude, Google peut collecter et utiliser des données telles que l’identifiant publicitaire de votre appareil, l’adresse IP, des informations sur l’appareil et l’application (modèle, version du système et de l’application), les interactions avec les annonces et des données de diagnostic."
+   },
+   {
+    "t": "p",
+    "x": "Lorsque la loi l’exige (par exemple dans l’Espace économique européen et au Royaume-Uni), l’application affiche un message de consentement de Google avant de demander des annonces et respecte votre choix. Si cela vous concerne, vous pouvez modifier votre choix à tout moment dans Réglages > Confidentialité des annonces."
+   },
+   {
+    "t": "p",
+    "x": "Plus d’informations : https://policies.google.com/technologies/ads et https://policies.google.com/privacy"
+   },
+   {
+    "t": "p",
+    "x": "Vous pouvez aussi réinitialiser votre identifiant publicitaire ou désactiver la personnalisation des annonces dans les paramètres d’Android."
+   },
+   {
+    "t": "h",
+    "x": "6. Autres services Google"
+   },
+   {
+    "t": "li",
+    "x": "Google Fonts : pour afficher ses polices (Quicksand et Nunito), l’application les télécharge depuis fonts.googleapis.com et fonts.gstatic.com. Comme pour toute connexion à Internet, Google reçoit votre adresse IP et des informations techniques sur votre appareil. Aucune donnée sur vos boissons ou votre objectif n’est transmise."
+   },
+   {
+    "t": "li",
+    "x": "Sauvegarde Google : si la sauvegarde Google est activée sur votre téléphone, Android peut copier les données de l’application (votre historique, votre objectif et vos réglages) dans votre compte Google afin que vous puissiez les restaurer sur un nouveau téléphone. Cette copie est gérée par Google et par les paramètres d’Android et de votre compte Google, et non par nous."
+   },
+   {
+    "t": "h",
+    "x": "7. Autorisations Android"
+   },
+   {
+    "t": "li",
+    "x": "Internet : pour charger les annonces et les polices."
+   },
+   {
+    "t": "li",
+    "x": "Notifications : pour vous envoyer vos rappels. Sous Android 13 ou version ultérieure, l’application demande l’autorisation lorsque vous activez les rappels."
+   },
+   {
+    "t": "li",
+    "x": "Exécution au démarrage : pour rétablir vos rappels et actualiser le widget après un redémarrage du téléphone."
+   },
+   {
+    "t": "li",
+    "x": "Identifiant publicitaire : utilisé uniquement pour les annonces décrites à la section 5."
+   },
+   {
+    "t": "p",
+    "x": "Les rappels, les notifications et le widget fonctionnent sur votre appareil et ne transmettent vos informations nulle part."
+   },
+   {
+    "t": "h",
+    "x": "8. Vos choix et vos droits"
+   },
+   {
+    "t": "li",
+    "x": "Vous pouvez supprimer les boissons notées depuis le détail de chaque jour dans l’application. Effacer le stockage de l’application ou la désinstaller supprime les données de votre appareil."
+   },
+   {
+    "t": "li",
+    "x": "Pour supprimer la copie de sauvegarde, utilisez votre compte Google et les paramètres de sauvegarde d’Android."
+   },
+   {
+    "t": "li",
+    "x": "Vous pouvez gérer les annonces comme indiqué à la section 5."
+   },
+   {
+    "t": "p",
+    "x": "Comme nous ne conservons pas vos informations sur nos serveurs, nous ne pouvons ni y accéder ni les supprimer à votre place. Selon votre lieu de résidence, vous pouvez disposer de droits sur les données que Google traite pour les annonces et les polices (accès, effacement, opposition, entre autres) ; vous pouvez les exercer auprès de Google. Pour toute question, contactez-nous."
+   },
+   {
+    "t": "h",
+    "x": "9. Enfants"
+   },
+   {
+    "t": "p",
+    "x": "Aguita ne s’adresse pas aux enfants de moins de 13 ans (ni à l’âge minimal supérieur fixé par la loi de votre pays) et nous ne collectons pas sciemment d’informations personnelles les concernant."
+   },
+   {
+    "t": "h",
+    "x": "10. Avis santé"
+   },
+   {
+    "t": "p",
+    "x": "Aguita propose des informations générales et des rappels ; ce n’est pas un avis médical. Si vous avez une maladie cardiaque ou rénale, ou si votre médecin vous a demandé de limiter les liquides, suivez ses conseils."
+   },
+   {
+    "t": "h",
+    "x": "11. Modifications de cette politique"
+   },
+   {
+    "t": "p",
+    "x": "Nous pouvons mettre à jour cette politique lorsque l’application évolue. Le cas échéant, nous modifierons la date indiquée en haut. Nous vous recommandons de la consulter de temps en temps."
+   },
+   {
+    "t": "h",
+    "x": "12. Contact"
+   },
+   {
+    "t": "p",
+    "x": "Creative Island Software"
+   },
+   {
+    "t": "p",
+    "x": "creativeislandsoftware2@gmail.com"
+   }
+  ]
+ },
+ "de": {
+  "title": "Datenschutzerklärung von Aguita",
+  "updated": "Zuletzt aktualisiert: 26. November 2026",
+  "blocks": [
+   {
+    "t": "h",
+    "x": "1. Wer wir sind"
+   },
+   {
+    "t": "p",
+    "x": "Aguita (die „App“) wird von Creative Island Software entwickelt, die Verantwortliche für die in dieser Erklärung beschriebene Verarbeitung von Informationen ist."
+   },
+   {
+    "t": "h",
+    "x": "2. Zusammenfassung"
+   },
+   {
+    "t": "p",
+    "x": "Aguita funktioniert auf deinem Handy, ohne Konto und ohne eigene Server. Was du einträgst, bleibt auf deinem Gerät. Dritte sind nur auf drei Wegen beteiligt: die Anzeigen in der App (Google AdMob), die Schriften, die die App von Google Fonts lädt, und die Google-Sicherung, falls du sie aktiviert hast."
+   },
+   {
+    "t": "h",
+    "x": "3. Auf deinem Gerät gespeicherte Informationen"
+   },
+   {
+    "t": "li",
+    "x": "Die Getränke, die du einträgst: Menge, Getränkeart sowie Datum und Uhrzeit."
+   },
+   {
+    "t": "li",
+    "x": "Dein Tagesziel und dessen Änderungen."
+   },
+   {
+    "t": "li",
+    "x": "Deine Einstellungen: Einheit (ml oder oz), Design und Sprache."
+   },
+   {
+    "t": "li",
+    "x": "Die Einstellungen deiner Erinnerungen: ein oder aus, Intervall, aktive Zeiten, Tage und Pause bei erreichtem Ziel."
+   },
+   {
+    "t": "li",
+    "x": "Die Informationen, die das Widget und die Benachrichtigungen benötigen (die heutige Summe, dein Ziel und über das Widget oder eine Benachrichtigung hinzugefügte Getränke, die noch synchronisiert werden müssen), sowie der Zeitpunkt, zu dem zuletzt die Anzeige beim Öffnen gezeigt wurde."
+   },
+   {
+    "t": "p",
+    "x": "Diese Informationen bleiben im Speicher der App auf deinem Gerät. Wir erhalten sie nicht, sehen sie nicht und speichern sie auf keinem Server."
+   },
+   {
+    "t": "h",
+    "x": "4. Informationen, die wir nicht erheben"
+   },
+   {
+    "t": "li",
+    "x": "Keine Konten, kein Name, keine E-Mail-Adresse und keine Telefonnummer."
+   },
+   {
+    "t": "li",
+    "x": "Kein Standort, keine Kontakte, keine Fotos, keine Kamera und kein Mikrofon."
+   },
+   {
+    "t": "li",
+    "x": "Keine Analyse- oder Absturzberichts-Tools."
+   },
+   {
+    "t": "li",
+    "x": "Wir verkaufen deine Informationen nicht, und was du einträgst, wird nie an Werbetreibende gesendet."
+   },
+   {
+    "t": "h",
+    "x": "5. Werbung (Google AdMob)"
+   },
+   {
+    "t": "p",
+    "x": "Aguita zeigt zwei Arten von Anzeigen: ein Banner am oberen Bildschirmrand, während du die App nutzt, und eine Anzeige beim Öffnen, höchstens einmal alle vier Stunden. Die Anzeigen werden von Google AdMob ausgeliefert. Um Anzeigen darzustellen, ihre Wirkung zu messen und Betrug zu verhindern, kann Google Daten wie die Werbe-ID deines Geräts, die IP-Adresse, Geräte- und App-Informationen (Modell, System- und App-Version), Interaktionen mit Anzeigen sowie Diagnosedaten erheben und verwenden."
+   },
+   {
+    "t": "p",
+    "x": "Wo es gesetzlich vorgeschrieben ist (zum Beispiel im Europäischen Wirtschaftsraum und im Vereinigten Königreich), zeigt die App vor dem Anfordern von Anzeigen eine Einwilligungsmeldung von Google an und richtet sich nach deiner Entscheidung. Falls das auf dich zutrifft, kannst du deine Entscheidung jederzeit unter Einstellungen > Datenschutz bei Werbung ändern."
+   },
+   {
+    "t": "p",
+    "x": "Weitere Informationen: https://policies.google.com/technologies/ads und https://policies.google.com/privacy"
+   },
+   {
+    "t": "p",
+    "x": "Du kannst außerdem in den Android-Einstellungen deine Werbe-ID zurücksetzen oder die Personalisierung von Werbung deaktivieren."
+   },
+   {
+    "t": "h",
+    "x": "6. Weitere Google-Dienste"
+   },
+   {
+    "t": "li",
+    "x": "Google Fonts: Um ihre Schriften (Quicksand und Nunito) darzustellen, lädt die App sie von fonts.googleapis.com und fonts.gstatic.com. Wie bei jeder Internetverbindung erhält Google deine IP-Adresse und technische Informationen zu deinem Gerät. Es werden keine Daten zu Getränken oder zu deinem Ziel übermittelt."
+   },
+   {
+    "t": "li",
+    "x": "Google-Sicherung: Wenn die Google-Sicherung auf deinem Handy aktiviert ist, kann Android die Daten der App (dein Protokoll, dein Ziel und deine Einstellungen) in dein Google-Konto kopieren, damit du sie auf einem neuen Handy wiederherstellen kannst. Diese Kopie wird von Google sowie über die Einstellungen von Android und deinem Google-Konto verwaltet, nicht von uns."
+   },
+   {
+    "t": "h",
+    "x": "7. Android-Berechtigungen"
+   },
+   {
+    "t": "li",
+    "x": "Internet: um Anzeigen und Schriften zu laden."
+   },
+   {
+    "t": "li",
+    "x": "Benachrichtigungen: um dir deine Erinnerungen zu senden. Ab Android 13 fragt die App nach der Berechtigung, wenn du die Erinnerungen aktivierst."
+   },
+   {
+    "t": "li",
+    "x": "Ausführung beim Start: um deine Erinnerungen wiederherzustellen und das Widget nach einem Neustart zu aktualisieren."
+   },
+   {
+    "t": "li",
+    "x": "Werbe-ID: wird nur für die in Abschnitt 5 beschriebenen Anzeigen verwendet."
+   },
+   {
+    "t": "p",
+    "x": "Erinnerungen, Benachrichtigungen und das Widget arbeiten auf deinem Gerät und senden deine Informationen nirgendwohin."
+   },
+   {
+    "t": "h",
+    "x": "8. Deine Wahlmöglichkeiten und Rechte"
+   },
+   {
+    "t": "li",
+    "x": "Du kannst die eingetragenen Getränke in der Tagesansicht der App löschen. Wenn du den Speicher der App löschst oder die App deinstallierst, werden die Daten auf deinem Gerät entfernt."
+   },
+   {
+    "t": "li",
+    "x": "Um die Sicherungskopie zu entfernen, nutze dein Google-Konto und die Sicherungseinstellungen von Android."
+   },
+   {
+    "t": "li",
+    "x": "Du kannst Werbung wie in Abschnitt 5 beschrieben verwalten."
+   },
+   {
+    "t": "p",
+    "x": "Da wir deine Informationen nicht auf unseren Servern speichern, können wir weder darauf zugreifen noch sie für dich löschen. Je nachdem, wo du lebst, hast du möglicherweise Rechte an den Daten, die Google für Werbung und Schriften verarbeitet (unter anderem Auskunft, Löschung und Widerspruch); du kannst sie gegenüber Google geltend machen. Bei Fragen kannst du uns gern kontaktieren."
+   },
+   {
+    "t": "h",
+    "x": "9. Kinder"
+   },
+   {
+    "t": "p",
+    "x": "Aguita richtet sich nicht an Kinder unter 13 Jahren (oder an das höhere Mindestalter, das das Recht deines Landes vorsieht), und wir erheben wissentlich keine personenbezogenen Daten von ihnen."
+   },
+   {
+    "t": "h",
+    "x": "10. Gesundheitshinweis"
+   },
+   {
+    "t": "p",
+    "x": "Aguita bietet allgemeine Informationen und Erinnerungen; die App ersetzt keinen ärztlichen Rat. Wenn du eine Herz- oder Nierenerkrankung hast oder dir ärztlich geraten wurde, weniger zu trinken, halte dich an diese Empfehlung."
+   },
+   {
+    "t": "h",
+    "x": "11. Änderungen dieser Erklärung"
+   },
+   {
+    "t": "p",
+    "x": "Wir können diese Erklärung aktualisieren, wenn sich die App ändert. In diesem Fall passen wir das Datum am Anfang an. Wir empfehlen, sie von Zeit zu Zeit durchzusehen."
+   },
+   {
+    "t": "h",
+    "x": "12. Kontakt"
+   },
+   {
+    "t": "p",
+    "x": "Creative Island Software"
+   },
+   {
+    "t": "p",
+    "x": "creativeislandsoftware2@gmail.com"
+   }
+  ]
+ },
+ "it": {
+  "title": "Informativa sulla privacy di Aguita",
+  "updated": "Ultimo aggiornamento: 26 novembre 2026",
+  "blocks": [
+   {
+    "t": "h",
+    "x": "1. Chi siamo"
+   },
+   {
+    "t": "p",
+    "x": "Aguita (l’« app ») è sviluppata da Creative Island Software, titolare del trattamento delle informazioni descritte in questa informativa."
+   },
+   {
+    "t": "h",
+    "x": "2. Sintesi"
+   },
+   {
+    "t": "p",
+    "x": "Aguita funziona sul tuo telefono, senza account e senza server propri. Ciò che annoti resta sul tuo dispositivo. Terze parti intervengono solo in tre modi: gli annunci dell’app (Google AdMob), i caratteri che l’app scarica da Google Fonts e il backup di Google, se lo hai attivato."
+   },
+   {
+    "t": "h",
+    "x": "3. Informazioni salvate sul tuo dispositivo"
+   },
+   {
+    "t": "li",
+    "x": "Le bevande che annoti: quantità, tipo di bevanda, data e ora."
+   },
+   {
+    "t": "li",
+    "x": "Il tuo obiettivo giornaliero e le sue modifiche."
+   },
+   {
+    "t": "li",
+    "x": "Le tue preferenze: unità (ml o oz), tema e lingua."
+   },
+   {
+    "t": "li",
+    "x": "Le impostazioni dei promemoria: attivi o no, intervallo, fascia oraria attiva, giorni e pausa al raggiungimento dell’obiettivo."
+   },
+   {
+    "t": "li",
+    "x": "Le informazioni necessarie al widget e alle notifiche (il totale di oggi, il tuo obiettivo e le bevande aggiunte dal widget o da una notifica in attesa di sincronizzazione) e l’ora in cui è stato mostrato l’ultimo annuncio di apertura."
+   },
+   {
+    "t": "p",
+    "x": "Queste informazioni restano nello spazio di archiviazione dell’app sul tuo dispositivo. Non le riceviamo, non le vediamo e non le conserviamo su nessun server."
+   },
+   {
+    "t": "h",
+    "x": "4. Informazioni che non raccogliamo"
+   },
+   {
+    "t": "li",
+    "x": "Nessun account, né nome, indirizzo e-mail o numero di telefono."
+   },
+   {
+    "t": "li",
+    "x": "Nessuna posizione, contatto, foto, fotocamera o microfono."
+   },
+   {
+    "t": "li",
+    "x": "Nessuno strumento di analisi o di segnalazione degli arresti anomali."
+   },
+   {
+    "t": "li",
+    "x": "Non vendiamo le tue informazioni, e ciò che annoti non viene mai inviato agli inserzionisti."
+   },
+   {
+    "t": "h",
+    "x": "5. Annunci (Google AdMob)"
+   },
+   {
+    "t": "p",
+    "x": "Aguita mostra due tipi di annunci: un banner nella parte superiore dello schermo mentre usi l’app e un annuncio quando la apri, al massimo una volta ogni quattro ore. Gli annunci sono forniti da Google AdMob. Per mostrarli, misurarne i risultati e prevenire le frodi, Google può raccogliere e utilizzare dati come l’ID pubblicitario del tuo dispositivo, l’indirizzo IP, informazioni sul dispositivo e sull’app (modello, versione del sistema e dell’app), le interazioni con gli annunci e dati diagnostici."
+   },
+   {
+    "t": "p",
+    "x": "Dove la legge lo richiede (ad esempio nello Spazio economico europeo e nel Regno Unito), l’app mostra un messaggio di consenso di Google prima di richiedere annunci e rispetta la scelta che fai. Se questo vale per te, puoi modificare la tua scelta in qualsiasi momento in Impostazioni > Privacy degli annunci."
+   },
+   {
+    "t": "p",
+    "x": "Maggiori informazioni: https://policies.google.com/technologies/ads e https://policies.google.com/privacy"
+   },
+   {
+    "t": "p",
+    "x": "Puoi anche reimpostare il tuo ID pubblicitario o disattivare la personalizzazione degli annunci nelle impostazioni di Android."
+   },
+   {
+    "t": "h",
+    "x": "6. Altri servizi di Google"
+   },
+   {
+    "t": "li",
+    "x": "Google Fonts: per mostrare i suoi caratteri (Quicksand e Nunito), l’app li scarica da fonts.googleapis.com e fonts.gstatic.com. Come in qualsiasi connessione a Internet, Google riceve il tuo indirizzo IP e informazioni tecniche sul tuo dispositivo. Non viene inviato alcun dato sulle bevande o sul tuo obiettivo."
+   },
+   {
+    "t": "li",
+    "x": "Backup di Google: se sul telefono è attivo il backup di Google, Android può copiare i dati dell’app (il tuo registro, il tuo obiettivo e le tue impostazioni) nel tuo account Google, così da poterli ripristinare su un nuovo telefono. Questa copia è gestita da Google e dalle impostazioni di Android e del tuo account Google, non da noi."
+   },
+   {
+    "t": "h",
+    "x": "7. Autorizzazioni di Android"
+   },
+   {
+    "t": "li",
+    "x": "Internet: per caricare gli annunci e i caratteri."
+   },
+   {
+    "t": "li",
+    "x": "Notifiche: per inviarti i promemoria. Da Android 13 in poi, l’app chiede l’autorizzazione quando attivi i promemoria."
+   },
+   {
+    "t": "li",
+    "x": "Esecuzione all’avvio: per ripristinare i promemoria e aggiornare il widget dopo il riavvio del telefono."
+   },
+   {
+    "t": "li",
+    "x": "ID pubblicitario: usato solo per gli annunci descritti nella sezione 5."
+   },
+   {
+    "t": "p",
+    "x": "I promemoria, le notifiche e il widget funzionano sul tuo dispositivo e non inviano le tue informazioni da nessuna parte."
+   },
+   {
+    "t": "h",
+    "x": "8. Le tue scelte e i tuoi diritti"
+   },
+   {
+    "t": "li",
+    "x": "Puoi eliminare le bevande annotate dal dettaglio di ogni giorno nell’app. Cancellare i dati dell’app o disinstallarla elimina i dati dal tuo dispositivo."
+   },
+   {
+    "t": "li",
+    "x": "Per rimuovere la copia di backup, usa il tuo account Google e le impostazioni di backup di Android."
+   },
+   {
+    "t": "li",
+    "x": "Puoi gestire gli annunci come spiegato nella sezione 5."
+   },
+   {
+    "t": "p",
+    "x": "Poiché non conserviamo le tue informazioni sui nostri server, non possiamo accedervi né eliminarle per te. A seconda del luogo in cui vivi, potresti avere diritti sui dati che Google tratta per gli annunci e i caratteri (accesso, cancellazione e opposizione, tra gli altri); puoi esercitarli nei confronti di Google. Per qualsiasi dubbio, contattaci."
+   },
+   {
+    "t": "h",
+    "x": "9. Minori"
+   },
+   {
+    "t": "p",
+    "x": "Aguita non è rivolta ai minori di 13 anni (né all’età minima superiore stabilita dalla legge del tuo Paese) e non raccogliamo consapevolmente informazioni personali che li riguardano."
+   },
+   {
+    "t": "h",
+    "x": "10. Avviso sulla salute"
+   },
+   {
+    "t": "p",
+    "x": "Aguita offre informazioni generali e promemoria; non è un consiglio medico. Se hai una malattia cardiaca o renale, o il medico ti ha chiesto di limitare i liquidi, segui le sue indicazioni."
+   },
+   {
+    "t": "h",
+    "x": "11. Modifiche a questa informativa"
+   },
+   {
+    "t": "p",
+    "x": "Potremmo aggiornare questa informativa quando l’app cambia. In tal caso modificheremo la data indicata all’inizio. Ti consigliamo di rileggerla di tanto in tanto."
+   },
+   {
+    "t": "h",
+    "x": "12. Contatti"
+   },
+   {
+    "t": "p",
+    "x": "Creative Island Software"
+   },
+   {
+    "t": "p",
+    "x": "creativeislandsoftware2@gmail.com"
+   }
+  ]
+ },
+ "ja": {
+  "title": "Aguita プライバシーポリシー",
+  "updated": "最終更新日：2026年11月26日",
+  "blocks": [
+   {
+    "t": "h",
+    "x": "1. 運営者"
+   },
+   {
+    "t": "p",
+    "x": "Aguita（以下「本アプリ」）は、Creative Island Software が開発・運営しており、本ポリシーに記載する情報の取り扱いについて責任を負います。"
+   },
+   {
+    "t": "h",
+    "x": "2. 概要"
+   },
+   {
+    "t": "p",
+    "x": "Aguita はお使いのスマートフォン上で動作し、アカウントも当社独自のサーバーもありません。記録した内容は端末に保存されます。第三者が関わるのは次の3点のみです。アプリ内の広告（Google AdMob）、アプリが Google Fonts から読み込むフォント、そしてオンにしている場合の Google バックアップです。"
+   },
+   {
+    "t": "h",
+    "x": "3. 端末に保存される情報"
+   },
+   {
+    "t": "li",
+    "x": "記録した飲み物：量、飲み物の種類、日時"
+   },
+   {
+    "t": "li",
+    "x": "1日の目標とその変更履歴"
+   },
+   {
+    "t": "li",
+    "x": "設定：単位（mlまたはoz）、テーマ、言語"
+   },
+   {
+    "t": "li",
+    "x": "リマインダーの設定：オン／オフ、間隔、通知する時間帯、曜日、目標達成時の一時停止"
+   },
+   {
+    "t": "li",
+    "x": "ウィジェットと通知に必要な情報（今日の合計、目標、ウィジェットや通知から追加されて同期待ちの飲み物）と、最後に起動時の広告を表示した時刻"
+   },
+   {
+    "t": "p",
+    "x": "これらの情報は、端末内のアプリの保存領域にのみ保存されます。当社がこれらを受け取ったり、閲覧したり、サーバーに保管したりすることはありません。"
+   },
+   {
+    "t": "h",
+    "x": "4. 収集しない情報"
+   },
+   {
+    "t": "li",
+    "x": "アカウント、氏名、メールアドレス、電話番号"
+   },
+   {
+    "t": "li",
+    "x": "位置情報、連絡先、写真、カメラ、マイク"
+   },
+   {
+    "t": "li",
+    "x": "分析ツールやクラッシュレポートツール"
+   },
+   {
+    "t": "li",
+    "x": "当社はお客様の情報を販売しません。また、記録した内容が広告主に送信されることはありません。"
+   },
+   {
+    "t": "h",
+    "x": "5. 広告（Google AdMob）"
+   },
+   {
+    "t": "p",
+    "x": "Aguita は2種類の広告を表示します。アプリの使用中に画面上部に表示されるバナー広告と、アプリを開いたときの広告（4時間に1回まで）です。広告は Google AdMob により配信されます。広告の表示・効果測定・不正防止のため、Google は、端末の広告ID、IPアドレス、端末とアプリの情報（機種、OSとアプリのバージョン）、広告への操作、診断データなどを収集・利用することがあります。"
+   },
+   {
+    "t": "p",
+    "x": "法令で求められる地域（たとえば欧州経済領域や英国）では、広告をリクエストする前に Google の同意メッセージを表示し、お客様の選択に従います。該当する場合は、設定 > 広告のプライバシー からいつでも選択を変更できます。"
+   },
+   {
+    "t": "p",
+    "x": "詳細：https://policies.google.com/technologies/ads および https://policies.google.com/privacy"
+   },
+   {
+    "t": "p",
+    "x": "Android の設定から、広告IDのリセットや広告のパーソナライズの無効化もできます。"
+   },
+   {
+    "t": "h",
+    "x": "6. その他の Google サービス"
+   },
+   {
+    "t": "li",
+    "x": "Google Fonts：フォント（Quicksand と Nunito）を表示するため、アプリは fonts.googleapis.com と fonts.gstatic.com からフォントを読み込みます。他のインターネット通信と同様に、Google はお客様のIPアドレスと端末の技術的な情報を受け取ります。飲み物や目標に関するデータは送信されません。"
+   },
+   {
+    "t": "li",
+    "x": "Google バックアップ：スマートフォンで Google バックアップがオンになっている場合、Android がアプリのデータ（記録、目標、設定）をお客様の Google アカウントにコピーすることがあります。新しいスマートフォンで復元するためです。このコピーは、当社ではなく、Google および Android と Google アカウントの設定によって管理されます。"
+   },
+   {
+    "t": "h",
+    "x": "7. Android の権限"
+   },
+   {
+    "t": "li",
+    "x": "インターネット：広告とフォントを読み込むため"
+   },
+   {
+    "t": "li",
+    "x": "通知：リマインダーを送るため。Android 13 以降では、リマインダーをオンにするときに許可を求めます。"
+   },
+   {
+    "t": "li",
+    "x": "起動時の実行：スマートフォンの再起動後にリマインダーを復元し、ウィジェットを更新するため"
+   },
+   {
+    "t": "li",
+    "x": "広告ID：第5項の各広告にのみ使用します。"
+   },
+   {
+    "t": "p",
+    "x": "リマインダー、通知、ウィジェットは端末上で動作し、お客様の情報をどこにも送信しません。"
+   },
+   {
+    "t": "h",
+    "x": "8. お客様の選択と権利"
+   },
+   {
+    "t": "li",
+    "x": "記録した飲み物は、アプリの日別の詳細画面から削除できます。アプリのデータを消去するかアンインストールすると、端末上のデータは削除されます。"
+   },
+   {
+    "t": "li",
+    "x": "バックアップのコピーを削除するには、Google アカウントと Android のバックアップ設定をご利用ください。"
+   },
+   {
+    "t": "li",
+    "x": "広告は第5項の方法で管理できます。"
+   },
+   {
+    "t": "p",
+    "x": "当社はお客様の情報を自社のサーバーに保管していないため、当社からアクセスしたり、代わりに削除したりすることはできません。お住まいの地域によっては、Google が広告やフォントのために取り扱うデータについて、開示、削除、異議申し立てなどの権利がある場合があり、これらは Google に対して行使できます。ご不明な点は、当社までお問い合わせください。"
+   },
+   {
+    "t": "h",
+    "x": "9. 子どもについて"
+   },
+   {
+    "t": "p",
+    "x": "Aguita は13歳未満のお子様（またはお住まいの国の法律で定められたより高い年齢未満の方）を対象としておらず、これらの方の個人情報を故意に収集することはありません。"
+   },
+   {
+    "t": "h",
+    "x": "10. 健康に関するお知らせ"
+   },
+   {
+    "t": "p",
+    "x": "このアプリは一般的な情報とリマインダーを提供するもので、医学的なアドバイスではありません。心臓や腎臓の病気がある方、または医師から水分制限を指示されている方は、その指示に従ってください。"
+   },
+   {
+    "t": "h",
+    "x": "11. 本ポリシーの変更"
+   },
+   {
+    "t": "p",
+    "x": "アプリの変更に応じて、本ポリシーを更新することがあります。更新した場合は、冒頭の日付を変更します。定期的にご確認いただくことをお勧めします。"
+   },
+   {
+    "t": "h",
+    "x": "12. お問い合わせ"
+   },
+   {
+    "t": "p",
+    "x": "Creative Island Software"
+   },
+   {
+    "t": "p",
+    "x": "creativeislandsoftware2@gmail.com"
+   }
+  ]
+ },
+ "ko": {
+  "title": "Aguita 개인정보 처리방침",
+  "updated": "최종 업데이트: 2026년 11월 26일",
+  "blocks": [
+   {
+    "t": "h",
+    "x": "1. 운영자"
+   },
+   {
+    "t": "p",
+    "x": "Aguita(이하 \"앱\")는 Creative Island Software가 개발하고 운영하며, 이 방침에 설명된 정보의 처리에 대한 책임을 집니다."
+   },
+   {
+    "t": "h",
+    "x": "2. 요약"
+   },
+   {
+    "t": "p",
+    "x": "Aguita는 계정이나 자체 서버 없이 휴대폰에서 작동해요. 기록한 내용은 기기에 그대로 남아요. 제3자가 관여하는 경우는 세 가지뿐이에요. 앱 안의 광고(Google AdMob), 앱이 Google Fonts에서 내려받는 글꼴, 그리고 켜 두었다면 Google 백업이에요."
+   },
+   {
+    "t": "h",
+    "x": "3. 기기에 저장되는 정보"
+   },
+   {
+    "t": "li",
+    "x": "기록한 음료: 양, 음료 종류, 날짜와 시간"
+   },
+   {
+    "t": "li",
+    "x": "하루 목표와 그 변경 내역"
+   },
+   {
+    "t": "li",
+    "x": "설정: 단위(ml 또는 oz), 테마, 언어"
+   },
+   {
+    "t": "li",
+    "x": "알림 설정: 켜짐/꺼짐, 간격, 알림 시간대, 요일, 목표 달성 시 일시 중지"
+   },
+   {
+    "t": "li",
+    "x": "위젯과 알림에 필요한 정보(오늘의 합계, 목표, 위젯이나 알림에서 추가되어 동기화를 기다리는 음료)와 마지막으로 앱 시작 광고를 표시한 시각"
+   },
+   {
+    "t": "p",
+    "x": "이 정보는 기기 안의 앱 저장 공간에만 보관돼요. 저희는 이 정보를 받거나 보거나 어떤 서버에도 저장하지 않아요."
+   },
+   {
+    "t": "h",
+    "x": "4. 수집하지 않는 정보"
+   },
+   {
+    "t": "li",
+    "x": "계정, 이름, 이메일 주소, 전화번호"
+   },
+   {
+    "t": "li",
+    "x": "위치, 연락처, 사진, 카메라, 마이크"
+   },
+   {
+    "t": "li",
+    "x": "분석 도구나 오류 보고 도구"
+   },
+   {
+    "t": "li",
+    "x": "저희는 이용자의 정보를 판매하지 않으며, 기록한 내용을 광고주에게 보내지 않아요."
+   },
+   {
+    "t": "h",
+    "x": "5. 광고(Google AdMob)"
+   },
+   {
+    "t": "p",
+    "x": "Aguita는 두 가지 광고를 보여 줘요. 앱을 사용하는 동안 화면 상단에 표시되는 배너 광고와, 앱을 열 때의 광고(최대 4시간에 한 번)예요. 광고는 Google AdMob이 제공해요. 광고를 표시하고 성과를 측정하며 부정 행위를 막기 위해 Google은 기기의 광고 ID, IP 주소, 기기 및 앱 정보(모델, 시스템 및 앱 버전), 광고와의 상호작용, 진단 데이터 등을 수집하고 사용할 수 있어요."
+   },
+   {
+    "t": "p",
+    "x": "법에서 요구하는 지역(예: 유럽 경제 지역과 영국)에서는 광고를 요청하기 전에 Google의 동의 메시지를 표시하고 이용자의 선택을 따라요. 해당되는 경우 설정 > 광고 개인정보 보호에서 언제든지 선택을 바꿀 수 있어요."
+   },
+   {
+    "t": "p",
+    "x": "자세한 내용: https://policies.google.com/technologies/ads 및 https://policies.google.com/privacy"
+   },
+   {
+    "t": "p",
+    "x": "Android 설정에서 광고 ID를 재설정하거나 맞춤 광고를 끌 수도 있어요."
+   },
+   {
+    "t": "h",
+    "x": "6. 기타 Google 서비스"
+   },
+   {
+    "t": "li",
+    "x": "Google Fonts: 글꼴(Quicksand와 Nunito)을 표시하기 위해 앱은 fonts.googleapis.com과 fonts.gstatic.com에서 글꼴을 내려받아요. 다른 인터넷 연결과 마찬가지로 Google은 이용자의 IP 주소와 기기의 기술 정보를 받아요. 음료나 목표에 관한 데이터는 전송되지 않아요."
+   },
+   {
+    "t": "li",
+    "x": "Google 백업: 휴대폰에서 Google 백업이 켜져 있으면 Android가 앱 데이터(기록, 목표, 설정)를 이용자의 Google 계정에 복사할 수 있어요. 새 휴대폰에서 복원할 수 있도록 하기 위해서예요. 이 사본은 저희가 아니라 Google과 Android 및 Google 계정 설정에서 관리해요."
+   },
+   {
+    "t": "h",
+    "x": "7. Android 권한"
+   },
+   {
+    "t": "li",
+    "x": "인터넷: 광고와 글꼴을 불러오기 위해"
+   },
+   {
+    "t": "li",
+    "x": "알림: 알림을 보내기 위해. Android 13 이상에서는 알림을 켤 때 앱이 권한을 요청해요."
+   },
+   {
+    "t": "li",
+    "x": "부팅 시 실행: 휴대폰을 다시 시작한 후 알림을 복원하고 위젯을 새로 고치기 위해"
+   },
+   {
+    "t": "li",
+    "x": "광고 ID: 5항에 설명된 광고들에만 사용해요."
+   },
+   {
+    "t": "p",
+    "x": "알림과 위젯은 기기에서 작동하며 이용자의 정보를 어디로도 보내지 않아요."
+   },
+   {
+    "t": "h",
+    "x": "8. 이용자의 선택과 권리"
+   },
+   {
+    "t": "li",
+    "x": "앱의 일별 상세 화면에서 기록한 음료를 삭제할 수 있어요. 앱 저장 공간을 지우거나 앱을 삭제하면 기기의 데이터가 삭제돼요."
+   },
+   {
+    "t": "li",
+    "x": "백업 사본을 삭제하려면 Google 계정과 Android 백업 설정을 이용하세요."
+   },
+   {
+    "t": "li",
+    "x": "광고는 5항에 설명된 방법으로 관리할 수 있어요."
+   },
+   {
+    "t": "p",
+    "x": "저희는 이용자의 정보를 자체 서버에 보관하지 않으므로 대신 열람하거나 삭제할 수 없어요. 거주 지역에 따라 Google이 광고와 글꼴을 위해 처리하는 데이터에 대해 열람, 삭제, 처리 거부 등의 권리가 있을 수 있으며, 이는 Google에 행사할 수 있어요. 궁금한 점은 저희에게 문의해 주세요."
+   },
+   {
+    "t": "h",
+    "x": "9. 아동"
+   },
+   {
+    "t": "p",
+    "x": "Aguita는 만 13세 미만 아동(또는 거주 국가의 법에서 정한 더 높은 연령 미만의 아동)을 대상으로 하지 않으며, 이들의 개인정보를 알면서 수집하지 않아요."
+   },
+   {
+    "t": "h",
+    "x": "10. 건강 안내"
+   },
+   {
+    "t": "p",
+    "x": "이 앱은 일반적인 정보와 알림을 제공하며 의학적 조언이 아니에요. 심장이나 신장 질환이 있거나 의사에게 수분 섭취 제한을 권고받았다면 그 지시를 따르세요."
+   },
+   {
+    "t": "h",
+    "x": "11. 방침의 변경"
+   },
+   {
+    "t": "p",
+    "x": "앱이 바뀔 때 이 방침을 업데이트할 수 있어요. 업데이트하면 맨 위의 날짜를 바꿀게요. 가끔 확인해 보시길 권해요."
+   },
+   {
+    "t": "h",
+    "x": "12. 문의"
+   },
+   {
+    "t": "p",
+    "x": "Creative Island Software"
+   },
+   {
+    "t": "p",
+    "x": "creativeislandsoftware2@gmail.com"
+   }
+  ]
+ }
+}

@@ -12,7 +12,7 @@ const OUT_DIR = join(ROOT, "public", "privacy")
 const DATA_DIR = join(ROOT, "scripts", "policies")
 const SITE_URL = "https://creative-island-software.github.io"
 
-const APPS = ["kaizen", "toki", "danjiki", "bolsillo-claro"]
+const APPS = ["kaizen", "toki", "danjiki", "bolsillo-claro", "aguita"]
 
 const LANGS = [
   { code: "es", name: "Español", back: "← Volver a Creative Island Software" },
