@@ -50,7 +50,7 @@ export const de: Dictionary = {
     aguita: {
       tagline: "Deine Erinnerung ans Wassertrinken",
       description:
-        "Erfasse jedes Glas mit einem Tipp und sieh deinen Fortschritt zum Tagesziel, mit Verlauf, Serien und täglich einem Fakt zum Trinken. Erinnerungen und Widget stellen wir gerade fertig.",
+        "Erfasse jedes Glas mit einem Tipp und sieh deinen Fortschritt zum Tagesziel, mit Verlauf, Serien und täglich einem Fakt zum Trinken. Mit sanften Erinnerungen in deinem Zeitfenster und einem Widget für den Startbildschirm.",
     },
     kaizen: {
       tagline: "Werde jeden Tag ein bisschen besser",

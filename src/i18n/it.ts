@@ -50,7 +50,7 @@ export const it: Dictionary = {
     aguita: {
       tagline: "Il tuo promemoria per bere acqua",
       description:
-        "Registra ogni bicchiere con un tocco e segui i progressi verso l'obiettivo del giorno, con cronologia, serie e una curiosità sull'idratazione ogni giorno. Stiamo completando i promemoria e il widget.",
+        "Registra ogni bicchiere con un tocco e segui i progressi verso l'obiettivo del giorno, con cronologia, serie e una curiosità sull'idratazione ogni giorno. Con promemoria gentili nei tuoi orari e un widget per la schermata iniziale.",
     },
     kaizen: {
       tagline: "Migliora un po' ogni giorno",

@@ -50,7 +50,7 @@ export const pt: Dictionary = {
     aguita: {
       tagline: "Seu lembrete para beber água",
       description:
-        "Registre cada copo com um toque e veja seu progresso rumo à meta do dia, com histórico, sequências e uma curiosidade sobre hidratação a cada dia. Estamos finalizando os lembretes e o widget.",
+        "Registre cada copo com um toque e veja seu progresso rumo à meta do dia, com histórico, sequências e uma curiosidade sobre hidratação a cada dia. Com lembretes suaves no seu horário e um widget para a tela inicial.",
     },
     kaizen: {
       tagline: "Melhore um pouco a cada dia",

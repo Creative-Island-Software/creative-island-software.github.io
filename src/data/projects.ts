@@ -74,8 +74,7 @@ export const projects: Project[] = [
     name: "Aguita",
     tech: ["React", "TypeScript", "Tauri", "Kotlin"],
     platforms: ["Android"],
-    status: "development",
-    // Enlace futuro: da 404 hasta que la app se publique (decisión: mostrar el botón desde ya).
+    status: "published",
     playUrl: "https://play.google.com/store/apps/details?id=com.creativeislandsoftware.aguita",
     accent: "#4aa8de",
     icon: "/assets/aguita/icon.webp",

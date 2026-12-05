@@ -50,7 +50,7 @@ export const en: Dictionary = {
     aguita: {
       tagline: "Your reminder to drink water",
       description:
-        "Log each glass with one tap and see your progress toward the daily goal, with history, streaks and a hydration fact every day. We are finishing the reminders and the widget.",
+        "Log each glass with one tap and see your progress toward the daily goal, with history, streaks and a hydration fact every day. With gentle reminders on your schedule and a home-screen widget.",
     },
     kaizen: {
       tagline: "Get a little better every day",

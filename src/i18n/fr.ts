@@ -50,7 +50,7 @@ export const fr: Dictionary = {
     aguita: {
       tagline: "Votre rappel pour boire de l'eau",
       description:
-        "Notez chaque verre d'un geste et suivez votre progression vers l'objectif du jour, avec historique, séries et une info sur l'hydratation chaque jour. Nous terminons les rappels et le widget.",
+        "Notez chaque verre d'un geste et suivez votre progression vers l'objectif du jour, avec historique, séries et une info sur l'hydratation chaque jour. Avec des rappels doux selon votre horaire et un widget pour l'écran d'accueil.",
     },
     kaizen: {
       tagline: "Progressez un peu chaque jour",
