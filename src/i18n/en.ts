@@ -47,6 +47,11 @@ export const en: Dictionary = {
   },
   footer: { country: "Chile", privacy: "Privacy policy" },
   apps: {
+    motivzen: {
+      tagline: "A Stoic quote for every day",
+      description:
+        "Every day, a short, powerful quote inspired by Stoicism, in the app and in a home-screen widget. Quotes from Marcus Aurelius, Seneca, Epictetus and more, original maxims, an optional daily reminder and 8 languages.",
+    },
     aguita: {
       tagline: "Your reminder to drink water",
       description:

@@ -47,6 +47,11 @@ export const it: Dictionary = {
   },
   footer: { country: "Cile", privacy: "Informativa sulla privacy" },
   apps: {
+    motivzen: {
+      tagline: "Una frase stoica per ogni giorno",
+      description:
+        "Ogni giorno una frase breve e potente ispirata allo stoicismo, nell'app e in un widget nella schermata iniziale. Citazioni di Marco Aurelio, Seneca, Epitteto e altri, massime originali, promemoria giornaliero facoltativo e 8 lingue.",
+    },
     aguita: {
       tagline: "Il tuo promemoria per bere acqua",
       description:

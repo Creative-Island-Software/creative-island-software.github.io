@@ -47,6 +47,11 @@ export const fr: Dictionary = {
   },
   footer: { country: "Chili", privacy: "Politique de confidentialité" },
   apps: {
+    motivzen: {
+      tagline: "Une citation stoïcienne pour chaque jour",
+      description:
+        "Chaque jour, une phrase courte et forte inspirée du stoïcisme, dans l'application et dans un widget sur l'écran d'accueil. Citations de Marc Aurèle, Sénèque, Épictète et d'autres, maximes originales, rappel quotidien facultatif et 8 langues.",
+    },
     aguita: {
       tagline: "Votre rappel pour boire de l'eau",
       description:

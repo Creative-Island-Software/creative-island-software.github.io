@@ -1,6 +1,6 @@
 export type Lang = "es" | "en" | "pt" | "fr" | "de" | "it" | "ja" | "ko"
 
-export type AppSlug = "kaizen" | "toki" | "danjiki" | "bolsillo-claro" | "aguita"
+export type AppSlug = "kaizen" | "toki" | "danjiki" | "bolsillo-claro" | "aguita" | "motivzen"
 
 export interface AppText {
   tagline: string

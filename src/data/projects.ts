@@ -81,6 +81,18 @@ export const projects: Project[] = [
     policyLangs: ["es", "en", "pt", "fr", "de", "it", "ja", "ko"],
     shots: ["hoy", "historial", "hoy-oscuro"],
   },
+  {
+    slug: "motivzen",
+    name: "MotivZen",
+    tech: ["React", "TypeScript", "Tauri", "Kotlin"],
+    platforms: ["Android"],
+    status: "development",
+    playUrl: "",
+    accent: "#f2a93b",
+    icon: "/assets/motivzen/icon.webp",
+    policyLangs: ["es", "en", "pt", "fr", "de", "it", "ja", "ko"],
+    shots: ["hoy", "explorar", "hoy-oscuro"],
+  },
 ]
 
 export const shotSrc = (slug: AppSlug, file: string) => `/assets/${slug}/${file}.webp`

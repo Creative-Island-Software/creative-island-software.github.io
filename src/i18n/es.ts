@@ -47,6 +47,11 @@ export const es: Dictionary = {
   },
   footer: { country: "Chile", privacy: "Política de privacidad" },
   apps: {
+    motivzen: {
+      tagline: "Una frase estoica para cada día",
+      description:
+        "Cada día, una frase breve y con fuerza inspirada en el estoicismo, en la app y en un widget de tu pantalla de inicio. Citas de Marco Aurelio, Séneca, Epicteto y más, máximas originales, recordatorio diario opcional y 8 idiomas.",
+    },
     aguita: {
       tagline: "Tu recordatorio para beber agua",
       description:

@@ -47,6 +47,11 @@ export const ja: Dictionary = {
   },
   footer: { country: "チリ", privacy: "プライバシーポリシー" },
   apps: {
+    motivzen: {
+      tagline: "毎日ひとつ、ストア派の言葉",
+      description:
+        "ストア哲学に着想を得た短く力強い言葉を、毎日アプリとホーム画面ウィジェットでお届け。マルクス・アウレリウス、セネカ、エピクテトスなどの引用、オリジナルの格言、毎日のリマインダー（任意）、8言語対応。",
+    },
     aguita: {
       tagline: "水分補給を忘れないためのアプリ",
       description:

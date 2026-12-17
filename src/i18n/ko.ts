@@ -47,6 +47,11 @@ export const ko: Dictionary = {
   },
   footer: { country: "칠레", privacy: "개인정보 처리방침" },
   apps: {
+    motivzen: {
+      tagline: "매일 하나의 스토아 명언",
+      description:
+        "스토아 철학에서 영감을 얻은 짧고 힘 있는 문장을 매일 앱과 홈 화면 위젯으로 만나 보세요. 마르쿠스 아우렐리우스, 세네카, 에픽테토스 등의 인용문, 직접 쓴 격언, 선택형 일일 알림, 8개 언어를 지원합니다.",
+    },
     aguita: {
       tagline: "물 마시기를 잊지 않게 해주는 알리미",
       description:

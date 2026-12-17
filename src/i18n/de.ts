@@ -47,6 +47,11 @@ export const de: Dictionary = {
   },
   footer: { country: "Chile", privacy: "Datenschutzerklärung" },
   apps: {
+    motivzen: {
+      tagline: "Ein stoisches Zitat für jeden Tag",
+      description:
+        "Jeden Tag ein kurzer, kraftvoller Satz im Geist der Stoa, in der App und in einem Widget auf dem Startbildschirm. Zitate von Mark Aurel, Seneca, Epiktet und anderen, eigene Maximen, optionale tägliche Erinnerung und 8 Sprachen.",
+    },
     aguita: {
       tagline: "Deine Erinnerung ans Wassertrinken",
       description:
