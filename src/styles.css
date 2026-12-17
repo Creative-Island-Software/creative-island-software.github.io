@@ -415,6 +415,12 @@ p {
   border-color: color-mix(in srgb, var(--orange) 50%, transparent);
 }
 
+.projects__more {
+  display: flex;
+  justify-content: center;
+  margin-top: 32px;
+}
+
 /* ---------- Participaciones ---------- */
 .collabs {
   display: grid;

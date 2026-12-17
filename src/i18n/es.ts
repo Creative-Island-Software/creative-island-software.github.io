@@ -34,6 +34,7 @@ export const es: Dictionary = {
     published: "Publicada",
     development: "En desarrollo",
     play: "Ver en Google Play",
+    allOnPlay: "Ver todas mis apps en Google Play",
     zoom: "Ampliar: {alt}",
     close: "Cerrar",
     chipsLabel: "Plataformas y tecnología",

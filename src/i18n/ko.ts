@@ -34,6 +34,7 @@ export const ko: Dictionary = {
     published: "출시됨",
     development: "개발 중",
     play: "Google Play에서 보기",
+    allOnPlay: "Google Play에서 모든 앱 보기",
     zoom: "확대: {alt}",
     close: "닫기",
     chipsLabel: "플랫폼 및 기술",

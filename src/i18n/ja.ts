@@ -34,6 +34,7 @@ export const ja: Dictionary = {
     published: "公開中",
     development: "開発中",
     play: "Google Play で見る",
+    allOnPlay: "Google Play ですべてのアプリを見る",
     zoom: "拡大:{alt}",
     close: "閉じる",
     chipsLabel: "プラットフォームと技術",

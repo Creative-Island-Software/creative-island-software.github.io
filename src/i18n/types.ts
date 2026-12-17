@@ -34,6 +34,7 @@ export interface Dictionary {
     published: string
     development: string
     play: string
+    allOnPlay: string
     /** Plantilla con {alt}. */
     zoom: string
     close: string

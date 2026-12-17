@@ -1,6 +1,6 @@
 import { useState } from "react"
 import { SITE } from "./config"
-import { projects } from "./data/projects"
+import { playUrlFor, projects } from "./data/projects"
 import { Header } from "./components/Header"
 import { ProjectCard } from "./components/ProjectCard"
 import { Collabs } from "./components/Collabs"
@@ -11,7 +11,7 @@ import { useLanguage } from "./i18n/LanguageContext"
 
 export default function App() {
   const [zoomed, setZoomed] = useState<Screenshot | null>(null)
-  const { t, lang } = useLanguage()
+  const { t, lang, info } = useLanguage()
   const year = new Date().getFullYear()
 
   return (
@@ -78,6 +78,16 @@ export default function App() {
               {projects.map((p) => (
                 <ProjectCard key={p.slug} project={p} onZoom={setZoomed} />
               ))}
+            </div>
+            <div className="projects__more">
+              <a
+                className="btn btn--primary"
+                href={playUrlFor(SITE.playDeveloperUrl, info.hl)}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {t.projects.allOnPlay}
+              </a>
             </div>
           </div>
         </section>
