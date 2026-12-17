@@ -8,7 +8,7 @@ import { it } from "./it"
 import { ja } from "./ja"
 import { ko } from "./ko"
 
-export type { Dictionary, Lang, AppSlug } from "./types"
+export type { Dictionary, Lang, AppSlug, CollabSlug } from "./types"
 
 export interface LanguageInfo {
   code: Lang

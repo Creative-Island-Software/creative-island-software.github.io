@@ -6,7 +6,7 @@ export const fr: Dictionary = {
     description:
       "Creative Island Software : des applications mobiles simples et belles, sans compte. Kaizen, Toki, Danjiki et Bolsillo Claro, développées par Bastián Berríos au Chili.",
   },
-  nav: { label: "Principal", about: "À propos", projects: "Projets", contact: "Contact" },
+  nav: { label: "Principal", about: "À propos", projects: "Projets", contact: "Contact", collabs: "Participations" },
   hero: {
     eyebrow: "Développement indépendant · Chili",
     titleLine1: "Des apps simples,",
@@ -38,6 +38,34 @@ export const fr: Dictionary = {
     close: "Fermer",
     chipsLabel: "Plateformes et technologies",
     shotAlt: "{app} : capture d'écran {n}",
+  },
+  collabs: {
+    title: "Projets auxquels j'ai participé",
+    intro: "Jeux d'autres studios sur lesquels j'ai travaillé comme programmeur.",
+    visit: "Voir le projet",
+    credit: "Image officielle du jeu, © de ses ayants droit.",
+    items: {
+      "under-roots": {
+        role: "Développeur (Godot)",
+        description:
+          "Un jeu de plateformes 3D de collecte avec des éléments d'action et d'infiltration, à l'esprit rétro et aux déplacements modernes. J'ai développé la logique de plateformes et la physique, un système de points de contrôle avec gestion d'états et les mécaniques d'interaction et de contrôle du joueur.",
+      },
+      "tormented-souls": {
+        role: "Programmeur de jeux vidéo",
+        description:
+          "Une aventure de survival horror à caméra fixe, inspirée des classiques du genre et disponible sur Steam. J'ai participé à sa programmation.",
+      },
+      "revenant-souls": {
+        role: "Programmeur principal et game design",
+        description:
+          "Un jeu de survie et d'exploration dans un monde ouvert 2D, avec mort permanente et résurrection au prix de sacrifices. J'ai dirigé son développement : rédaction du document de conception (GDD), animation des réunions d'équipe, appui à la planification et conception de nouvelles mécaniques.",
+      },
+      "dr-panda-school": {
+        role: "Programmeur (portage)",
+        description:
+          "Un jeu pour enfants de Dr. Panda dans sa version web. J'ai participé au portage du jeu de Unity (C#) vers Cocos Creator (TypeScript).",
+      },
+    },
   },
   contact: {
     title: "Contact",

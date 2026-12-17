@@ -3,6 +3,7 @@ import { SITE } from "./config"
 import { projects } from "./data/projects"
 import { Header } from "./components/Header"
 import { ProjectCard } from "./components/ProjectCard"
+import { Collabs } from "./components/Collabs"
 import { Lightbox } from "./components/Lightbox"
 import type { Screenshot } from "./components/Lightbox"
 import { privacyHref } from "./i18n"
@@ -80,6 +81,8 @@ export default function App() {
             </div>
           </div>
         </section>
+
+        <Collabs />
 
         {SITE.showContact && (
           <section className="section" id="contacto">

@@ -6,7 +6,7 @@ export const es: Dictionary = {
     description:
       "Creative Island Software: apps móviles simples, bonitas y sin cuentas. Kaizen, Toki, Danjiki y Bolsillo Claro, desarrolladas por Bastián Berríos en Chile.",
   },
-  nav: { label: "Principal", about: "Acerca de", projects: "Proyectos", contact: "Contacto" },
+  nav: { label: "Principal", about: "Acerca de", projects: "Proyectos", contact: "Contacto", collabs: "Participaciones" },
   hero: {
     eyebrow: "Desarrollo independiente · Chile",
     titleLine1: "Apps simples,",
@@ -38,6 +38,34 @@ export const es: Dictionary = {
     close: "Cerrar",
     chipsLabel: "Plataformas y tecnología",
     shotAlt: "{app}: captura {n}",
+  },
+  collabs: {
+    title: "Proyectos en los que participé",
+    intro: "Videojuegos de otros estudios en los que he trabajado como programador.",
+    visit: "Ver proyecto",
+    credit: "Imagen oficial del juego, © de sus titulares.",
+    items: {
+      "under-roots": {
+        role: "Desarrollador (Godot)",
+        description:
+          "Plataformas 3D de coleccionables con elementos de acción y sigilo, de estética retro y movimiento moderno. Desarrollé la lógica de plataformas y físicas, un sistema de checkpoints con manejo de estados y las mecánicas de interacción y control del jugador.",
+      },
+      "tormented-souls": {
+        role: "Programador de videojuegos",
+        description:
+          "Aventura de terror y supervivencia con cámara fija, inspirada en los clásicos del género y disponible en Steam. Participé en su programación.",
+      },
+      "revenant-souls": {
+        role: "Programador líder y diseño de juego",
+        description:
+          "Juego de supervivencia y exploración en un mundo abierto 2D, con muerte permanente y resurrección a cambio de sacrificios. Lideré su desarrollo: escribí el documento de diseño (GDD), gestioné las reuniones del equipo, apoyé la planificación y diseñé nuevas mecánicas.",
+      },
+      "dr-panda-school": {
+        role: "Programador (migración)",
+        description:
+          "Juego infantil de Dr. Panda en su versión web. Participé en la migración del juego de Unity (C#) a Cocos Creator (TypeScript).",
+      },
+    },
   },
   contact: {
     title: "Contacto",

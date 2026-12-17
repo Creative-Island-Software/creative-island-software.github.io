@@ -415,6 +415,63 @@ p {
   border-color: color-mix(in srgb, var(--orange) 50%, transparent);
 }
 
+/* ---------- Participaciones ---------- */
+.collabs {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.collab {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 24px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+}
+
+.collab {
+  overflow: hidden;
+}
+
+.collab__img {
+  width: calc(100% + 48px);
+  max-width: none;
+  margin: -24px -24px 18px;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  background: var(--bg);
+}
+
+.collab__credit {
+  margin-top: 14px;
+  color: var(--muted);
+  font-size: 0.78rem;
+  opacity: 0.8;
+}
+
+.collab h3 {
+  font-size: 1.3rem;
+}
+
+.collab__role {
+  color: var(--teal);
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.collab .chips {
+  margin-top: 14px;
+}
+
+.collab__desc {
+  margin: 16px 0 20px;
+  color: var(--muted);
+  flex: 1;
+}
+
 /* ---------- Capturas ---------- */
 .shots {
   display: grid;
@@ -509,6 +566,10 @@ p {
 
 /* ---------- Responsive ---------- */
 @media (max-width: 860px) {
+  .collabs {
+    grid-template-columns: 1fr;
+  }
+
   .about,
   .card {
     grid-template-columns: 1fr;

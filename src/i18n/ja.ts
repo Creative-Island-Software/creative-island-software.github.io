@@ -6,7 +6,7 @@ export const ja: Dictionary = {
     description:
       "Creative Island Software:アカウント不要で、シンプルで美しいモバイルアプリ。チリの Bastián Berríos が開発した Kaizen、Toki、Danjiki、Bolsillo Claro。",
   },
-  nav: { label: "メイン", about: "概要", projects: "プロジェクト", contact: "お問い合わせ" },
+  nav: { label: "メイン", about: "概要", projects: "プロジェクト", contact: "お問い合わせ", collabs: "参加作品" },
   hero: {
     eyebrow: "個人開発 · チリ",
     titleLine1: "シンプルで、",
@@ -38,6 +38,34 @@ export const ja: Dictionary = {
     close: "閉じる",
     chipsLabel: "プラットフォームと技術",
     shotAlt: "{app}:スクリーンショット {n}",
+  },
+  collabs: {
+    title: "参加したプロジェクト",
+    intro: "プログラマーとして携わった、他スタジオのゲームです。",
+    visit: "プロジェクトを見る",
+    credit: "ゲームの公式画像。© 各権利者。",
+    items: {
+      "under-roots": {
+        role: "開発（Godot）",
+        description:
+          "アクションとステルスの要素を持つ3Dコレクタソンのプラットフォーマー。レトロな雰囲気とモダンな動きが特徴です。プラットフォームの挙動と物理、状態管理つきのチェックポイントシステム、インタラクションとプレイヤー操作の仕組みを開発しました。",
+      },
+      "tormented-souls": {
+        role: "ゲームプログラマー",
+        description:
+          "ジャンルの名作に着想を得た、固定カメラのサバイバルホラーアドベンチャー。Steam で配信中です。プログラミングを担当しました。",
+      },
+      "revenant-souls": {
+        role: "リードプログラマー／ゲームデザイン",
+        description:
+          "2Dオープンワールドのサバイバル＆探索ゲーム。永久死と、犠牲と引き換えの復活が特徴です。開発をリードし、ゲームデザインドキュメント（GDD）の作成、チームミーティングの運営、計画の支援、新しいメカニクスの設計を担当しました。",
+      },
+      "dr-panda-school": {
+        role: "プログラマー（移植）",
+        description:
+          "Dr. Panda の子ども向けゲームのウェブ版。Unity（C#）から Cocos Creator（TypeScript）への移植に参加しました。",
+      },
+    },
   },
   contact: {
     title: "お問い合わせ",

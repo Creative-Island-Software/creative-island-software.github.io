@@ -1,5 +1,7 @@
 export type Lang = "es" | "en" | "pt" | "fr" | "de" | "it" | "ja" | "ko"
 
+export type CollabSlug = "under-roots" | "tormented-souls" | "revenant-souls" | "dr-panda-school"
+
 export type AppSlug = "kaizen" | "toki" | "danjiki" | "bolsillo-claro" | "aguita" | "motivzen"
 
 export interface AppText {
@@ -11,7 +13,7 @@ export interface AppText {
 
 export interface Dictionary {
   meta: { title: string; description: string }
-  nav: { label: string; about: string; projects: string; contact: string }
+  nav: { label: string; about: string; projects: string; contact: string; collabs: string }
   hero: {
     eyebrow: string
     titleLine1: string
@@ -38,6 +40,13 @@ export interface Dictionary {
     chipsLabel: string
     /** Plantilla con {app} y {n}. */
     shotAlt: string
+  }
+  collabs: {
+    title: string
+    intro: string
+    visit: string
+    credit: string
+    items: Record<CollabSlug, { role: string; description: string }>
   }
   contact: { title: string; introGithub: string; introEmail: string; github: string }
   footer: { country: string; privacy: string }

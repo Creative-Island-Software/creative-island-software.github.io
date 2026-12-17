@@ -6,7 +6,7 @@ export const de: Dictionary = {
     description:
       "Creative Island Software: einfache, schöne Mobile-Apps ohne Konto. Kaizen, Toki, Danjiki und Bolsillo Claro, entwickelt von Bastián Berríos in Chile.",
   },
-  nav: { label: "Hauptmenü", about: "Über mich", projects: "Projekte", contact: "Kontakt" },
+  nav: { label: "Hauptmenü", about: "Über mich", projects: "Projekte", contact: "Kontakt", collabs: "Mitarbeit" },
   hero: {
     eyebrow: "Unabhängige Entwicklung · Chile",
     titleLine1: "Einfache Apps,",
@@ -38,6 +38,34 @@ export const de: Dictionary = {
     close: "Schließen",
     chipsLabel: "Plattformen und Technologie",
     shotAlt: "{app}: Screenshot {n}",
+  },
+  collabs: {
+    title: "Projekte, an denen ich mitgewirkt habe",
+    intro: "Spiele anderer Studios, bei denen ich als Programmierer mitgearbeitet habe.",
+    visit: "Projekt ansehen",
+    credit: "Offizielles Spielbild, © der jeweiligen Rechteinhaber.",
+    items: {
+      "under-roots": {
+        role: "Entwickler (Godot)",
+        description:
+          "Ein 3D-Collectathon-Plattformer mit Action- und Schleichelementen, im Retro-Stil mit modernen Bewegungen. Ich habe die Plattform-Logik und Physik, ein Checkpoint-System mit Zustandsverwaltung sowie Interaktions- und Spielersteuerungsmechaniken entwickelt.",
+      },
+      "tormented-souls": {
+        role: "Spieleprogrammierer",
+        description:
+          "Ein Survival-Horror-Abenteuer mit fester Kamera, inspiriert von den Klassikern des Genres und auf Steam erhältlich. Ich war an der Programmierung beteiligt.",
+      },
+      "revenant-souls": {
+        role: "Lead-Programmierer und Spieldesign",
+        description:
+          "Ein Survival- und Erkundungsspiel in einer offenen 2D-Welt mit permanentem Tod und Wiederbelebung durch Opfer. Ich habe die Entwicklung geleitet: Design-Dokument (GDD) verfasst, Teammeetings geleitet, die Planung unterstützt und neue Mechaniken entworfen.",
+      },
+      "dr-panda-school": {
+        role: "Programmierer (Portierung)",
+        description:
+          "Ein Kinderspiel von Dr. Panda in der Webversion. Ich habe an der Portierung des Spiels von Unity (C#) nach Cocos Creator (TypeScript) mitgewirkt.",
+      },
+    },
   },
   contact: {
     title: "Kontakt",

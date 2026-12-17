@@ -8,6 +8,7 @@ export function Header() {
   const links = [
     { href: "#acerca", label: t.nav.about },
     { href: "#proyectos", label: t.nav.projects },
+    { href: "#participaciones", label: t.nav.collabs },
     ...(SITE.showContact ? [{ href: "#contacto", label: t.nav.contact }] : []),
   ]
 

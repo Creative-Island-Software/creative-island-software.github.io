@@ -6,7 +6,7 @@ export const en: Dictionary = {
     description:
       "Creative Island Software: simple, beautiful mobile apps with no accounts. Kaizen, Toki, Danjiki and Bolsillo Claro, developed by Bastián Berríos in Chile.",
   },
-  nav: { label: "Main", about: "About", projects: "Projects", contact: "Contact" },
+  nav: { label: "Main", about: "About", projects: "Projects", contact: "Contact", collabs: "Other work" },
   hero: {
     eyebrow: "Independent development · Chile",
     titleLine1: "Simple apps,",
@@ -38,6 +38,34 @@ export const en: Dictionary = {
     close: "Close",
     chipsLabel: "Platforms and technology",
     shotAlt: "{app}: screenshot {n}",
+  },
+  collabs: {
+    title: "Projects I've worked on",
+    intro: "Games from other studios where I've worked as a programmer.",
+    visit: "View project",
+    credit: "Official game image, © its respective owners.",
+    items: {
+      "under-roots": {
+        role: "Developer (Godot)",
+        description:
+          "A 3D collectathon platformer with action and stealth elements, with a retro feel and modern movement. I built the platforming and physics, a checkpoint system with state management, and the interaction and player-control mechanics.",
+      },
+      "tormented-souls": {
+        role: "Game programmer",
+        description:
+          "A fixed-camera survival horror adventure inspired by the classics of the genre, available on Steam. I took part in its programming.",
+      },
+      "revenant-souls": {
+        role: "Lead programmer and game design",
+        description:
+          "A survival and exploration game in a 2D open world, with permanent death and resurrection through sacrifices. I led its development: I wrote the game design document (GDD), ran team meetings, supported planning and designed new mechanics.",
+      },
+      "dr-panda-school": {
+        role: "Programmer (port)",
+        description:
+          "A Dr. Panda game for kids, in its web version. I took part in porting the game from Unity (C#) to Cocos Creator (TypeScript).",
+      },
+    },
   },
   contact: {
     title: "Contact",

@@ -6,7 +6,7 @@ export const it: Dictionary = {
     description:
       "Creative Island Software: app mobili semplici e belle, senza account. Kaizen, Toki, Danjiki e Bolsillo Claro, sviluppate da Bastián Berríos in Cile.",
   },
-  nav: { label: "Principale", about: "Chi sono", projects: "Progetti", contact: "Contatti" },
+  nav: { label: "Principale", about: "Chi sono", projects: "Progetti", contact: "Contatti", collabs: "Collaborazioni" },
   hero: {
     eyebrow: "Sviluppo indipendente · Cile",
     titleLine1: "App semplici,",
@@ -38,6 +38,34 @@ export const it: Dictionary = {
     close: "Chiudi",
     chipsLabel: "Piattaforme e tecnologia",
     shotAlt: "{app}: schermata {n}",
+  },
+  collabs: {
+    title: "Progetti a cui ho partecipato",
+    intro: "Videogiochi di altri studi su cui ho lavorato come programmatore.",
+    visit: "Vedi il progetto",
+    credit: "Immagine ufficiale del gioco, © dei rispettivi titolari.",
+    items: {
+      "under-roots": {
+        role: "Sviluppatore (Godot)",
+        description:
+          "Un platform 3D a raccolta con elementi di azione e stealth, dall'anima retrò e dai movimenti moderni. Ho sviluppato la logica delle piattaforme e la fisica, un sistema di checkpoint con gestione degli stati e le meccaniche di interazione e controllo del giocatore.",
+      },
+      "tormented-souls": {
+        role: "Programmatore di videogiochi",
+        description:
+          "Un'avventura survival horror a telecamera fissa, ispirata ai classici del genere e disponibile su Steam. Ho partecipato alla programmazione.",
+      },
+      "revenant-souls": {
+        role: "Lead programmer e game design",
+        description:
+          "Un gioco di sopravvivenza ed esplorazione in un mondo aperto 2D, con morte permanente e resurrezione in cambio di sacrifici. Ho guidato lo sviluppo: ho scritto il documento di design (GDD), gestito le riunioni del team, supportato la pianificazione e progettato nuove meccaniche.",
+      },
+      "dr-panda-school": {
+        role: "Programmatore (porting)",
+        description:
+          "Un gioco per bambini di Dr. Panda nella versione web. Ho partecipato al porting del gioco da Unity (C#) a Cocos Creator (TypeScript).",
+      },
+    },
   },
   contact: {
     title: "Contatti",

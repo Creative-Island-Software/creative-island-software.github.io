@@ -6,7 +6,7 @@ export const ko: Dictionary = {
     description:
       "Creative Island Software: 계정 없이 쓰는 간단하고 아름다운 모바일 앱. 칠레의 Bastián Berríos가 개발한 Kaizen, Toki, Danjiki, Bolsillo Claro.",
   },
-  nav: { label: "메인", about: "소개", projects: "프로젝트", contact: "문의" },
+  nav: { label: "메인", about: "소개", projects: "프로젝트", contact: "문의", collabs: "참여작" },
   hero: {
     eyebrow: "독립 개발 · 칠레",
     titleLine1: "간단하고,",
@@ -38,6 +38,34 @@ export const ko: Dictionary = {
     close: "닫기",
     chipsLabel: "플랫폼 및 기술",
     shotAlt: "{app}: 스크린샷 {n}",
+  },
+  collabs: {
+    title: "참여한 프로젝트",
+    intro: "프로그래머로 참여한 다른 스튜디오의 게임입니다.",
+    visit: "프로젝트 보기",
+    credit: "게임 공식 이미지, © 각 권리자.",
+    items: {
+      "under-roots": {
+        role: "개발자(Godot)",
+        description:
+          "액션과 은신 요소가 있는 3D 수집형 플랫포머로, 레트로 감성과 현대적인 움직임이 특징입니다. 플랫폼 로직과 물리, 상태 관리가 포함된 체크포인트 시스템, 상호작용과 플레이어 조작 메커니즘을 개발했습니다.",
+      },
+      "tormented-souls": {
+        role: "게임 프로그래머",
+        description:
+          "장르의 고전에서 영감을 받은 고정 카메라 방식의 서바이벌 호러 어드벤처로, Steam에서 만날 수 있습니다. 프로그래밍에 참여했습니다.",
+      },
+      "revenant-souls": {
+        role: "리드 프로그래머 및 게임 디자인",
+        description:
+          "2D 오픈 월드의 서바이벌·탐험 게임으로, 영구 사망과 희생을 대가로 한 부활이 특징입니다. 개발을 이끌며 게임 디자인 문서(GDD) 작성, 팀 회의 운영, 계획 지원, 새로운 메커니즘 설계를 맡았습니다.",
+      },
+      "dr-panda-school": {
+        role: "프로그래머(이식)",
+        description:
+          "Dr. Panda의 어린이용 게임 웹 버전입니다. Unity(C#)에서 Cocos Creator(TypeScript)로의 이식에 참여했습니다.",
+      },
+    },
   },
   contact: {
     title: "문의",
