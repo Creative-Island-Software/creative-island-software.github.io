@@ -3,8 +3,7 @@ export const SITE = {
   brand: "Creative Island Software",
   developer: "Bastián Berríos",
   githubUrl: "https://github.com/bbastiann",
-  // Sección "Contacto": por ahora solo muestra GitHub. Cuando haya correo público,
-  // completar contactEmail y aparecerá el botón de correo junto al de GitHub.
+  // Sección "Contacto": muestra el correo público y GitHub (si contactEmail queda vacío, solo GitHub).
   showContact: true,
-  contactEmail: "",
+  contactEmail: "contacto.bberriosarancibia@gmail.com",
 } as const
