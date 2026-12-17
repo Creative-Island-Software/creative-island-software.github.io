@@ -549,7 +549,21 @@ p {
 .contact__links {
   display: flex;
   flex-wrap: wrap;
-  gap: 12px;
+  align-items: center;
+  gap: 12px 24px;
+}
+
+.contact__mail {
+  color: var(--teal);
+  font-size: 1.1rem;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  overflow-wrap: anywhere;
+}
+
+.contact__mail:hover {
+  color: var(--text);
 }
 
 .footer {

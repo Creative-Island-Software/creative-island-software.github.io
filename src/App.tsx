@@ -101,12 +101,12 @@ export default function App() {
               <p className="section__intro">{SITE.contactEmail ? t.contact.introEmail : t.contact.introGithub}</p>
               <div className="contact__links">
                 {SITE.contactEmail && (
-                  <a className="btn btn--primary" href={`mailto:${SITE.contactEmail}`}>
+                  <a className="contact__mail" href={`mailto:${SITE.contactEmail}`}>
                     {SITE.contactEmail}
                   </a>
                 )}
                 <a
-                  className={`btn ${SITE.contactEmail ? "btn--ghost" : "btn--primary"}`}
+                  className="btn btn--ghost"
                   href={SITE.githubUrl}
                   target="_blank"
                   rel="noopener noreferrer"
