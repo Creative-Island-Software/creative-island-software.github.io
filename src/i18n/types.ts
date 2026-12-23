@@ -1,4 +1,4 @@
-export type Lang = "es" | "en" | "pt" | "fr" | "de" | "it" | "ja" | "ko"
+export type Lang = "es" | "en" | "pt" | "fr" | "de" | "it" | "ja" | "ko" | "zh"
 
 export type CollabSlug = "under-roots" | "tormented-souls" | "museo-corbeta-esmeralda" | "toro-de-piedra" | "revenant-souls" | "dr-panda-school"
 

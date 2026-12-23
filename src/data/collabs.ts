@@ -83,6 +83,7 @@ const STEAM_LANG: Record<Lang, string> = {
   it: "italian",
   ja: "japanese",
   ko: "koreana",
+  zh: "schinese",
 }
 
 /** URL del proyecto; en Steam abre la ficha en el idioma elegido. */

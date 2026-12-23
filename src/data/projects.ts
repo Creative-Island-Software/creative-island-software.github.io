@@ -104,8 +104,8 @@ export function playUrlFor(url: string, hl: string): string {
   return u.toString()
 }
 
-/** Política de privacidad propia de la app, en el idioma elegido (o en español si no existe en ese idioma). */
+/** Política de privacidad propia de la app, en el idioma elegido; si no existe, en inglés y, si tampoco, en español. */
 export function policyHref(slug: AppSlug, lang: Lang, available: Lang[]): string {
-  const l = available.includes(lang) ? lang : "es"
+  const l = available.includes(lang) ? lang : available.includes("en") ? "en" : "es"
   return l === "es" ? `/privacy/${slug}.html` : `/privacy/${slug}-${l}.html`
 }
