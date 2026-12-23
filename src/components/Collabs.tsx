@@ -23,10 +23,12 @@ export function Collabs() {
                   {c.platform && <span className="chip">{c.platform}</span>}
                 </div>
                 <p className="collab__desc">{text.description}</p>
-                <a className="btn btn--small" href={collabUrl(c, lang)} target="_blank" rel="noopener noreferrer">
-                  {t.collabs.visit} ↗
-                </a>
-                <p className="collab__credit">{t.collabs.credit}</p>
+                {c.url && (
+                  <a className="btn btn--small" href={collabUrl(c.url, lang)} target="_blank" rel="noopener noreferrer">
+                    {t.collabs.visit} ↗
+                  </a>
+                )}
+                <p className="collab__credit">{c.ownCapture ? t.collabs.creditCapture : t.collabs.credit}</p>
               </li>
             )
           })}

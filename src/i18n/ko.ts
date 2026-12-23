@@ -42,9 +42,10 @@ export const ko: Dictionary = {
   },
   collabs: {
     title: "참여한 프로젝트",
-    intro: "프로그래머로 참여한 다른 스튜디오의 게임입니다.",
+    intro: "프로그래머로 참여한 게임과 인터랙티브 작품입니다.",
     visit: "프로젝트 보기",
     credit: "게임 공식 이미지, © 각 권리자.",
+    creditCapture: "프로젝트 영상에서 가져온 이미지입니다.",
     items: {
       "under-roots": {
         role: "개발자(Godot)",
@@ -60,6 +61,16 @@ export const ko: Dictionary = {
         role: "리드 프로그래머 및 게임 디자인",
         description:
           "2D 오픈 월드의 서바이벌·탐험 게임으로, 영구 사망과 희생을 대가로 한 부활이 특징입니다. 개발을 이끌며 게임 디자인 문서(GDD) 작성, 팀 회의 운영, 계획 지원, 새로운 메커니즘 설계를 맡았습니다.",
+      },
+      "museo-corbeta-esmeralda": {
+        role: "팀 리더 및 프로그래머(Unity)",
+        description:
+          "코르베타 에스메랄다 박물관을 위한 인터랙티브 체험으로, 칠레의 바다와 항구를 주제로 한 애니메이션, 지도, 활동으로 구성됩니다. 소규모 팀을 이끌며 고객과 만나 범위를 정했습니다.",
+      },
+      "toro-de-piedra": {
+        role: "팀 리더 및 프로그래머(Unity)",
+        description:
+          "Toro de Piedra 와인을 위한 Kinect 기반 인터랙티브 활동으로, 관람객이 화면 앞에서 포도를 밟으며 참여했습니다. 소규모 팀을 이끌며 고객과 만나 범위를 정했습니다.",
       },
       "dr-panda-school": {
         role: "프로그래머(이식)",

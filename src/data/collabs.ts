@@ -10,7 +10,10 @@ export interface Collab {
   platform?: string
   /** Imagen oficial del proyecto (copia optimizada en /assets/collabs/). */
   image: string
-  url: string
+  /** Vacío si el proyecto no tiene página pública: no se muestra el botón. */
+  url?: string
+  /** La imagen es un fotograma de un video propio del proyecto. */
+  ownCapture?: boolean
 }
 
 // Textos de rol y descripción: src/i18n (un diccionario por idioma).
@@ -42,6 +45,24 @@ export const collabs: Collab[] = [
     url: "https://store.steampowered.com/app/1367590/Tormented_Souls/",
   },
   {
+    slug: "museo-corbeta-esmeralda",
+    image: "/assets/collabs/museo-corbeta-esmeralda.webp",
+    name: "Museo Corbeta Esmeralda",
+    studio: "Abstract Digital",
+    years: "2021–2023",
+    platform: "Unity",
+    ownCapture: true,
+  },
+  {
+    slug: "toro-de-piedra",
+    image: "/assets/collabs/toro-de-piedra.webp",
+    name: "Toro de Piedra",
+    studio: "Abstract Digital",
+    years: "2021–2023",
+    platform: "Unity · Kinect",
+    ownCapture: true,
+  },
+  {
     slug: "dr-panda-school",
     image: "/assets/collabs/dr-panda-school.webp",
     name: "Dr. Panda School",
@@ -65,8 +86,8 @@ const STEAM_LANG: Record<Lang, string> = {
 }
 
 /** URL del proyecto; en Steam abre la ficha en el idioma elegido. */
-export function collabUrl(collab: Collab, lang: Lang): string {
-  const u = new URL(collab.url)
+export function collabUrl(url: string, lang: Lang): string {
+  const u = new URL(url)
   if (u.hostname === "store.steampowered.com") u.searchParams.set("l", STEAM_LANG[lang])
   return u.toString()
 }

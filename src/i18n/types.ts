@@ -1,6 +1,6 @@
 export type Lang = "es" | "en" | "pt" | "fr" | "de" | "it" | "ja" | "ko"
 
-export type CollabSlug = "under-roots" | "tormented-souls" | "revenant-souls" | "dr-panda-school"
+export type CollabSlug = "under-roots" | "tormented-souls" | "museo-corbeta-esmeralda" | "toro-de-piedra" | "revenant-souls" | "dr-panda-school"
 
 export type AppSlug = "kaizen" | "toki" | "danjiki" | "bolsillo-claro" | "aguita" | "motivzen"
 
@@ -47,6 +47,7 @@ export interface Dictionary {
     intro: string
     visit: string
     credit: string
+    creditCapture: string
     items: Record<CollabSlug, { role: string; description: string }>
   }
   contact: { title: string; introGithub: string; introEmail: string; github: string }

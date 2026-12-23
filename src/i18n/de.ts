@@ -42,9 +42,10 @@ export const de: Dictionary = {
   },
   collabs: {
     title: "Projekte, an denen ich mitgewirkt habe",
-    intro: "Spiele anderer Studios, bei denen ich als Programmierer mitgearbeitet habe.",
+    intro: "Videospiele und interaktive Erlebnisse, an denen ich als Programmierer gearbeitet habe.",
     visit: "Projekt ansehen",
     credit: "Offizielles Spielbild, © der jeweiligen Rechteinhaber.",
+    creditCapture: "Bild aus einem Video des Projekts.",
     items: {
       "under-roots": {
         role: "Entwickler (Godot)",
@@ -60,6 +61,16 @@ export const de: Dictionary = {
         role: "Lead-Programmierer und Spieldesign",
         description:
           "Ein Survival- und Erkundungsspiel in einer offenen 2D-Welt mit permanentem Tod und Wiederbelebung durch Opfer. Ich habe die Entwicklung geleitet: Design-Dokument (GDD) verfasst, Teammeetings geleitet, die Planung unterstützt und neue Mechaniken entworfen.",
+      },
+      "museo-corbeta-esmeralda": {
+        role: "Teamleiter und Programmierer (Unity)",
+        description:
+          "Ein interaktives Erlebnis für das Museum Corbeta Esmeralda mit Animationen, Karten und Aktivitäten rund um das Meer und die Häfen Chiles. Ich habe ein kleines Team geleitet und mich mit dem Kunden getroffen, um den Umfang festzulegen.",
+      },
+      "toro-de-piedra": {
+        role: "Teamleiter und Programmierer (Unity)",
+        description:
+          "Eine interaktive Kinect-Aktivität für den Wein Toro de Piedra: Das Publikum machte mit, indem es vor einem Bildschirm Trauben stampfte. Ich habe ein kleines Team geleitet und mich mit dem Kunden getroffen, um den Umfang festzulegen.",
       },
       "dr-panda-school": {
         role: "Programmierer (Portierung)",

@@ -42,9 +42,10 @@ export const en: Dictionary = {
   },
   collabs: {
     title: "Projects I've worked on",
-    intro: "Games from other studios where I've worked as a programmer.",
+    intro: "Video games and interactive experiences I've worked on as a programmer.",
     visit: "View project",
     credit: "Official game image, © its respective owners.",
+    creditCapture: "Image taken from a video of the project.",
     items: {
       "under-roots": {
         role: "Developer (Godot)",
@@ -60,6 +61,16 @@ export const en: Dictionary = {
         role: "Lead programmer and game design",
         description:
           "A survival and exploration game in a 2D open world, with permanent death and resurrection through sacrifices. I led its development: I wrote the game design document (GDD), ran team meetings, supported planning and designed new mechanics.",
+      },
+      "museo-corbeta-esmeralda": {
+        role: "Team lead and programmer (Unity)",
+        description:
+          "An interactive experience for the Corbeta Esmeralda Museum, with animations, maps and activities about the sea and the ports of Chile. I led a small team and met with the client to define the scope.",
+      },
+      "toro-de-piedra": {
+        role: "Team lead and programmer (Unity)",
+        description:
+          "An interactive Kinect activity for Toro de Piedra wine: visitors took part by stomping grapes in front of a screen. I led a small team and met with the client to define the scope.",
       },
       "dr-panda-school": {
         role: "Programmer (port)",
