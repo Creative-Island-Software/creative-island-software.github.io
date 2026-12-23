@@ -113,6 +113,9 @@ export default function App() {
                 >
                   {t.contact.github}
                 </a>
+                <a className="btn btn--ghost" href={SITE.linkedinUrl} target="_blank" rel="noopener noreferrer">
+                  LinkedIn · bberriosarancibia
+                </a>
               </div>
             </div>
           </section>
