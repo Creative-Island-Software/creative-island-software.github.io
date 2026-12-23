@@ -166,13 +166,6 @@ p {
   color: transparent;
 }
 
-.lead {
-  max-width: 580px;
-  margin-top: 20px;
-  color: var(--muted);
-  font-size: 1.1rem;
-}
-
 .hero__actions {
   display: flex;
   flex-wrap: wrap;

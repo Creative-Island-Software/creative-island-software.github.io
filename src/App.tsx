@@ -26,7 +26,6 @@ export default function App() {
               <br />
               <span className="grad">{t.hero.titleLine2}</span>
             </h1>
-            <p className="lead">{t.hero.lead}</p>
             <div className="hero__actions">
               <a className="btn btn--primary" href="#proyectos">
                 {t.hero.ctaProjects}

@@ -11,7 +11,6 @@ export const en: Dictionary = {
     eyebrow: "Independent development · Chile",
     titleLine1: "Simple apps,",
     titleLine2: "beautiful and account-free.",
-    lead: "At Creative Island Software I make apps for Android and Windows that you just open and use: no sign-up, with your data stored on your device.",
     ctaProjects: "See my apps",
     ctaContact: "Contact",
     iconsLabel: "My apps",

@@ -11,7 +11,6 @@ export const fr: Dictionary = {
     eyebrow: "Développement indépendant · Chili",
     titleLine1: "Des apps simples,",
     titleLine2: "belles et sans compte.",
-    lead: "Chez Creative Island Software, je crée des apps pour Android et Windows qu'on ouvre et qu'on utilise : sans inscription, avec vos données stockées sur votre appareil.",
     ctaProjects: "Voir mes apps",
     ctaContact: "Contact",
     iconsLabel: "Mes apps",

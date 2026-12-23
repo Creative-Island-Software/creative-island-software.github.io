@@ -18,7 +18,6 @@ export interface Dictionary {
     eyebrow: string
     titleLine1: string
     titleLine2: string
-    lead: string
     ctaProjects: string
     ctaContact: string
     iconsLabel: string

@@ -11,7 +11,6 @@ export const ja: Dictionary = {
     eyebrow: "個人開発 · チリ",
     titleLine1: "シンプルで、",
     titleLine2: "美しく、アカウント不要。",
-    lead: "Creative Island Software では、開いてすぐ使える Android / Windows アプリを作っています。登録は不要で、データは端末の中だけに保存されます。",
     ctaProjects: "アプリを見る",
     ctaContact: "お問い合わせ",
     iconsLabel: "私のアプリ",

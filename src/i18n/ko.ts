@@ -11,7 +11,6 @@ export const ko: Dictionary = {
     eyebrow: "독립 개발 · 칠레",
     titleLine1: "간단하고,",
     titleLine2: "아름답고, 계정이 필요 없는.",
-    lead: "Creative Island Software에서는 열자마자 바로 쓸 수 있는 Android·Windows 앱을 만듭니다. 가입 없이, 데이터는 내 기기에만 저장됩니다.",
     ctaProjects: "내 앱 보기",
     ctaContact: "문의",
     iconsLabel: "내 앱",
