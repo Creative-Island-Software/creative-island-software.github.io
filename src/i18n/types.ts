@@ -25,7 +25,7 @@ export interface Dictionary {
   }
   about: {
     title: string
-    paragraphs: [string, string]
+    paragraphs: string[]
     values: { title: string; text: string }[]
   }
   projects: {

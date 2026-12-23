@@ -21,6 +21,7 @@ export const en: Dictionary = {
     paragraphs: [
       "I'm Bastián Berríos, a computer science engineer (Ingeniero Civil Informático) from Chile with over 5 years of experience in software and video game development. Creative Island Software is my independent studio: a small island where I make simple, beautiful apps that respect your privacy.",
       "I've been part of the full product cycle: requirements, design, programming, testing and maintenance. My apps use React, TypeScript and Tauri, don't ask for accounts and keep your data only on your device.",
+      "The name Creative Island Software was born in my first year at university, when I created a fictional company for a course. I have always believed that for a project to become real, it needs a first and last name. My goal is to turn it into a real company soon.",
     ],
     values: [
       { title: "No accounts", text: "Open the app and use it. No sign-ups, no passwords." },

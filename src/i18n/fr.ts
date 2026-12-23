@@ -21,6 +21,7 @@ export const fr: Dictionary = {
     paragraphs: [
       "Je suis Bastián Berríos, ingénieur en informatique (Ingeniero Civil Informático) chilien, avec plus de 5 ans d'expérience en développement de logiciels et de jeux vidéo. Creative Island Software est mon studio indépendant : une petite île où je crée des apps simples, belles et respectueuses de votre vie privée.",
       "J'ai participé à tout le cycle d'un produit : recueil des besoins, conception, programmation, tests et maintenance. Mes apps utilisent React, TypeScript et Tauri, ne demandent pas de compte et gardent vos données uniquement sur votre appareil.",
+      "Le nom Creative Island Software est né pendant ma première année d'université, en créant une entreprise fictive pour un cours. J'ai toujours pensé qu'un projet, pour devenir réalité, a besoin d'un nom et d'un prénom. Mon objectif est d'en faire bientôt une vraie entreprise.",
     ],
     values: [
       { title: "Sans compte", text: "Vous ouvrez l'app et vous l'utilisez. Aucune inscription, aucun mot de passe." },

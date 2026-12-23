@@ -21,6 +21,7 @@ export const ko: Dictionary = {
     paragraphs: [
       "칠레 출신 컴퓨터공학 엔지니어(Ingeniero Civil Informático) Bastián Berríos입니다. 소프트웨어와 게임 개발 경력이 5년 이상입니다. Creative Island Software는 제 독립 스튜디오로, 간단하고 아름다우며 개인정보를 존중하는 앱을 만드는 작은 섬입니다.",
       "요구사항 정리, 디자인, 프로그래밍, 테스트, 유지보수까지 제품 개발의 전 과정을 경험했습니다. 제 앱은 React, TypeScript, Tauri로 만들었고, 계정을 요구하지 않으며 데이터는 기기에만 저장됩니다.",
+      "Creative Island Software라는 이름은 대학 1학년 때 수업에서 가상의 회사를 만들면서 생겨났습니다. 프로젝트가 현실이 되려면 성과 이름이 있어야 한다고 늘 믿어 왔습니다. 머지않아 이를 진짜 회사로 만드는 것이 목표입니다.",
     ],
     values: [
       { title: "계정 없음", text: "앱을 열면 바로 사용할 수 있어요. 가입도 비밀번호도 필요 없습니다." },
