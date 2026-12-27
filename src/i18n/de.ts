@@ -4,7 +4,7 @@ export const de: Dictionary = {
   meta: {
     title: "Creative Island Software · Einfache Apps ohne Konto",
     description:
-      "Creative Island Software: einfache, schöne Mobile-Apps ohne Konto. Kaizen, Toki, Danjiki und Bolsillo Claro, entwickelt von Bastián Berríos in Chile.",
+      "Creative Island Software: einfache, schöne Mobile-Apps ohne Konto. Kaizen, Toki, Danjiki und Kakeibo, entwickelt von Bastián Berríos in Chile.",
   },
   nav: { label: "Hauptmenü", about: "Über mich", projects: "Projekte", contact: "Kontakt", collabs: "Mitarbeit" },
   hero: {
@@ -113,10 +113,9 @@ export const de: Dictionary = {
         "Protokolliere dein Fasten mit einem Timer und Plänen wie 16-8 oder 18-6. Entdecke die 11 Phasen des Körpers während des Fastens, trage dein Gewicht ein und verfolge deinen Verlauf. Mit Widget und Hinweisen bei jeder neuen Phase. In 8 Sprachen verfügbar.",
     },
     "bolsillo-claro": {
-      tagline: "Dein Kreditrahmen und deine kleinen Ausgaben, klar",
+      tagline: "Ausgaben und Karten im Blick",
       description:
-        "Behalte den Rahmen deiner Kreditkarten und deine kleinen Alltagsausgaben im Blick. Sieh, wie viel dir bleibt, Abschluss- und Zahlungstermine, ein Monatsziel mit Warnungen und eine Übersicht nach Kategorie und Zeitraum.",
-      note: "Die App ist nur auf Spanisch verfügbar.",
+        "Behalte Kartenlimits und kleine Ausgaben im Blick: verfügbarer Rahmen, Abschluss- und Zahlungstermine, Monatsziel, wiederkehrende Ausgaben, Ratenkäufe und Sicherung als Datei. In 8 Sprachen verfügbar.",
     },
   },
 }

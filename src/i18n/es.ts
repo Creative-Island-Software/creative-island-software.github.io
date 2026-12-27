@@ -4,7 +4,7 @@ export const es: Dictionary = {
   meta: {
     title: "Creative Island Software · Apps simples y sin cuentas",
     description:
-      "Creative Island Software: apps móviles simples, bonitas y sin cuentas. Kaizen, Toki, Danjiki y Bolsillo Claro, desarrolladas por Bastián Berríos en Chile.",
+      "Creative Island Software: apps móviles simples, bonitas y sin cuentas. Kaizen, Toki, Danjiki y Kakeibo, desarrolladas por Bastián Berríos en Chile.",
   },
   nav: { label: "Principal", about: "Acerca de", projects: "Proyectos", contact: "Contacto", collabs: "Participaciones" },
   hero: {
@@ -113,10 +113,9 @@ export const es: Dictionary = {
         "Registra tu ayuno con un cronómetro y planes como 16-8 o 18-6. Descubre las 11 etapas del cuerpo mientras ayunas, anota tu peso y sigue tu evolución. Con widget y avisos al cambiar de etapa. Disponible en 8 idiomas.",
     },
     "bolsillo-claro": {
-      tagline: "Tu cupo y tus gastos hormiga, claros",
+      tagline: "Gastos y tarjetas, claros",
       description:
-        "Controla el cupo de tus tarjetas de crédito y tus gastos hormiga. Ve cuánto te queda, las fechas de cierre y de pago, una meta mensual con alertas y un resumen por categoría y por período.",
-      note: "La app está disponible solo en español.",
+        "Controla el cupo de tus tarjetas de crédito y tus gastos hormiga: cuánto te queda, fechas de cierre y de pago, meta mensual, gastos recurrentes, cuotas y respaldo en un archivo. Disponible en 8 idiomas.",
     },
   },
 }

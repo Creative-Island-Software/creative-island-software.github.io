@@ -5,7 +5,7 @@ export const zh: Dictionary = {
   meta: {
     title: "Creative Island Software · 简单易用、无需账户的应用",
     description:
-      "Creative Island Software：简单、美观、无需账户的移动应用。Kaizen、Toki、Danjiki、Bolsillo Claro、Aguita 和 MotivZen，由智利开发者 Bastián Berríos 开发。",
+      "Creative Island Software：简单、美观、无需账户的移动应用。Kaizen、Toki、Danjiki、Kakeibo、Aguita 和 MotivZen，由智利开发者 Bastián Berríos 开发。",
   },
   nav: { label: "主导航", about: "关于", projects: "项目", contact: "联系", collabs: "参与作品" },
   hero: {
@@ -117,10 +117,10 @@ export const zh: Dictionary = {
       note: "应用暂不支持中文，隐私政策为英文版。",
     },
     "bolsillo-claro": {
-      tagline: "信用额度和小额开销一目了然",
+      tagline: "支出和信用卡一目了然",
       description:
-        "管理信用卡额度和日常小额开销。查看剩余额度、账单日和还款日、带提醒的月度目标，以及按类别和时间段的汇总。",
-      note: "应用仅支持西班牙语，隐私政策也为西班牙语。",
+        "管理信用卡额度和日常小额开销：剩余额度、账单日与还款日、月度目标、周期性支出、分期付款以及文件备份。支持 8 种语言。",
+      note: "应用暂不支持中文，隐私政策为西班牙语。",
     },
   },
 }

@@ -15,7 +15,7 @@ export interface Project {
   icon: string
   /** Idiomas en los que existe la política de privacidad de esta app (en español siempre hay). */
   policyLangs: Lang[]
-  /** Nombres de archivo de las capturas (en /assets/<slug>/). Están en inglés, salvo Bolsillo Claro. */
+  /** Nombres de archivo de las capturas (en /assets/<slug>/). Están en inglés, salvo Kakeibo (antes Bolsillo Claro; conserva el slug bolsillo-claro, que usan la app y Play). */
   shots: string[]
 }
 
@@ -59,7 +59,7 @@ export const projects: Project[] = [
   },
   {
     slug: "bolsillo-claro",
-    name: "Bolsillo Claro",
+    name: "Kakeibo",
     tech: ["React", "TypeScript", "Tauri", "Kotlin"],
     platforms: ["Android", "Windows"],
     status: "published",

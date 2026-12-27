@@ -4,7 +4,7 @@ export const fr: Dictionary = {
   meta: {
     title: "Creative Island Software · Des apps simples, sans compte",
     description:
-      "Creative Island Software : des applications mobiles simples et belles, sans compte. Kaizen, Toki, Danjiki et Bolsillo Claro, développées par Bastián Berríos au Chili.",
+      "Creative Island Software : des applications mobiles simples et belles, sans compte. Kaizen, Toki, Danjiki et Kakeibo, développées par Bastián Berríos au Chili.",
   },
   nav: { label: "Principal", about: "À propos", projects: "Projets", contact: "Contact", collabs: "Participations" },
   hero: {
@@ -113,10 +113,9 @@ export const fr: Dictionary = {
         "Suivez votre jeûne avec un chronomètre et des plans comme 16-8 ou 18-6. Découvrez les 11 étapes du corps pendant que vous jeûnez, notez votre poids et suivez votre évolution. Avec widget et alertes à chaque nouvelle étape. Disponible en 8 langues.",
     },
     "bolsillo-claro": {
-      tagline: "Votre plafond et vos petites dépenses, en clair",
+      tagline: "Dépenses et cartes, en clair",
       description:
-        "Gardez le contrôle du plafond de vos cartes de crédit et de vos petites dépenses du quotidien. Voyez ce qu'il vous reste, les dates de clôture et de paiement, un objectif mensuel avec alertes et un résumé par catégorie et par période.",
-      note: "L'app n'est disponible qu'en espagnol.",
+        "Suivez les plafonds de vos cartes et vos petites dépenses : ce qu'il vous reste, les dates de clôture et de paiement, un objectif mensuel, les dépenses récurrentes, les paiements échelonnés et une sauvegarde en fichier. Disponible en 8 langues.",
     },
   },
 }

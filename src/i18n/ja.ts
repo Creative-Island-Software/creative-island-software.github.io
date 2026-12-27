@@ -4,7 +4,7 @@ export const ja: Dictionary = {
   meta: {
     title: "Creative Island Software · アカウント不要のシンプルなアプリ",
     description:
-      "Creative Island Software:アカウント不要で、シンプルで美しいモバイルアプリ。チリの Bastián Berríos が開発した Kaizen、Toki、Danjiki、Bolsillo Claro。",
+      "Creative Island Software:アカウント不要で、シンプルで美しいモバイルアプリ。チリの Bastián Berríos が開発した Kaizen、Toki、Danjiki、Kakeibo。",
   },
   nav: { label: "メイン", about: "概要", projects: "プロジェクト", contact: "お問い合わせ", collabs: "参加作品" },
   hero: {
@@ -113,10 +113,9 @@ export const ja: Dictionary = {
         "タイマーと 16-8 や 18-6 などのプランで断食を記録。断食中に体が通る11の段階を知り、体重を記録して推移を確認できます。ウィジェットと、段階が変わるときの通知付き。8言語に対応。",
     },
     "bolsillo-claro": {
-      tagline: "利用限度額と小さな出費を、すっきり把握",
+      tagline: "支出とカードをすっきり管理",
       description:
-        "クレジットカードの利用限度額と、日々の小さな出費を管理。残りの金額、締め日と支払日、アラート付きの月間目標、カテゴリ別・期間別の集計を確認できます。",
-      note: "このアプリはスペイン語のみ対応です。",
+        "クレジットカードの利用可能額と日々の小さな出費を管理。締め日と支払日、月間目標、定期的な支出、分割払い、ファイルへのバックアップに対応。8言語対応。",
     },
   },
 }

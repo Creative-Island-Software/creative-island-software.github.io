@@ -1,11 +1,11 @@
 {
  "es": {
-  "title": "Política de privacidad de Bolsillo Claro",
-  "updated": "Última actualización: 15 de noviembre de 2026",
+  "title": "Política de privacidad de Kakeibo",
+  "updated": "Última actualización: 27 de diciembre de 2026",
   "blocks": [
    {
     "t": "p",
-    "x": "Bolsillo Claro (en adelante, \"la app\") es una aplicación de Creative Island Software para controlar gastos hormiga y el cupo de tus tarjetas de crédito. Esta política explica qué datos usa la app, dónde se guardan y con quién se comparten."
+    "x": "Kakeibo (en adelante, \"la app\") es una aplicación de Creative Island Software para controlar gastos hormiga y el cupo de tus tarjetas de crédito. Esta política explica qué datos usa la app, dónde se guardan y con quién se comparten."
    },
    {
     "t": "h",
@@ -41,7 +41,7 @@
    },
    {
     "t": "li",
-    "x": "En Android, la app muestra un anuncio de Google AdMob y puede mostrar la ventana de valoración de Google Play (ver secciones 4 y 5)."
+    "x": "En Android, la app muestra anuncios de Google AdMob (un banner y un anuncio al abrirla) y puede mostrar la ventana de valoración de Google Play (ver secciones 4 y 5)."
    },
    {
     "t": "h",
@@ -93,7 +93,7 @@
    },
    {
     "t": "p",
-    "x": "La versión para Android muestra un anuncio de apertura a pantalla completa mediante Google AdMob. Para mostrar y medir anuncios, Google y sus socios pueden recopilar y usar información de tu dispositivo, como el identificador de publicidad, la dirección IP, datos del dispositivo y de la app, e interacciones con los anuncios. La app no controla ni recibe esos datos."
+    "x": "La versión para Android muestra anuncios mediante Google AdMob: un banner en la parte superior de la pantalla y un anuncio de apertura a pantalla completa. Para mostrar y medir anuncios, Google y sus socios pueden recopilar y usar información de tu dispositivo, como el identificador de publicidad, la dirección IP, datos del dispositivo y de la app, e interacciones con los anuncios. La app no controla ni recibe esos datos."
    },
    {
     "t": "li",
@@ -137,7 +137,7 @@
    },
    {
     "t": "p",
-    "x": "No vendemos ni compartimos tus datos. El único tercero involucrado es Google, en el marco del anuncio de AdMob descrito en la sección 4 y de la ventana de valoración de Google Play descrita en la sección 5."
+    "x": "No vendemos ni compartimos tus datos. El único tercero involucrado es Google, en el marco de los anuncios de AdMob descrito en la sección 4 y de la ventana de valoración de Google Play descrita en la sección 5."
    },
    {
     "t": "p",

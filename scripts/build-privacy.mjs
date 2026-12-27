@@ -34,7 +34,7 @@ const T = {
     h1: "Política de privacidad",
     updated: "Última actualización:",
     intro:
-      "Esta política describe cómo tratan la información las aplicaciones móviles de <strong>Creative Island Software</strong>, desarrolladas por Bastián Berríos (Chile). Se aplica a las apps Kaizen, Toki, Danjiki y Bolsillo Claro, publicadas en Google Play.",
+      "Esta política describe cómo tratan la información las aplicaciones móviles de <strong>Creative Island Software</strong>, desarrolladas por Bastián Berríos (Chile). Se aplica a las apps Kaizen, Toki, Danjiki y Kakeibo, publicadas en Google Play.",
     s1: {
       h: "1. Lo que hacen (y no hacen) las apps",
       p: [
@@ -45,7 +45,7 @@ const T = {
     s2: {
       h: "2. Publicidad con Google AdMob",
       intro:
-        "Las versiones gratuitas para Android muestran anuncios mediante <strong>Google AdMob</strong> (un anuncio al abrir la app; no usamos banners). Al hacerlo, el SDK de Google puede recopilar y usar automáticamente, según su propia política:",
+        "Las versiones gratuitas para Android muestran anuncios mediante <strong>Google AdMob</strong> (un anuncio al abrir la app y, en algunas apps, un banner). Al hacerlo, el SDK de Google puede recopilar y usar automáticamente, según su propia política:",
       items: [
         "El <strong>ID de publicidad</strong> del dispositivo.",
         "<strong>Datos de uso</strong> de la app e interacciones con los anuncios.",
@@ -78,7 +78,7 @@ const T = {
     h1: "Privacy policy",
     updated: "Last updated:",
     intro:
-      "This policy describes how the mobile apps by <strong>Creative Island Software</strong>, developed by Bastián Berríos (Chile), handle information. It applies to the apps Kaizen, Toki, Danjiki and Bolsillo Claro, published on Google Play.",
+      "This policy describes how the mobile apps by <strong>Creative Island Software</strong>, developed by Bastián Berríos (Chile), handle information. It applies to the apps Kaizen, Toki, Danjiki and Kakeibo, published on Google Play.",
     s1: {
       h: "1. What the apps do (and don't do)",
       p: [
@@ -89,7 +89,7 @@ const T = {
     s2: {
       h: "2. Advertising with Google AdMob",
       intro:
-        "The free Android versions show ads through <strong>Google AdMob</strong> (one ad when the app opens; we do not use banners). When doing so, the Google SDK may automatically collect and use, under its own policy:",
+        "The free Android versions show ads through <strong>Google AdMob</strong> (one ad when the app opens and, in some apps, a banner). When doing so, the Google SDK may automatically collect and use, under its own policy:",
       items: [
         "The device's <strong>advertising ID</strong>.",
         "App <strong>usage data</strong> and interactions with ads.",
@@ -122,7 +122,7 @@ const T = {
     h1: "Política de privacidade",
     updated: "Última atualização:",
     intro:
-      "Esta política descreve como os aplicativos móveis da <strong>Creative Island Software</strong>, desenvolvidos por Bastián Berríos (Chile), tratam as informações. Aplica-se aos apps Kaizen, Toki, Danjiki e Bolsillo Claro, publicados no Google Play.",
+      "Esta política descreve como os aplicativos móveis da <strong>Creative Island Software</strong>, desenvolvidos por Bastián Berríos (Chile), tratam as informações. Aplica-se aos apps Kaizen, Toki, Danjiki e Kakeibo, publicados no Google Play.",
     s1: {
       h: "1. O que os apps fazem (e não fazem)",
       p: [
@@ -133,7 +133,7 @@ const T = {
     s2: {
       h: "2. Publicidade com o Google AdMob",
       intro:
-        "As versões gratuitas para Android exibem anúncios por meio do <strong>Google AdMob</strong> (um anúncio ao abrir o app; não usamos banners). Com isso, o SDK do Google pode coletar e usar automaticamente, conforme a política dele:",
+        "As versões gratuitas para Android exibem anúncios por meio do <strong>Google AdMob</strong> (um anúncio ao abrir o app e, em alguns apps, um banner). Com isso, o SDK do Google pode coletar e usar automaticamente, conforme a política dele:",
       items: [
         "O <strong>ID de publicidade</strong> do dispositivo.",
         "<strong>Dados de uso</strong> do app e interações com os anúncios.",
@@ -166,7 +166,7 @@ const T = {
     h1: "Politique de confidentialité",
     updated: "Dernière mise à jour :",
     intro:
-      "Cette politique décrit la façon dont les applications mobiles de <strong>Creative Island Software</strong>, développées par Bastián Berríos (Chili), traitent les informations. Elle s'applique aux apps Kaizen, Toki, Danjiki et Bolsillo Claro, publiées sur Google Play.",
+      "Cette politique décrit la façon dont les applications mobiles de <strong>Creative Island Software</strong>, développées par Bastián Berríos (Chili), traitent les informations. Elle s'applique aux apps Kaizen, Toki, Danjiki et Kakeibo, publiées sur Google Play.",
     s1: {
       h: "1. Ce que font (et ne font pas) les apps",
       p: [
@@ -177,7 +177,7 @@ const T = {
     s2: {
       h: "2. Publicité avec Google AdMob",
       intro:
-        "Les versions gratuites pour Android affichent des annonces via <strong>Google AdMob</strong> (une annonce à l'ouverture de l'app ; nous n'utilisons pas de bannières). Ce faisant, le SDK de Google peut collecter et utiliser automatiquement, selon sa propre politique :",
+        "Les versions gratuites pour Android affichent des annonces via <strong>Google AdMob</strong> (une annonce à l'ouverture de l'app et, dans certaines apps, une bannière). Ce faisant, le SDK de Google peut collecter et utiliser automatiquement, selon sa propre politique :",
       items: [
         "L'<strong>identifiant publicitaire</strong> de l'appareil.",
         "Les <strong>données d'utilisation</strong> de l'app et les interactions avec les annonces.",
@@ -210,7 +210,7 @@ const T = {
     h1: "Datenschutzerklärung",
     updated: "Zuletzt aktualisiert:",
     intro:
-      "Diese Erklärung beschreibt, wie die mobilen Apps von <strong>Creative Island Software</strong>, entwickelt von Bastián Berríos (Chile), mit Informationen umgehen. Sie gilt für die Apps Kaizen, Toki, Danjiki und Bolsillo Claro, die bei Google Play veröffentlicht sind.",
+      "Diese Erklärung beschreibt, wie die mobilen Apps von <strong>Creative Island Software</strong>, entwickelt von Bastián Berríos (Chile), mit Informationen umgehen. Sie gilt für die Apps Kaizen, Toki, Danjiki und Kakeibo, die bei Google Play veröffentlicht sind.",
     s1: {
       h: "1. Was die Apps tun (und nicht tun)",
       p: [
@@ -221,7 +221,7 @@ const T = {
     s2: {
       h: "2. Werbung mit Google AdMob",
       intro:
-        "Die kostenlosen Android-Versionen zeigen Werbung über <strong>Google AdMob</strong> (eine Anzeige beim Öffnen der App; wir verwenden keine Banner). Dabei kann das Google-SDK nach seiner eigenen Richtlinie automatisch Folgendes erheben und verwenden:",
+        "Die kostenlosen Android-Versionen zeigen Werbung über <strong>Google AdMob</strong> (eine Anzeige beim Öffnen der App und in manchen Apps ein Banner). Dabei kann das Google-SDK nach seiner eigenen Richtlinie automatisch Folgendes erheben und verwenden:",
       items: [
         "Die <strong>Werbe-ID</strong> des Geräts.",
         "<strong>Nutzungsdaten</strong> der App und Interaktionen mit Anzeigen.",
@@ -254,7 +254,7 @@ const T = {
     h1: "Informativa sulla privacy",
     updated: "Ultimo aggiornamento:",
     intro:
-      "Questa informativa descrive come le app mobili di <strong>Creative Island Software</strong>, sviluppate da Bastián Berríos (Cile), trattano le informazioni. Si applica alle app Kaizen, Toki, Danjiki e Bolsillo Claro, pubblicate su Google Play.",
+      "Questa informativa descrive come le app mobili di <strong>Creative Island Software</strong>, sviluppate da Bastián Berríos (Cile), trattano le informazioni. Si applica alle app Kaizen, Toki, Danjiki e Kakeibo, pubblicate su Google Play.",
     s1: {
       h: "1. Cosa fanno (e non fanno) le app",
       p: [
@@ -265,7 +265,7 @@ const T = {
     s2: {
       h: "2. Pubblicità con Google AdMob",
       intro:
-        "Le versioni gratuite per Android mostrano annunci tramite <strong>Google AdMob</strong> (un annuncio all'apertura dell'app; non usiamo banner). In tal caso l'SDK di Google può raccogliere e usare automaticamente, secondo la sua politica:",
+        "Le versioni gratuite per Android mostrano annunci tramite <strong>Google AdMob</strong> (un annuncio all'apertura dell'app e, in alcune app, un banner). In tal caso l'SDK di Google può raccogliere e usare automaticamente, secondo la sua politica:",
       items: [
         "L'<strong>ID pubblicità</strong> del dispositivo.",
         "I <strong>dati di utilizzo</strong> dell'app e le interazioni con gli annunci.",
@@ -298,7 +298,7 @@ const T = {
     h1: "プライバシーポリシー",
     updated: "最終更新日:",
     intro:
-      "本ポリシーは、Bastián Berríos(チリ)が開発する <strong>Creative Island Software</strong> のモバイルアプリが情報をどのように扱うかを説明するものです。Google Play で公開している Kaizen、Toki、Danjiki、Bolsillo Claro に適用されます。",
+      "本ポリシーは、Bastián Berríos(チリ)が開発する <strong>Creative Island Software</strong> のモバイルアプリが情報をどのように扱うかを説明するものです。Google Play で公開している Kaizen、Toki、Danjiki、Kakeibo に適用されます。",
     s1: {
       h: "1. アプリが行うこと(行わないこと)",
       p: [
@@ -309,7 +309,7 @@ const T = {
     s2: {
       h: "2. Google AdMob による広告",
       intro:
-        "Android の無料版では <strong>Google AdMob</strong> を通じて広告を表示します(アプリ起動時に広告を1回表示します。バナー広告は使用しません)。その際、Google の SDK は、Google 自身のポリシーに基づき、次の情報を自動的に収集・利用することがあります。",
+        "Android の無料版では <strong>Google AdMob</strong> を通じて広告を表示します(アプリ起動時に広告を1回表示し、一部のアプリではバナー広告も表示します)。その際、Google の SDK は、Google 自身のポリシーに基づき、次の情報を自動的に収集・利用することがあります。",
       items: [
         "端末の<strong>広告 ID</strong>。",
         "アプリの<strong>利用データ</strong>と広告とのやり取り。",
@@ -342,7 +342,7 @@ const T = {
     h1: "개인정보 처리방침",
     updated: "최종 업데이트:",
     intro:
-      "이 방침은 Bastián Berríos(칠레)가 개발한 <strong>Creative Island Software</strong>의 모바일 앱이 정보를 어떻게 다루는지 설명합니다. Google Play에 게시된 Kaizen, Toki, Danjiki, Bolsillo Claro 앱에 적용됩니다.",
+      "이 방침은 Bastián Berríos(칠레)가 개발한 <strong>Creative Island Software</strong>의 모바일 앱이 정보를 어떻게 다루는지 설명합니다. Google Play에 게시된 Kaizen, Toki, Danjiki, Kakeibo 앱에 적용됩니다.",
     s1: {
       h: "1. 앱이 하는 일(그리고 하지 않는 일)",
       p: [
@@ -353,7 +353,7 @@ const T = {
     s2: {
       h: "2. Google AdMob 광고",
       intro:
-        "Android 무료 버전은 <strong>Google AdMob</strong>을 통해 광고를 표시합니다(앱을 열 때 광고 1회, 배너는 사용하지 않음). 이때 Google SDK는 Google의 자체 정책에 따라 다음 정보를 자동으로 수집하고 사용할 수 있습니다.",
+        "Android 무료 버전은 <strong>Google AdMob</strong>을 통해 광고를 표시합니다(앱을 열 때 광고 1회, 일부 앱에서는 배너도 표시). 이때 Google SDK는 Google의 자체 정책에 따라 다음 정보를 자동으로 수집하고 사용할 수 있습니다.",
       items: [
         "기기의 <strong>광고 ID</strong>.",
         "앱 <strong>사용 데이터</strong> 및 광고와의 상호작용.",
