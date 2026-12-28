@@ -6,7 +6,7 @@ export const en: Dictionary = {
     description:
       "Creative Island Software: simple, beautiful mobile apps with no accounts. Kaizen, Toki, Danjiki and Kakeibo, developed by Bastián Berríos in Chile.",
   },
-  nav: { label: "Main", about: "About", projects: "Projects", contact: "Contact", collabs: "Other work" },
+  nav: { label: "Main", about: "About", projects: "Apps", contact: "Contact", collabs: "Projects" },
   hero: {
     eyebrow: "Independent development · Chile",
     titleLine1: "Simple apps,",
@@ -29,7 +29,7 @@ export const en: Dictionary = {
     ],
   },
   projects: {
-    title: "Projects",
+    title: "Apps",
     intro: "Apps built with React, TypeScript and Tauri, with a native layer on Android.",
     published: "Published",
     development: "In development",
@@ -41,12 +41,19 @@ export const en: Dictionary = {
     shotAlt: "{app}: screenshot {n}",
   },
   collabs: {
-    title: "Projects I've worked on",
-    intro: "Video games and interactive experiences I've worked on as a programmer.",
+    title: "Projects",
+    intro: "Video games, interactive experiences and software I've worked on as a programmer.",
     visit: "View project",
     credit: "Official game image, © its respective owners.",
     creditCapture: "Image taken from a video of the project.",
+    independent: "Independent project",
     items: {
+      "empresa-agricola": {
+        role: "Creator and developer",
+        description:
+          "A desktop program for managing the worker records of an agricultural company. It replaces data scattered across thousands of Word contracts with a single record per person, with search by name or RUT (Chile's national ID number), CSV import and export and automatic backups. It works offline.",
+        credit: "The interface is in Spanish. The people in the screenshot are fictional.",
+      },
       "under-roots": {
         role: "Developer (Godot)",
         description:

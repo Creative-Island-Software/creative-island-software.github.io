@@ -6,7 +6,7 @@ export const de: Dictionary = {
     description:
       "Creative Island Software: einfache, schöne Mobile-Apps ohne Konto. Kaizen, Toki, Danjiki und Kakeibo, entwickelt von Bastián Berríos in Chile.",
   },
-  nav: { label: "Hauptmenü", about: "Über mich", projects: "Projekte", contact: "Kontakt", collabs: "Mitarbeit" },
+  nav: { label: "Hauptmenü", about: "Über mich", projects: "Apps", contact: "Kontakt", collabs: "Projekte" },
   hero: {
     eyebrow: "Unabhängige Entwicklung · Chile",
     titleLine1: "Einfache Apps,",
@@ -29,7 +29,7 @@ export const de: Dictionary = {
     ],
   },
   projects: {
-    title: "Projekte",
+    title: "Apps",
     intro: "Apps mit React, TypeScript und Tauri, mit nativer Schicht auf Android.",
     published: "Veröffentlicht",
     development: "In Entwicklung",
@@ -41,12 +41,19 @@ export const de: Dictionary = {
     shotAlt: "{app}: Screenshot {n}",
   },
   collabs: {
-    title: "Projekte, an denen ich mitgewirkt habe",
-    intro: "Videospiele und interaktive Erlebnisse, an denen ich als Programmierer gearbeitet habe.",
+    title: "Projekte",
+    intro: "Videospiele, interaktive Erlebnisse und Programme, an denen ich als Programmierer gearbeitet habe.",
     visit: "Projekt ansehen",
     credit: "Offizielles Spielbild, © der jeweiligen Rechteinhaber.",
     creditCapture: "Bild aus einem Video des Projekts.",
+    independent: "Unabhängiges Projekt",
     items: {
+      "empresa-agricola": {
+        role: "Urheber und Entwickler",
+        description:
+          "Desktop-Programm zur Verwaltung der Personaldaten der Beschäftigten eines Agrarbetriebs. Statt über Tausende Word-Verträge verstreuter Daten gibt es einen Datensatz pro Person, mit Suche nach Name oder RUT (chilenische Ausweisnummer), CSV-Import und -Export und automatischen Sicherungen. Funktioniert ohne Internet.",
+        credit: "Die Oberfläche ist auf Spanisch. Die Personen im Screenshot sind frei erfunden.",
+      },
       "under-roots": {
         role: "Entwickler (Godot)",
         description:

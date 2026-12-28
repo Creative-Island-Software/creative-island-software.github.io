@@ -91,7 +91,7 @@ export default function App() {
           </div>
         </section>
 
-        <Collabs />
+        <Collabs onZoom={setZoomed} />
 
         {SITE.showContact && (
           <section className="section" id="contacto">

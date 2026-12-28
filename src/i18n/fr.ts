@@ -6,7 +6,7 @@ export const fr: Dictionary = {
     description:
       "Creative Island Software : des applications mobiles simples et belles, sans compte. Kaizen, Toki, Danjiki et Kakeibo, développées par Bastián Berríos au Chili.",
   },
-  nav: { label: "Principal", about: "À propos", projects: "Projets", contact: "Contact", collabs: "Participations" },
+  nav: { label: "Principal", about: "À propos", projects: "Apps", contact: "Contact", collabs: "Projets" },
   hero: {
     eyebrow: "Développement indépendant · Chili",
     titleLine1: "Des apps simples,",
@@ -29,7 +29,7 @@ export const fr: Dictionary = {
     ],
   },
   projects: {
-    title: "Projets",
+    title: "Apps",
     intro: "Des apps créées avec React, TypeScript et Tauri, avec une couche native sur Android.",
     published: "Publiée",
     development: "En développement",
@@ -41,12 +41,19 @@ export const fr: Dictionary = {
     shotAlt: "{app} : capture d'écran {n}",
   },
   collabs: {
-    title: "Projets auxquels j'ai participé",
-    intro: "Jeux vidéo et expériences interactives sur lesquels j'ai travaillé comme programmeur.",
+    title: "Projets",
+    intro: "Jeux vidéo, expériences interactives et logiciels sur lesquels j'ai travaillé comme programmeur.",
     visit: "Voir le projet",
     credit: "Image officielle du jeu, © de ses ayants droit.",
     creditCapture: "Image tirée d'une vidéo du projet.",
+    independent: "Projet indépendant",
     items: {
+      "empresa-agricola": {
+        role: "Créateur et développeur",
+        description:
+          "Logiciel de bureau pour gérer les fiches des travailleurs d’une entreprise agricole. Il remplace des données dispersées dans des milliers de contrats Word par une fiche unique par personne, avec recherche par nom ou RUT (le numéro d’identité chilien), import et export CSV et sauvegardes automatiques. Il fonctionne sans internet.",
+        credit: "L’interface est en espagnol. Les personnes visibles sur la capture sont fictives.",
+      },
       "under-roots": {
         role: "Développeur (Godot)",
         description:

@@ -444,6 +444,20 @@ p {
   background: var(--bg);
 }
 
+/* Imagen ampliable: el botón no añade estilo propio */
+.collab__zoom {
+  align-self: stretch;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: zoom-in;
+}
+
+/* Se recorta por abajo para que no se corte la barra de título */
+.collab__zoom .collab__img {
+  object-position: top;
+}
+
 .collab__credit {
   margin-top: 14px;
   color: var(--muted);

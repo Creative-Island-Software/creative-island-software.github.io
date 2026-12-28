@@ -1,7 +1,9 @@
 import { collabUrl, collabs } from "../data/collabs"
+import { fill } from "../i18n"
 import { useLanguage } from "../i18n/LanguageContext"
+import type { Screenshot } from "./Lightbox"
 
-export function Collabs() {
+export function Collabs({ onZoom }: { onZoom: (shot: Screenshot) => void }) {
   const { t, lang } = useLanguage()
 
   return (
@@ -14,11 +16,22 @@ export function Collabs() {
             const text = t.collabs.items[c.slug]
             return (
               <li key={c.slug} className="collab">
-                <img className="collab__img" src={c.image} alt={c.name} width={640} height={360} loading="lazy" />
+                {c.zoom ? (
+                  <button
+                    type="button"
+                    className="collab__zoom"
+                    onClick={() => onZoom({ src: c.image, alt: c.name })}
+                    aria-label={fill(t.projects.zoom, { alt: c.name })}
+                  >
+                    <img className="collab__img" src={c.image} alt={c.name} width={1600} height={950} loading="lazy" />
+                  </button>
+                ) : (
+                  <img className="collab__img" src={c.image} alt={c.name} width={640} height={360} loading="lazy" />
+                )}
                 <h3>{c.name}</h3>
                 <p className="collab__role">{text.role}</p>
                 <div className="chips">
-                  <span className="chip chip--platform">{c.studio}</span>
+                  <span className="chip chip--platform">{c.studio ?? t.collabs.independent}</span>
                   <span className="chip">{c.years}</span>
                   {c.platform && <span className="chip">{c.platform}</span>}
                 </div>
@@ -28,7 +41,9 @@ export function Collabs() {
                     {t.collabs.visit} ↗
                   </a>
                 )}
-                <p className="collab__credit">{c.ownCapture ? t.collabs.creditCapture : t.collabs.credit}</p>
+                <p className="collab__credit">
+                  {text.credit ?? (c.ownCapture ? t.collabs.creditCapture : t.collabs.credit)}
+                </p>
               </li>
             )
           })}

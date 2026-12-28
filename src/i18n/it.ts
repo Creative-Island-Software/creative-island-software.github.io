@@ -6,7 +6,7 @@ export const it: Dictionary = {
     description:
       "Creative Island Software: app mobili semplici e belle, senza account. Kaizen, Toki, Danjiki e Kakeibo, sviluppate da Bastián Berríos in Cile.",
   },
-  nav: { label: "Principale", about: "Chi sono", projects: "Progetti", contact: "Contatti", collabs: "Collaborazioni" },
+  nav: { label: "Principale", about: "Chi sono", projects: "App", contact: "Contatti", collabs: "Progetti" },
   hero: {
     eyebrow: "Sviluppo indipendente · Cile",
     titleLine1: "App semplici,",
@@ -29,7 +29,7 @@ export const it: Dictionary = {
     ],
   },
   projects: {
-    title: "Progetti",
+    title: "App",
     intro: "App create con React, TypeScript e Tauri, con livello nativo su Android.",
     published: "Pubblicata",
     development: "In sviluppo",
@@ -41,12 +41,19 @@ export const it: Dictionary = {
     shotAlt: "{app}: schermata {n}",
   },
   collabs: {
-    title: "Progetti a cui ho partecipato",
-    intro: "Videogiochi ed esperienze interattive su cui ho lavorato come programmatore.",
+    title: "Progetti",
+    intro: "Videogiochi, esperienze interattive e programmi su cui ho lavorato come programmatore.",
     visit: "Vedi il progetto",
     credit: "Immagine ufficiale del gioco, © dei rispettivi titolari.",
     creditCapture: "Immagine tratta da un video del progetto.",
+    independent: "Progetto indipendente",
     items: {
+      "empresa-agricola": {
+        role: "Creatore e sviluppatore",
+        description:
+          "Programma desktop per gestire le schede dei lavoratori di un’azienda agricola. Sostituisce dati sparsi in migliaia di contratti Word con un’unica scheda per persona, con ricerca per nome o RUT (il codice identificativo cileno), importazione ed esportazione CSV e backup automatici. Funziona senza internet.",
+        credit: "L’interfaccia è in spagnolo. Le persone nella schermata sono inventate.",
+      },
       "under-roots": {
         role: "Sviluppatore (Godot)",
         description:

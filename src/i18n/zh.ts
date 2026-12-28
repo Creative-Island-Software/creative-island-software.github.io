@@ -7,7 +7,7 @@ export const zh: Dictionary = {
     description:
       "Creative Island Software：简单、美观、无需账户的移动应用。Kaizen、Toki、Danjiki、Kakeibo、Aguita 和 MotivZen，由智利开发者 Bastián Berríos 开发。",
   },
-  nav: { label: "主导航", about: "关于", projects: "项目", contact: "联系", collabs: "参与作品" },
+  nav: { label: "主导航", about: "关于", projects: "应用", contact: "联系", collabs: "项目" },
   hero: {
     eyebrow: "独立开发 · 智利",
     titleLine1: "简单的应用，",
@@ -30,7 +30,7 @@ export const zh: Dictionary = {
     ],
   },
   projects: {
-    title: "项目",
+    title: "应用",
     intro: "使用 React、TypeScript 和 Tauri 开发的应用，Android 端包含原生层。",
     published: "已发布",
     development: "开发中",
@@ -42,12 +42,19 @@ export const zh: Dictionary = {
     shotAlt: "{app}：截图 {n}",
   },
   collabs: {
-    title: "我参与过的项目",
-    intro: "我作为程序员参与过的游戏和互动体验项目。",
+    title: "项目",
+    intro: "我作为程序员参与过的游戏、互动体验和软件项目。",
     visit: "查看项目",
     credit: "游戏官方图片，版权归其权利人所有。",
     creditCapture: "图片截取自项目视频。",
+    independent: "独立项目",
     items: {
+      "empresa-agricola": {
+        role: "创作者兼开发者",
+        description:
+          "一款用于管理农业公司员工档案的桌面程序。它把分散在数千份 Word 合同中的数据整理为每人一份档案，支持按姓名或 RUT（智利身份号码）搜索、CSV 导入与导出和自动备份。无需联网即可使用。",
+        credit: "应用界面为西班牙语。截图中的人物均为虚构。",
+      },
       "under-roots": {
         role: "开发者（Godot）",
         description:

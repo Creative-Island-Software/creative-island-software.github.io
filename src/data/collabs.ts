@@ -3,7 +3,8 @@ import type { CollabSlug, Lang } from "../i18n"
 export interface Collab {
   slug: CollabSlug
   name: string
-  studio: string
+  /** Vacío en los proyectos propios: se muestra «Proyecto independiente». */
+  studio?: string
   /** Años en los que participé, según mi CV. */
   years: string
   /** Plataforma, solo si la página del proyecto la indica. */
@@ -14,6 +15,8 @@ export interface Collab {
   url?: string
   /** La imagen es un fotograma de un video propio del proyecto. */
   ownCapture?: boolean
+  /** La imagen es una captura de pantalla que conviene poder ampliar. */
+  zoom?: boolean
 }
 
 // Textos de rol y descripción: src/i18n (un diccionario por idioma).
@@ -70,6 +73,14 @@ export const collabs: Collab[] = [
     years: "2020",
     platform: "Web",
     url: "https://www.minijuegos.com/juego/dr-panda-school",
+  },
+  {
+    slug: "empresa-agricola",
+    image: "/assets/collabs/empresa-agricola.webp",
+    name: "Empresa Agrícola",
+    years: "2026",
+    platform: "Windows · Tauri · Rust",
+    zoom: true,
   },
 ]
 

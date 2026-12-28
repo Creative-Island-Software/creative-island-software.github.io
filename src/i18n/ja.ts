@@ -6,7 +6,7 @@ export const ja: Dictionary = {
     description:
       "Creative Island Software:アカウント不要で、シンプルで美しいモバイルアプリ。チリの Bastián Berríos が開発した Kaizen、Toki、Danjiki、Kakeibo。",
   },
-  nav: { label: "メイン", about: "概要", projects: "プロジェクト", contact: "お問い合わせ", collabs: "参加作品" },
+  nav: { label: "メイン", about: "概要", projects: "アプリ", contact: "お問い合わせ", collabs: "プロジェクト" },
   hero: {
     eyebrow: "個人開発 · チリ",
     titleLine1: "シンプルで、",
@@ -29,7 +29,7 @@ export const ja: Dictionary = {
     ],
   },
   projects: {
-    title: "プロジェクト",
+    title: "アプリ",
     intro: "React、TypeScript、Tauri で作ったアプリ。Android ではネイティブ層も使っています。",
     published: "公開中",
     development: "開発中",
@@ -41,12 +41,19 @@ export const ja: Dictionary = {
     shotAlt: "{app}:スクリーンショット {n}",
   },
   collabs: {
-    title: "参加したプロジェクト",
-    intro: "プログラマーとして携わったゲームとインタラクティブ作品です。",
+    title: "プロジェクト",
+    intro: "プログラマーとして携わったゲーム、インタラクティブ作品、ソフトウェアです。",
     visit: "プロジェクトを見る",
     credit: "ゲームの公式画像。© 各権利者。",
     creditCapture: "プロジェクトの動画から切り出した画像です。",
+    independent: "個人プロジェクト",
     items: {
+      "empresa-agricola": {
+        role: "制作・開発",
+        description:
+          "農業会社の従業員台帳を管理するデスクトップアプリ。何千もの Word 契約書に散らばっていたデータを、1人につき1件の記録に整理します。氏名や RUT（チリの身分番号）での検索、CSV の読み込みと書き出し、自動バックアップに対応。インターネットなしで動作します。",
+        credit: "画面はスペイン語です。スクリーンショットに写っている人物は架空です。",
+      },
       "under-roots": {
         role: "開発（Godot）",
         description:

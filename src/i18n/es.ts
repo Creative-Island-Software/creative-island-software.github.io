@@ -6,7 +6,7 @@ export const es: Dictionary = {
     description:
       "Creative Island Software: apps móviles simples, bonitas y sin cuentas. Kaizen, Toki, Danjiki y Kakeibo, desarrolladas por Bastián Berríos en Chile.",
   },
-  nav: { label: "Principal", about: "Acerca de", projects: "Proyectos", contact: "Contacto", collabs: "Participaciones" },
+  nav: { label: "Principal", about: "Acerca de", projects: "Apps", contact: "Contacto", collabs: "Proyectos" },
   hero: {
     eyebrow: "Desarrollo independiente · Chile",
     titleLine1: "Apps simples,",
@@ -29,7 +29,7 @@ export const es: Dictionary = {
     ],
   },
   projects: {
-    title: "Proyectos",
+    title: "Apps",
     intro: "Apps hechas con React, TypeScript y Tauri, con capa nativa en Android.",
     published: "Publicada",
     development: "En desarrollo",
@@ -41,12 +41,19 @@ export const es: Dictionary = {
     shotAlt: "{app}: captura {n}",
   },
   collabs: {
-    title: "Proyectos en los que participé",
-    intro: "Videojuegos y experiencias interactivas en los que he trabajado como programador.",
+    title: "Proyectos",
+    intro: "Videojuegos, experiencias interactivas y programas en los que he trabajado como programador.",
     visit: "Ver proyecto",
     credit: "Imagen oficial del juego, © de sus titulares.",
     creditCapture: "Imagen tomada de un video del proyecto.",
+    independent: "Proyecto independiente",
     items: {
+      "empresa-agricola": {
+        role: "Creador y desarrollador",
+        description:
+          "Programa de escritorio para administrar las fichas de los trabajadores de una empresa agrícola. Reemplaza datos repartidos en miles de contratos en Word por una ficha única por persona, con búsqueda por nombre o RUT, importación y exportación CSV y respaldos automáticos. Funciona sin internet.",
+        credit: "Las personas que aparecen en la captura son inventadas.",
+      },
       "under-roots": {
         role: "Desarrollador (Godot)",
         description:
